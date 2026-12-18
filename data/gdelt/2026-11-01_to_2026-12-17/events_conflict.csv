@@ -1,0 +1,1350 @@
+hour,first_seen,event_code,quad_class,goldstein,mentions,sources,actor1,actor1_country,actor2,actor2_country,action_country,action_place,source_domain
+2026-11-01T00:00:00Z,2026-11-01T00:00:00Z,192,4,-9.5,24,3,RESIDENTS,,UKRAINE,UKR,UP,"Chernihiv, Chernihivs'ka Oblast', Ukraine",www.theage.com.au
+2026-11-01T00:00:00Z,2026-11-01T00:00:00Z,192,4,-9.5,6,3,RESIDENTS,,UKRAINE,UKR,RS,"Anapa, Krasnodarskiy Kray, Russia",www.theage.com.au
+2026-11-01T01:00:00Z,2026-11-01T01:30:00Z,193,4,-10.0,6,3,UNITED STATES,USA,SCHOOL,,US,"Mississippi, United States",www.4029tv.com
+2026-11-01T01:00:00Z,2026-11-01T01:30:00Z,193,4,-10.0,3,3,NEW YORK CITY,USA,SCHOOL,,US,"Mississippi, United States",www.4029tv.com
+2026-11-01T13:00:00Z,2026-11-01T13:30:00Z,190,4,-10.0,90,9,PARIS,FRA,PROTESTER,,FR,"Paris, France (general), France",www.eastlondonadvertiser.co.uk
+2026-11-01T13:00:00Z,2026-11-01T13:30:00Z,190,4,-10.0,72,9,PROTESTER,,PARIS,FRA,SP,Spain,www.eastlondonadvertiser.co.uk
+2026-11-01T13:00:00Z,2026-11-01T13:30:00Z,190,4,-10.0,18,9,PROTESTER,,PARIS,FRA,PO,"Lisbon, Lisboa, Portugal",www.eastlondonadvertiser.co.uk
+2026-11-01T14:00:00Z,2026-11-01T14:30:00Z,190,4,-10.0,38,5,GOVERNOR,,IOWA,USA,US,"Iowa, United States",www.wsbradio.com
+2026-11-01T14:00:00Z,2026-11-01T14:30:00Z,190,4,-10.0,18,3,IOWA,USA,GOVERNOR,,US,"Michigan, United States",www.winnipegfreepress.com
+2026-11-01T14:00:00Z,2026-11-01T14:30:00Z,190,4,-10.0,6,3,IOWA,USA,GOVERNOR,,IR,Iran,www.winnipegfreepress.com
+2026-11-01T15:00:00Z,2026-11-01T15:45:00Z,192,4,-9.5,15,3,RUSSIA,RUS,UKRAINIAN,UKR,RS,"Kremlin, Moskva, Russia",www.perthnow.com.au
+2026-11-01T15:00:00Z,2026-11-01T15:45:00Z,192,4,-9.5,5,3,RUSSIA,RUS,UKRAINIAN,UKR,UP,Ukraine,www.northerndailyleader.com.au
+2026-11-01T16:00:00Z,2026-11-01T16:30:00Z,193,4,-10.0,40,3,LOS ANGELES,USA,,,US,"Hollywood, California, United States",www.wfmz.com
+2026-11-01T17:00:00Z,2026-11-01T17:30:00Z,190,4,-10.0,34,4,SENATE,,,,AS,"Canberra, Australian Capital Territory, Australia",www.dailyliberal.com.au
+2026-11-01T17:00:00Z,2026-11-01T17:30:00Z,190,4,-10.0,30,3,,,SENATE,,AS,"Canberra, Australian Capital Territory, Australia",www.dailyliberal.com.au
+2026-11-01T19:00:00Z,2026-11-01T19:00:00Z,190,4,-10.0,18,3,ISRAEL,ISR,REBELLION,,IS,Israel,nbcmontana.com
+2026-11-01T19:00:00Z,2026-11-01T19:00:00Z,190,4,-10.0,18,3,REBELLION,,ISRAEL,ISR,IS,Israel,nbcmontana.com
+2026-11-01T19:00:00Z,2026-11-01T19:00:00Z,190,4,-10.0,6,3,REBELLION,,UNITED STATES,USA,US,"Michigan, United States",nbcmontana.com
+2026-11-01T19:00:00Z,2026-11-01T19:00:00Z,190,4,-10.0,6,3,REBELLION,,UNITED STATES,USA,US,"Michigan, United States",nbcmontana.com
+2026-11-01T19:00:00Z,2026-11-01T19:00:00Z,190,4,-10.0,6,3,UNITED STATES,USA,REBELLION,,US,"Michigan, United States",nbcmontana.com
+2026-11-01T21:00:00Z,2026-11-01T21:15:00Z,190,4,-10.0,3,3,RUSSIAN,RUS,UKRAINE,UKR,RS,"Moscow, Moskva, Russia",www.crookwellgazette.com.au
+2026-11-01T21:00:00Z,2026-11-01T21:45:00Z,193,4,-10.0,3,3,AUSTRALIA,AUS,AUSTRALIA,AUS,AS,"Narellan, New South Wales, Australia",www.bunburymail.com.au
+2026-11-01T21:00:00Z,2026-11-01T21:45:00Z,193,4,-10.0,3,3,PREMIER,,AUSTRALIA,AUS,AS,"Narellan, New South Wales, Australia",www.bunburymail.com.au
+2026-11-01T23:00:00Z,2026-11-01T23:15:00Z,190,4,-10.0,24,6,MILITARY,,UNITED STATES,USA,US,"Palm Beach County, Florida, United States",wgxa.tv
+2026-11-02T04:00:00Z,2026-11-02T04:45:00Z,195,4,-10.0,120,6,UKRAINIAN,UKR,RUSSIAN,RUS,RS,"Oreshnik, Kirovskaya Oblast', Russia",www.examiner.com.au
+2026-11-02T05:00:00Z,2026-11-02T05:30:00Z,190,4,-10.0,12,3,UNITED STATES,USA,PIRATE,,UK,United Kingdom,www.goskagit.com
+2026-11-02T05:00:00Z,2026-11-02T05:00:00Z,193,4,-10.0,6,3,PREMIER,,AUSTRALIA,AUS,AS,"Port Arthur, Tasmania, Australia",www.theleader.com.au
+2026-11-02T05:00:00Z,2026-11-02T05:00:00Z,193,4,-10.0,3,3,PREMIER,,,,AS,"Port Arthur, Tasmania, Australia",www.theleader.com.au
+2026-11-02T07:00:00Z,2026-11-02T07:15:00Z,190,4,-10.0,15,5,POLICE,,,,AS,Australia,www.portnews.com.au
+2026-11-02T07:00:00Z,2026-11-02T07:15:00Z,190,4,-10.0,15,5,POLICE,,DISTRICT COURT,,AS,Australia,www.portnews.com.au
+2026-11-02T07:00:00Z,2026-11-02T07:15:00Z,190,4,-10.0,10,5,POLICE,,,,EI,"Dublin, Dublin, Ireland",www.portnews.com.au
+2026-11-02T07:00:00Z,2026-11-02T07:15:00Z,190,4,-10.0,10,5,POLICE,,DISTRICT COURT,,EI,"Dublin, Dublin, Ireland",www.portnews.com.au
+2026-11-02T12:00:00Z,2026-11-02T12:30:00Z,190,4,-10.0,18,3,SPANISH,ESP,,,SP,"Madrid, Madrid, Spain",www.wral.com
+2026-11-02T12:00:00Z,2026-11-02T12:45:00Z,192,4,-9.5,9,3,UNITED STATES,USA,PRESIDENT,,US,United States,www.simcoereformer.ca
+2026-11-02T12:00:00Z,2026-11-02T12:30:00Z,190,4,-10.0,6,3,SPANISH,ESP,SPAIN,ESP,SP,"Madrid, Madrid, Spain",www.wral.com
+2026-11-02T18:00:00Z,2026-11-02T18:45:00Z,190,4,-10.0,3,3,UNITED KINGDOM,GBR,,,UK,"Drumcree, Craigavon, United Kingdom",www.dissexpress.co.uk
+2026-11-02T18:00:00Z,2026-11-02T18:45:00Z,190,4,-10.0,3,3,UNITED KINGDOM,GBR,,,UK,"Northern Ireland, Craigavon, United Kingdom",www.dissexpress.co.uk
+2026-11-02T19:00:00Z,2026-11-02T19:00:00Z,190,4,-10.0,6,3,UNITED KINGDOM,GBR,,,EI,"Drumcree, Westmeath, Ireland",www.newburytoday.co.uk
+2026-11-02T19:00:00Z,2026-11-02T19:00:00Z,190,4,-10.0,4,4,,,UNITED KINGDOM,GBR,EI,"Drumcree, Westmeath, Ireland",www.ilfordrecorder.co.uk
+2026-11-02T21:00:00Z,2026-11-02T21:15:00Z,194,4,-10.0,12,4,YEMEN,YEM,,,YM,"Lahij, La?ij, Yemen",www.bignewsnetwork.com
+2026-11-02T21:00:00Z,2026-11-02T21:15:00Z,190,4,-10.0,12,3,SANAA,YEM,MILITIA,,YM,"Lahij, La?ij, Yemen",www.bignewsnetwork.com
+2026-11-02T21:00:00Z,2026-11-02T21:15:00Z,190,4,-10.0,3,3,SANAA,YEM,MILITIA,,YM,"Lahij, La?ij, Yemen",www.bignewsnetwork.com
+2026-11-02T23:00:00Z,2026-11-02T23:45:00Z,190,4,-10.0,24,4,RUSSIAN,RUS,UKRAINE,UKR,UP,"Kherson, Khersons'ka Oblast', Ukraine",www.canberratimes.com.au
+2026-11-02T23:00:00Z,2026-11-02T23:45:00Z,190,4,-10.0,24,4,UKRAINE,UKR,RUSSIAN,RUS,RS,"Moscow, Moskva, Russia",www.canberratimes.com.au
+2026-11-02T23:00:00Z,2026-11-02T23:45:00Z,190,4,-10.0,8,4,UKRAINE,UKR,RUSSIA,RUS,UP,"Komyshuvakha, Zaporiz'ka Oblast', Ukraine",www.canberratimes.com.au
+2026-11-02T23:00:00Z,2026-11-02T23:45:00Z,190,4,-10.0,4,4,RUSSIAN,RUS,UKRAINE,UKR,UP,"Kherson, Khersons'ka Oblast', Ukraine",www.canberratimes.com.au
+2026-11-02T23:00:00Z,2026-11-02T23:45:00Z,190,4,-10.0,4,4,RUSSIAN,RUS,UKRAINE,UKR,RS,"Moscow, Moskva, Russia",www.canberratimes.com.au
+2026-11-03T00:00:00Z,2026-11-03T00:00:00Z,190,4,-10.0,36,6,INDIANA,USA,,,US,"Indiana, United States",www.winnipegfreepress.com
+2026-11-03T00:00:00Z,2026-11-03T00:00:00Z,190,4,-10.0,24,6,,,UNITED STATES,USA,US,"Indiana, United States",www.winnipegfreepress.com
+2026-11-03T00:00:00Z,2026-11-03T00:00:00Z,181,4,-9.0,24,3,HAITI,HTI,SALVADORAN,SLV,ES,El Salvador,www.wgauradio.com
+2026-11-03T00:00:00Z,2026-11-03T00:00:00Z,190,4,-10.0,20,3,,,POLICE,,,,www.abc12.com
+2026-11-03T00:00:00Z,2026-11-03T00:15:00Z,192,4,-9.5,12,3,CANADA,CAN,CONGRESS,,IR,Iran,www.bramptonguardian.com
+2026-11-03T06:00:00Z,2026-11-03T06:15:00Z,190,4,-10.0,36,6,POLICE,,,,AS,"Perth, Western Australia, Australia",www.crookwellgazette.com.au
+2026-11-03T06:00:00Z,2026-11-03T06:15:00Z,190,4,-10.0,36,6,CONSTABLE,,,,AS,"Sydney, New South Wales, Australia",www.crookwellgazette.com.au
+2026-11-03T06:00:00Z,2026-11-03T06:15:00Z,190,4,-10.0,24,6,AUSTRALIA,AUS,POLICE,,AS,"Sydney, New South Wales, Australia",www.crookwellgazette.com.au
+2026-11-03T06:00:00Z,2026-11-03T06:15:00Z,190,4,-10.0,24,6,CONSTABLE,,AUSTRALIA,AUS,AS,"Sydney, New South Wales, Australia",www.crookwellgazette.com.au
+2026-11-03T07:00:00Z,2026-11-03T07:45:00Z,190,4,-10.0,30,5,,,FRANCE,FRA,AS,"Brisbane, Queensland, Australia",www.theleader.com.au
+2026-11-03T07:00:00Z,2026-11-03T07:45:00Z,190,4,-10.0,30,5,,,FRANCE,FRA,AS,"Toowoomba, Queensland, Australia",www.theleader.com.au
+2026-11-03T07:00:00Z,2026-11-03T07:45:00Z,190,4,-10.0,30,5,FRANCE,FRA,AUSTRALIA,AUS,AS,"Toowoomba, Queensland, Australia",www.theleader.com.au
+2026-11-03T07:00:00Z,2026-11-03T07:45:00Z,190,4,-10.0,21,3,,,NEPALI,,NP,"Kathmandu, Bagmati, Nepal",www.westernadvocate.com.au
+2026-11-03T07:00:00Z,2026-11-03T07:45:00Z,190,4,-10.0,20,5,,,AUSTRALIA,AUS,AS,"Toowoomba, Queensland, Australia",www.theleader.com.au
+2026-11-03T09:00:00Z,2026-11-03T09:00:00Z,190,4,-10.0,30,3,MALE,MDV,,,AS,"Melbourne, Victoria, Australia",www.theage.com.au
+2026-11-03T18:00:00Z,2026-11-03T18:30:00Z,190,4,-10.0,15,3,,,PARLIAMENT,,NZ,"Maori, New Zealand (general), New Zealand",www.standard.net.au
+2026-11-03T19:00:00Z,2026-11-03T19:00:00Z,190,4,-10.0,41,7,TENNESSEE,USA,WORKER,,US,"Tennessee, United States",www.mainlinemedianews.com
+2026-11-03T19:00:00Z,2026-11-03T19:00:00Z,192,4,-9.5,41,7,TENNESSEE,USA,WORKER,,US,"Tennessee, United States",www.mainlinemedianews.com
+2026-11-03T19:00:00Z,2026-11-03T19:00:00Z,190,4,-10.0,6,3,WORKER,,UNITED STATES,USA,US,"Carter County, Tennessee, United States",www.mainlinemedianews.com
+2026-11-03T19:00:00Z,2026-11-03T19:00:00Z,190,4,-10.0,6,3,UNITED STATES,USA,UNITED STATES,USA,US,"Carter County, Tennessee, United States",www.mainlinemedianews.com
+2026-11-03T20:00:00Z,2026-11-03T20:00:00Z,193,4,-10.0,32,4,AUTHORITIES,,OREGON,USA,US,"Oregon, United States",www.chicoer.com
+2026-11-03T20:00:00Z,2026-11-03T20:15:00Z,190,4,-10.0,18,3,SPANISH,ESP,AUSSIE,AUS,SP,Spain,www.theage.com.au
+2026-11-03T20:00:00Z,2026-11-03T20:15:00Z,190,4,-10.0,18,3,SPANISH,ESP,AUSSIE,AUS,AS,Australia,www.theage.com.au
+2026-11-03T20:00:00Z,2026-11-03T20:30:00Z,190,4,-10.0,16,5,AUSTRALIAN,AUS,,,UK,United Kingdom,www.easternriverinachronicle.com.au
+2026-11-03T20:00:00Z,2026-11-03T20:15:00Z,190,4,-10.0,6,3,SPANISH,ESP,AUSTRALIA,AUS,AS,Australia,www.theage.com.au
+2026-11-03T21:00:00Z,2026-11-03T21:15:00Z,180,4,-9.0,32,4,POLICE,,AUSTRALIA,AUS,AS,"Broken Hill, New South Wales, Australia",www.queanbeyanage.com.au
+2026-11-03T21:00:00Z,2026-11-03T21:45:00Z,190,4,-10.0,12,3,SPANISH,ESP,AUSTRALIAN,AUS,AS,Australia,www.westernadvocate.com.au
+2026-11-03T21:00:00Z,2026-11-03T21:15:00Z,180,4,-9.0,8,4,POLICE,,,,AS,"Broken Hill, New South Wales, Australia",www.queanbeyanage.com.au
+2026-11-03T21:00:00Z,2026-11-03T21:45:00Z,190,4,-10.0,6,3,SPAIN,ESP,AUSTRALIA,AUS,SP,"Andalusia, Spain (general), Spain",www.westernadvocate.com.au
+2026-11-03T21:00:00Z,2026-11-03T21:45:00Z,190,4,-10.0,6,3,SPANISH,ESP,AUSTRALIA,AUS,AS,Australia,www.westernadvocate.com.au
+2026-11-04T00:00:00Z,2026-11-04T00:00:00Z,190,4,-10.0,45,6,,,FIREFIGHTER,,,,www.dailyadvertiser.com.au
+2026-11-04T00:00:00Z,2026-11-04T00:00:00Z,190,4,-10.0,45,6,FIREFIGHTER,,,,,,www.dailyadvertiser.com.au
+2026-11-04T00:00:00Z,2026-11-04T00:15:00Z,192,4,-9.5,40,4,,,UPPER HOUSE,,US,"Michigan, United States",www.ktvu.com
+2026-11-04T00:00:00Z,2026-11-04T00:00:00Z,190,4,-10.0,30,3,,,AUSTRALIAN,AUS,AS,Australia,www.sconeadvocate.com.au
+2026-11-04T00:00:00Z,2026-11-04T00:00:00Z,190,4,-10.0,12,3,SPANISH,ESP,AUSTRALIAN,AUS,AS,Australia,www.sconeadvocate.com.au
+2026-11-04T04:00:00Z,2026-11-04T04:15:00Z,180,4,-9.0,16,4,UNITED STATES,USA,,,US,"Ohio, United States",www.wutc.org
+2026-11-04T04:00:00Z,2026-11-04T04:45:00Z,190,4,-10.0,9,3,,,PREACHER,,US,"Texas, United States",www.wcvb.com
+2026-11-04T04:00:00Z,2026-11-04T04:45:00Z,190,4,-10.0,9,3,PREACHER,,,,US,"Texas, United States",www.wcvb.com
+2026-11-04T04:00:00Z,2026-11-04T04:45:00Z,190,4,-10.0,6,3,PREACHER,,UNITED STATES,USA,US,"Texas, United States",www.wcvb.com
+2026-11-04T04:00:00Z,2026-11-04T04:45:00Z,190,4,-10.0,6,3,UNITED STATES,USA,PREACHER,,US,"Texas, United States",www.wcvb.com
+2026-11-04T05:00:00Z,2026-11-04T05:00:00Z,190,4,-10.0,13,3,OHIO,USA,,,US,"South Carolina, United States",organiser.org
+2026-11-04T06:00:00Z,2026-11-04T06:45:00Z,180,4,-9.0,84,7,JOURNALIST,,,,AS,"Sydney, New South Wales, Australia",www.queanbeyanage.com.au
+2026-11-04T08:00:00Z,2026-11-04T08:00:00Z,190,4,-10.0,56,7,MICHIGAN,USA,,,US,"Wayne County, Michigan, United States",www.wncw.org
+2026-11-04T09:00:00Z,2026-11-04T09:30:00Z,193,4,-10.0,56,5,SYDNEY,AUS,,,AS,"Sydney, New South Wales, Australia",www.newjerseytelegraph.com
+2026-11-04T09:00:00Z,2026-11-04T09:30:00Z,180,4,-9.0,40,5,POLICE OFFICER,,AUSTRALIAN,AUS,AS,"Bondi Beach, New South Wales, Australia",www.newjerseytelegraph.com
+2026-11-04T09:00:00Z,2026-11-04T09:30:00Z,190,4,-10.0,40,5,POLICE OFFICER,,AUSTRALIAN,AUS,AS,"Bondi Beach, New South Wales, Australia",www.newjerseytelegraph.com
+2026-11-04T09:00:00Z,2026-11-04T09:30:00Z,190,4,-10.0,40,5,JEWISH,,AUSTRALIA,AUS,AS,"Bondi Beach, New South Wales, Australia",www.newjerseytelegraph.com
+2026-11-04T09:00:00Z,2026-11-04T09:30:00Z,193,4,-10.0,40,5,JEWISH,,AUSTRALIA,AUS,AS,"Bondi Beach, New South Wales, Australia",www.newjerseytelegraph.com
+2026-11-04T11:00:00Z,2026-11-04T11:00:00Z,192,4,-9.5,12,3,CONGRESS,,,,US,"Nevada, United States",www.wdsu.com
+2026-11-04T11:00:00Z,2026-11-04T11:00:00Z,192,4,-9.5,3,3,CONGRESS,,,,US,"Clark County, Nevada, United States",www.wdsu.com
+2026-11-04T12:00:00Z,2026-11-04T12:45:00Z,192,4,-9.5,9,3,COMPANY,,,,AS,"Sydney, New South Wales, Australia",www.recorder.ca
+2026-11-04T12:00:00Z,2026-11-04T12:45:00Z,192,4,-9.5,6,3,COMPANY,,,,CA,"Toronto, Ontario, Canada",www.recorder.ca
+2026-11-04T14:00:00Z,2026-11-04T14:00:00Z,192,4,-9.5,71,8,SENATE,,TEXAS,USA,IR,Iran,www.rutland-times.co.uk
+2026-11-04T14:00:00Z,2026-11-04T14:45:00Z,192,4,-9.5,30,3,GOVERNMENT,,CONGRESS,,IS,Israel,www.greenocktelegraph.co.uk
+2026-11-04T15:00:00Z,2026-11-04T15:45:00Z,180,4,-9.0,24,6,MOSCOW,RUS,,,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.bucksfreepress.co.uk
+2026-11-04T15:00:00Z,2026-11-04T15:45:00Z,190,4,-10.0,21,3,RUSSIAN,RUS,KYIV,UKR,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.news4jax.com
+2026-11-04T15:00:00Z,2026-11-04T15:30:00Z,192,4,-9.5,3,3,KYIV,UKR,CONGRESS,,IS,"Gaza, Israel (general), Israel",www.wvasfm.org
+2026-11-04T15:00:00Z,2026-11-04T15:30:00Z,192,4,-9.5,3,3,KYIV,UKR,CONGRESS,,IS,"Gaza, Israel (general), Israel",www.wvasfm.org
+2026-11-04T15:00:00Z,2026-11-04T15:45:00Z,180,4,-9.0,3,3,MOSCOW,RUS,,,RS,"Adygeysk, Adygeya, Russia",www.news4jax.com
+2026-11-04T16:00:00Z,2026-11-04T16:00:00Z,190,4,-10.0,40,8,POLICE,,UNITED KINGDOM,GBR,UK,"Belfast, Belfast, United Kingdom",www.oxfordmail.co.uk
+2026-11-04T17:00:00Z,2026-11-04T17:15:00Z,193,4,-10.0,24,4,POLICE,,UNITED STATES,USA,US,"Solano County, California, United States",foxsanantonio.com
+2026-11-04T17:00:00Z,2026-11-04T17:15:00Z,193,4,-10.0,4,4,POLICE,,ATTORNEY,,US,"Solano County, California, United States",foxsanantonio.com
+2026-11-04T18:00:00Z,2026-11-04T18:00:00Z,1821,4,-9.0,36,3,ATTORNEY,,,,US,"Tompkins County, New York, United States",wjactv.com
+2026-11-04T18:00:00Z,2026-11-04T18:00:00Z,1821,4,-9.0,30,3,ITHACA,GRC,COUNSEL,,US,"New York, United States",wjactv.com
+2026-11-04T18:00:00Z,2026-11-04T18:00:00Z,1821,4,-9.0,18,3,CRIMINAL,,,,US,"New York, United States",wjactv.com
+2026-11-04T18:00:00Z,2026-11-04T18:00:00Z,1821,4,-9.0,12,3,CRIMINAL,,UNITED STATES,USA,US,"New York, United States",wjactv.com
+2026-11-04T18:00:00Z,2026-11-04T18:00:00Z,1821,4,-9.0,12,3,UNITED STATES,USA,PROSECUTOR,,US,"New York, United States",wjactv.com
+2026-11-04T19:00:00Z,2026-11-04T19:00:00Z,180,4,-9.0,46,7,MOSCOW,RUS,,,UP,"Kiev, Ukraine (general), Ukraine",www.newsshopper.co.uk
+2026-11-04T22:00:00Z,2026-11-04T22:15:00Z,190,4,-10.0,32,4,PENNSYLVANIA,USA,,,US,"Franklin County, Pennsylvania, United States",www.10news.com
+2026-11-04T23:00:00Z,2026-11-04T23:15:00Z,190,4,-10.0,6,3,,,ATLANTA,USA,US,"Wilkes County, Georgia, United States",news3lv.com
+2026-11-05T00:00:00Z,2026-11-05T00:00:00Z,192,4,-9.5,60,6,,,HOUSE OF REPRESENTATIVES,,US,"Washington, District of Columbia, United States",news.wfsu.org
+2026-11-05T00:00:00Z,2026-11-05T00:00:00Z,193,4,-10.0,20,3,POLICE,,,,,,www.newhavenindependent.org
+2026-11-05T00:00:00Z,2026-11-05T00:00:00Z,190,4,-10.0,6,3,,,ATLANTA,USA,US,"Wilkes County, Georgia, United States",katu.com
+2026-11-05T01:00:00Z,2026-11-05T01:00:00Z,190,4,-10.0,12,3,,,IRAN,IRN,CA,"Toronto, Ontario, Canada",www.simcoe.com
+2026-11-05T03:00:00Z,2026-11-05T03:45:00Z,190,4,-10.0,96,6,EDUCATION MINIST,,SCHOOL,,AS,Australia,www.tenterfieldstar.com.au
+2026-11-05T03:00:00Z,2026-11-05T03:45:00Z,190,4,-10.0,24,6,AUSTRALIA,AUS,SCHOOL,,AS,Australia,www.tenterfieldstar.com.au
+2026-11-05T03:00:00Z,2026-11-05T03:45:00Z,180,4,-9.0,10,4,AUSTRALIA,AUS,,,AS,"Parramatta, New South Wales, Australia",www.dailyliberal.com.au
+2026-11-05T03:00:00Z,2026-11-05T03:45:00Z,180,4,-9.0,6,3,AUSTRALIA,AUS,,,AS,"Sydney, New South Wales, Australia",www.dailyliberal.com.au
+2026-11-05T05:00:00Z,2026-11-05T05:45:00Z,190,4,-10.0,6,3,ETHIOPIAN,ETH,GOVERNMENT,,US,"Washington, District of Columbia, United States",www.gulfcoastnewsnow.com
+2026-11-05T05:00:00Z,2026-11-05T05:45:00Z,190,4,-10.0,6,3,GOVERNMENT,,ETHIOPIAN,ETH,US,"Washington, District of Columbia, United States",www.gulfcoastnewsnow.com
+2026-11-05T06:00:00Z,2026-11-05T06:45:00Z,190,4,-10.0,40,7,,,COMPANY,,AS,"Hillcrest, Victoria, Australia",www.juneesoutherncross.com.au
+2026-11-05T06:00:00Z,2026-11-05T06:45:00Z,190,4,-10.0,30,6,,,COMPANY,,AS,"Hillcrest Primary School, South Australia, Australia",www.juneesoutherncross.com.au
+2026-11-05T13:00:00Z,2026-11-05T13:45:00Z,190,4,-10.0,24,3,ATHENS,GRC,VIENNA,AUT,AU,"Vienna, Wien, Austria",www.news4jax.com
+2026-11-05T13:00:00Z,2026-11-05T13:45:00Z,190,4,-10.0,6,3,MILAN,ITA,AUSTRIA,AUT,AU,"Vienna, Wien, Austria",www.news4jax.com
+2026-11-05T14:00:00Z,2026-11-05T14:45:00Z,1821,4,-9.0,40,4,WORKER,,,,,,www.lbc.co.uk
+2026-11-05T16:00:00Z,2026-11-05T16:30:00Z,193,4,-10.0,12,3,POLICE,,IOWA,USA,US,"Des Moines, Iowa, United States",www.wapt.com
+2026-11-05T17:00:00Z,2026-11-05T17:30:00Z,190,4,-10.0,24,3,IRAN,IRN,A US,USA,IR,Iran,www.bordermail.com.au
+2026-11-05T18:00:00Z,2026-11-05T18:45:00Z,193,4,-10.0,40,4,EMPLOYEE,,IOWA,USA,US,"Dallas, Texas, United States",www.reflector.com
+2026-11-05T18:00:00Z,2026-11-05T18:30:00Z,193,4,-10.0,30,3,EMPLOYEE,,IOWA,USA,US,"Des Moines, Iowa, United States",www.orlandosentinel.com
+2026-11-05T18:00:00Z,2026-11-05T18:30:00Z,193,4,-10.0,3,3,WORKER,,IOWA,USA,US,"Iowa, United States",www.orlandosentinel.com
+2026-11-05T20:00:00Z,2026-11-05T20:30:00Z,193,4,-10.0,8,4,TAMPA,USA,GUNMAN,,US,"Florida, United States",www.brandonsun.com
+2026-11-05T21:00:00Z,2026-11-05T21:15:00Z,193,4,-10.0,48,8,SYDNEY,AUS,HOSPITAL,,AS,"Sydney, New South Wales, Australia",www.macleayargus.com.au
+2026-11-05T21:00:00Z,2026-11-05T21:15:00Z,195,4,-10.0,32,8,AUSTRALIA,AUS,,,AS,"Sydney, New South Wales, Australia",www.macleayargus.com.au
+2026-11-05T21:00:00Z,2026-11-05T21:00:00Z,190,4,-10.0,12,4,SUPREME COURT,,,,US,"New York, United States",wwmt.com
+2026-11-05T21:00:00Z,2026-11-05T21:15:00Z,193,4,-10.0,10,5,UNITED STATES,USA,NURSE,,US,"New York, United States",cbs4local.com
+2026-11-05T21:00:00Z,2026-11-05T21:00:00Z,190,4,-10.0,8,4,UNITED STATES,USA,SUPREME COURT,,US,"New York, United States",wwmt.com
+2026-11-06T00:00:00Z,2026-11-06T00:00:00Z,180,4,-9.0,80,8,PRISON,,,,UK,United Kingdom,www.keighleynews.co.uk
+2026-11-06T00:00:00Z,2026-11-06T00:00:00Z,193,4,-10.0,54,3,GUNMAN,,TAMPA,USA,US,"Tampa, Florida, United States",www.wesh.com
+2026-11-06T00:00:00Z,2026-11-06T00:30:00Z,193,4,-10.0,14,3,AMERICAN,USA,,,US,"Washington, District of Columbia, United States",www.phillyvoice.com
+2026-11-06T00:00:00Z,2026-11-06T00:00:00Z,193,4,-10.0,6,3,UNITED STATES,USA,,,US,"Tampa, Florida, United States",www.rockymounttelegram.com
+2026-11-06T00:00:00Z,2026-11-06T00:00:00Z,193,4,-10.0,6,3,UNITED STATES,USA,,,US,"Hillsborough County, Florida, United States",www.rockymounttelegram.com
+2026-11-06T02:00:00Z,2026-11-06T02:15:00Z,190,4,-10.0,30,3,AUTHORITIES,,,,US,"Philadelphia, Pennsylvania, United States",13wham.com
+2026-11-06T04:00:00Z,2026-11-06T04:30:00Z,190,4,-10.0,48,6,AUSTRALIA,AUS,,,AS,"Craigieburn, Victoria, Australia",www.camdencourier.com.au
+2026-11-06T04:00:00Z,2026-11-06T04:30:00Z,182,4,-9.5,19,6,,,AUSTRALIA,AUS,AS,"Craigieburn, Victoria, Australia",www.camdencourier.com.au
+2026-11-06T05:00:00Z,2026-11-06T05:45:00Z,180,4,-9.0,8,3,UNITED KINGDOM,GBR,PRISON,,UK,"Southwark, Southwark, United Kingdom",www.walesonline.co.uk
+2026-11-06T10:00:00Z,2026-11-06T10:15:00Z,190,4,-10.0,30,3,VOTER,,ADMINISTRATION,,,,www.krcu.org
+2026-11-06T11:00:00Z,2026-11-06T11:00:00Z,180,4,-9.0,30,5,,,PRODUCER,,UK,"Southwark, Southwark, United Kingdom",www.malverngazette.co.uk
+2026-11-06T11:00:00Z,2026-11-06T11:00:00Z,180,4,-9.0,20,5,UNITED KINGDOM,GBR,PRODUCER,,UK,"Southwark, Southwark, United Kingdom",www.malverngazette.co.uk
+2026-11-06T13:00:00Z,2026-11-06T13:00:00Z,190,4,-10.0,50,5,KENYAN,KEN,,,KE,"Kilifi, Coast, Kenya",www.wimbledonguardian.co.uk
+2026-11-06T17:00:00Z,2026-11-06T17:45:00Z,190,4,-10.0,16,4,PENNSYLVANIA,USA,POLICE,,US,"Pennsylvania, United States",kval.com
+2026-11-06T17:00:00Z,2026-11-06T17:30:00Z,190,4,-10.0,15,3,PENNSYLVANIA,USA,POLICE,,US,"South Strabane, Pennsylvania, United States",wgxa.tv
+2026-11-06T19:00:00Z,2026-11-06T19:00:00Z,193,4,-10.0,30,3,POLICE OFFICER,,FIREFIGHTER,,,,www.mi-reporter.com
+2026-11-06T21:00:00Z,2026-11-06T21:45:00Z,190,4,-10.0,24,3,UKRAINE,UKR,RUSSIAN,RUS,RS,"Moscow, Moskva, Russia",www.dailyliberal.com.au
+2026-11-06T21:00:00Z,2026-11-06T21:45:00Z,192,4,-9.5,18,3,,,CONGRESS,,US,"Kentucky, United States",nebraska.tv
+2026-11-06T21:00:00Z,2026-11-06T21:30:00Z,1822,4,-9.0,15,3,MARYLAND,USA,DEPUTIES,,US,"Delaware, United States",wgme.com
+2026-11-06T21:00:00Z,2026-11-06T21:45:00Z,192,4,-9.5,12,3,UNITED STATES,USA,CONGRESS,,US,"Kentucky, United States",nebraska.tv
+2026-11-06T21:00:00Z,2026-11-06T21:15:00Z,190,4,-10.0,9,3,KYIV,UKR,RUSSIAN,RUS,RS,Russia,www.krtv.com
+2026-11-06T22:00:00Z,2026-11-06T22:30:00Z,190,4,-10.0,48,12,PHILIPPINE,PHL,PROSECUTOR,,RP,Philippines,www.warringtonguardian.co.uk
+2026-11-07T00:00:00Z,2026-11-07T00:00:00Z,193,4,-10.0,60,6,ISRAELI,ISR,RESIDENTS,,IS,"Kufr Qasim, HaMerkaz, Israel",www.wamc.org
+2026-11-07T00:00:00Z,2026-11-07T00:00:00Z,190,4,-10.0,54,9,MEXICO,MEX,PROSECUTOR,,RP,Philippines,www.impartialreporter.com
+2026-11-07T00:00:00Z,2026-11-07T00:00:00Z,190,4,-10.0,34,5,ADMINISTRATION,,,,US,"Florida, United States",www.fox32chicago.com
+2026-11-07T00:00:00Z,2026-11-07T00:00:00Z,190,4,-10.0,32,8,PHILIPPINE,PHL,PROSECUTOR,,RP,Philippines,www.yorkpress.co.uk
+2026-11-07T00:00:00Z,2026-11-07T00:00:00Z,190,4,-10.0,18,9,MEXICO,MEX,PROSECUTOR,,US,"Tampa, Florida, United States",www.impartialreporter.com
+2026-11-07T02:00:00Z,2026-11-07T02:45:00Z,190,4,-10.0,15,3,TEXAS,USA,,,US,"Texas, United States",www.wlky.com
+2026-11-07T09:00:00Z,2026-11-07T09:15:00Z,190,4,-10.0,27,9,MELBOURNE,AUS,,,AS,"Goulburn, New South Wales, Australia",www.irrigator.com.au
+2026-11-07T10:00:00Z,2026-11-07T10:30:00Z,180,4,-9.0,20,5,UNITED KINGDOM,GBR,,,UK,"Burnham, Somerset, United Kingdom",www.worcesternews.co.uk
+2026-11-07T12:00:00Z,2026-11-07T12:30:00Z,190,4,-10.0,78,3,DEFENSE ATTORNEY,,,,US,"Clark County, Nevada, United States",www.kmbc.com
+2026-11-07T12:00:00Z,2026-11-07T12:30:00Z,190,4,-10.0,12,3,DEFENSE ATTORNEY,,UNITED STATES,USA,US,"Clark County, Nevada, United States",www.kmbc.com
+2026-11-07T12:00:00Z,2026-11-07T12:30:00Z,190,4,-10.0,12,3,UNITED STATES,USA,,,US,"Clark County, Nevada, United States",www.kmbc.com
+2026-11-07T13:00:00Z,2026-11-07T13:15:00Z,192,4,-9.5,30,3,,,UNITED KINGDOM,GBR,UK,United Kingdom,www.thetelegraphandargus.co.uk
+2026-11-07T13:00:00Z,2026-11-07T13:15:00Z,190,4,-10.0,4,4,MEDIA,,MEDIA,,CH,"Beijing, Beijing, China",www.bignewsnetwork.com
+2026-11-07T16:00:00Z,2026-11-07T16:15:00Z,193,4,-10.0,140,14,POLICE,,PERPETRATOR,,UK,United Kingdom,www.countypress.co.uk
+2026-11-07T16:00:00Z,2026-11-07T16:00:00Z,193,4,-10.0,90,9,KRAKOW,POL,,,PL,"Warsaw, (PL67), Poland",www.herefordtimes.com
+2026-11-07T16:00:00Z,2026-11-07T16:00:00Z,193,4,-10.0,32,8,POLISH,POL,PERPETRATOR,,PL,"Warsaw, (PL67), Poland",www.herefordtimes.com
+2026-11-07T16:00:00Z,2026-11-07T16:00:00Z,190,4,-10.0,24,8,,,PERPETRATOR,,PL,"Warsaw, (PL67), Poland",www.herefordtimes.com
+2026-11-07T16:00:00Z,2026-11-07T16:00:00Z,193,4,-10.0,24,8,POLISH,POL,PERPETRATOR,,PL,"Warsaw, (PL67), Poland",www.herefordtimes.com
+2026-11-07T17:00:00Z,2026-11-07T17:30:00Z,1823,4,-10.0,20,4,,,NEW YORK,USA,US,"New York, United States",krcrtv.com
+2026-11-07T18:00:00Z,2026-11-07T18:00:00Z,193,4,-10.0,70,7,POLICE,,PERPETRATOR,,PL,"Mazovia, Poland (general), Poland",www.eveningnews24.co.uk
+2026-11-07T18:00:00Z,2026-11-07T18:00:00Z,193,4,-10.0,14,7,KRAKOW,POL,,,PL,"Warsaw, (PL67), Poland",www.eveningnews24.co.uk
+2026-11-07T19:00:00Z,2026-11-07T19:30:00Z,190,4,-10.0,12,3,UNITED STATES,USA,PUERTO RICO,USA,RQ,Puerto Rico,www.theage.com.au
+2026-11-07T19:00:00Z,2026-11-07T19:30:00Z,190,4,-10.0,12,3,PUERTO RICO,USA,UNITED STATES,USA,RQ,Puerto Rico,www.theage.com.au
+2026-11-07T20:00:00Z,2026-11-07T20:45:00Z,182,4,-9.5,140,20,KRAKOW,POL,GUNMAN,,PL,"Mazovia, Poland (general), Poland",www.greenocktelegraph.co.uk
+2026-11-07T20:00:00Z,2026-11-07T20:45:00Z,190,4,-10.0,60,20,POLICE,,AUTHORITIES,,PL,"Mazovia, Poland (general), Poland",www.greenocktelegraph.co.uk
+2026-11-07T20:00:00Z,2026-11-07T20:45:00Z,193,4,-10.0,60,20,POLICE,,AUTHORITIES,,PL,"Mazovia, Poland (general), Poland",www.greenocktelegraph.co.uk
+2026-11-07T20:00:00Z,2026-11-07T20:15:00Z,193,4,-10.0,40,8,POLISH,POL,,,PL,"Mazovia, Poland (general), Poland",www.surreycomet.co.uk
+2026-11-07T20:00:00Z,2026-11-07T20:15:00Z,193,4,-10.0,24,8,AUTHORITIES,,,,PL,"Mazovia, Poland (general), Poland",www.surreycomet.co.uk
+2026-11-07T21:00:00Z,2026-11-07T21:45:00Z,193,4,-10.0,90,3,GUNMAN,,TOURIST,,PL,Poland,www.theage.com.au
+2026-11-07T21:00:00Z,2026-11-07T21:45:00Z,193,4,-10.0,36,3,POLISH,POL,KRAKOW,POL,PL,Poland,www.theage.com.au
+2026-11-07T21:00:00Z,2026-11-07T21:45:00Z,1823,4,-10.0,30,3,,,MELBOURNE,AUS,AS,"Melbourne, Victoria, Australia",www.smh.com.au
+2026-11-07T21:00:00Z,2026-11-07T21:45:00Z,190,4,-10.0,30,3,GUNMAN,,TOURIST,,PL,Poland,www.theage.com.au
+2026-11-07T21:00:00Z,2026-11-07T21:30:00Z,193,4,-10.0,25,5,POLISH,POL,KRAKOW,POL,PL,"Warsaw, (PL67), Poland",www.clactonandfrintongazette.co.uk
+2026-11-07T22:00:00Z,2026-11-07T22:00:00Z,193,4,-10.0,24,4,UNITED KINGDOM,GBR,KRAKOW,POL,UK,"Burnham, Somerset, United Kingdom",www.surreycomet.co.uk
+2026-11-07T22:00:00Z,2026-11-07T22:30:00Z,190,4,-10.0,15,5,POLICE,,AUTHORITIES,,PL,Poland,www.lancashiretelegraph.co.uk
+2026-11-07T22:00:00Z,2026-11-07T22:30:00Z,193,4,-10.0,15,5,POLICE,,AUTHORITIES,,PL,Poland,www.lancashiretelegraph.co.uk
+2026-11-07T22:00:00Z,2026-11-07T22:00:00Z,193,4,-10.0,12,3,AUSTRALIA,AUS,AUSTRALIA,AUS,AS,"Northern Territory, Northern Territory, Australia",www.yasstribune.com.au
+2026-11-07T22:00:00Z,2026-11-07T22:00:00Z,193,4,-10.0,12,3,POLICE OFFICER,,AUSTRALIA,AUS,AS,"Northern Territory, Northern Territory, Australia",www.yasstribune.com.au
+2026-11-07T23:00:00Z,2026-11-07T23:45:00Z,193,4,-10.0,30,3,STUDENT,,KRAKOW,POL,PL,Poland,www.theage.com.au
+2026-11-08T00:00:00Z,2026-11-08T00:30:00Z,190,4,-10.0,90,9,GUNMAN,,KRAKOW,POL,UK,United Kingdom,www.leighjournal.co.uk
+2026-11-08T00:00:00Z,2026-11-08T00:00:00Z,182,4,-9.5,80,11,POLAND,POL,GUNMAN,,PL,Poland,www.bbc.co.uk
+2026-11-08T00:00:00Z,2026-11-08T00:30:00Z,193,4,-10.0,80,10,BRITON,GBR,POLAND,POL,PL,Poland,www.leighjournal.co.uk
+2026-11-08T00:00:00Z,2026-11-08T00:30:00Z,193,4,-10.0,72,9,POLICE,,HOSPITAL,,PL,Poland,www.leighjournal.co.uk
+2026-11-08T00:00:00Z,2026-11-08T00:30:00Z,190,4,-10.0,72,9,POLAND,POL,BRITON,GBR,UK,United Kingdom,www.leighjournal.co.uk
+2026-11-08T01:00:00Z,2026-11-08T01:30:00Z,193,4,-10.0,30,6,ARMED POLICE,,KRAKOW,POL,PL,"Warsaw, (PL67), Poland",www.tspr.org
+2026-11-08T01:00:00Z,2026-11-08T01:30:00Z,193,4,-10.0,15,6,POLICE,,KRAKOW,POL,PL,"Ostrowiec, Swietokrzyskie, Poland",nypost.com
+2026-11-08T06:00:00Z,2026-11-08T06:00:00Z,1823,4,-10.0,80,8,,,WORKER,,AS,"Melbourne, Victoria, Australia",www.bordermail.com.au
+2026-11-08T06:00:00Z,2026-11-08T06:30:00Z,193,4,-10.0,30,3,HOSPITAL,,UNIVERSITY,,,,www.wtae.com
+2026-11-08T10:00:00Z,2026-11-08T10:30:00Z,193,4,-10.0,96,12,BRITON,GBR,POLAND,POL,PL,Poland,www.newarkadvertiser.co.uk
+2026-11-08T10:00:00Z,2026-11-08T10:30:00Z,193,4,-10.0,20,10,BRITON,GBR,POLAND,POL,UK,United Kingdom,www.warringtonguardian.co.uk
+2026-11-08T11:00:00Z,2026-11-08T11:30:00Z,193,4,-10.0,38,5,BRITON,GBR,KRAKOW,POL,UK,United Kingdom,www.leaderlive.co.uk
+2026-11-08T11:00:00Z,2026-11-08T11:30:00Z,182,4,-9.5,36,4,KRAKOW,POL,AUTHORITIES,,AU,Austria,www.leaderlive.co.uk
+2026-11-08T11:00:00Z,2026-11-08T11:30:00Z,193,4,-10.0,19,4,KRAKOW,POL,BRITON,GBR,PL,"Ostrowiec Swietokrzyski, Swietokrzyskie, Poland",www.leaderlive.co.uk
+2026-11-08T11:00:00Z,2026-11-08T11:45:00Z,194,4,-10.0,18,3,SAUDI,SAU,,,IR,Iran,www.wgal.com
+2026-11-08T11:00:00Z,2026-11-08T11:30:00Z,193,4,-10.0,12,3,KRAKOW,POL,PERPETRATOR,,PL,"Ostrowiec Swietokrzyski, Swietokrzyskie, Poland",www.leaderlive.co.uk
+2026-11-08T12:00:00Z,2026-11-08T12:00:00Z,193,4,-10.0,74,9,BRITON,GBR,KRAKOW,POL,UK,"Knottingley, Wakefield, United Kingdom",www.surreycomet.co.uk
+2026-11-08T12:00:00Z,2026-11-08T12:00:00Z,193,4,-10.0,8,8,KRAKOW,POL,PERPETRATOR,,UK,"West Yorkshire, United Kingdom (general), United Kingdom",www.surreycomet.co.uk
+2026-11-08T17:00:00Z,2026-11-08T17:00:00Z,193,4,-10.0,50,5,POLISH,POL,BRITISH,GBR,PL,"Ostrowiec Swietokrzyski, Swietokrzyskie, Poland",www.thisisoxfordshire.co.uk
+2026-11-08T17:00:00Z,2026-11-08T17:00:00Z,190,4,-10.0,30,5,POLISH,POL,BRITISH,GBR,UK,United Kingdom,www.thisisoxfordshire.co.uk
+2026-11-08T17:00:00Z,2026-11-08T17:00:00Z,190,4,-10.0,20,5,POLAND,POL,UNITED KINGDOM,GBR,PL,"Ostrowiec Swietokrzyski, Swietokrzyskie, Poland",www.thisisoxfordshire.co.uk
+2026-11-08T18:00:00Z,2026-11-08T18:30:00Z,190,4,-10.0,54,9,TRANSPORTATION MINIST,,ASWAN,EGY,EG,"Cairo, Al Qahirah, Egypt",www.southwalesguardian.co.uk
+2026-11-08T23:00:00Z,2026-11-08T23:00:00Z,192,4,-9.5,32,8,NVIDIA,USA,CHINA,CHN,CH,"Beijing, Beijing, China",katv.com
+2026-11-08T23:00:00Z,2026-11-08T23:00:00Z,190,4,-10.0,24,4,,,PARAGUAYAN,PRY,PA,Paraguay,www.newyorkstatesman.com
+2026-11-08T23:00:00Z,2026-11-08T23:00:00Z,190,4,-10.0,24,4,PARAGUAYAN,PRY,,,PA,Paraguay,www.newyorkstatesman.com
+2026-11-08T23:00:00Z,2026-11-08T23:30:00Z,182,4,-9.5,12,3,UNITED STATES,USA,UNITED STATES,USA,US,"Winston-Salem, North Carolina, United States",www.clickorlando.com
+2026-11-08T23:00:00Z,2026-11-08T23:00:00Z,190,4,-10.0,8,4,PARAGUAYAN,PRY,PARAGUAY,PRY,PA,Paraguay,www.newyorkstatesman.com
+2026-11-09T00:00:00Z,2026-11-09T00:45:00Z,190,4,-10.0,75,5,IRAN,IRN,RIYADH,SAU,IR,Iran,www.illawarramercury.com.au
+2026-11-09T00:00:00Z,2026-11-09T00:00:00Z,190,4,-10.0,49,7,TRANSPORTATION MINIST,,ASWAN,EGY,EG,"Cairo, Al Qahirah, Egypt",www.borehamwoodtimes.co.uk
+2026-11-09T00:00:00Z,2026-11-09T00:00:00Z,190,4,-10.0,36,6,,,PARAGUAYAN,PRY,PA,Paraguay,www.bostonstar.com
+2026-11-09T00:00:00Z,2026-11-09T00:00:00Z,190,4,-10.0,36,6,PARAGUAYAN,PRY,,,PA,Paraguay,www.bostonstar.com
+2026-11-09T00:00:00Z,2026-11-09T00:00:00Z,190,4,-10.0,21,7,,,ASWAN,EGY,EG,"Cairo, Al Qahirah, Egypt",www.borehamwoodtimes.co.uk
+2026-11-09T06:00:00Z,2026-11-09T06:00:00Z,190,4,-10.0,24,3,FRANCE,FRA,AUSTRALIA,AUS,AS,"Brisbane, Queensland, Australia",www.inverelltimes.com.au
+2026-11-09T06:00:00Z,2026-11-09T06:00:00Z,190,4,-10.0,3,3,AUSTRALIA,AUS,,,AS,"Toowoomba, Queensland, Australia",www.inverelltimes.com.au
+2026-11-09T06:00:00Z,2026-11-09T06:00:00Z,190,4,-10.0,3,3,AUSTRALIA,AUS,AUSTRALIA,AUS,AS,"Brisbane, Queensland, Australia",www.inverelltimes.com.au
+2026-11-09T06:00:00Z,2026-11-09T06:00:00Z,190,4,-10.0,3,3,AUSTRALIA,AUS,AUSTRALIA,AUS,AS,"Toowoomba, Queensland, Australia",www.inverelltimes.com.au
+2026-11-09T07:00:00Z,2026-11-09T07:00:00Z,193,4,-10.0,130,13,BRITON,GBR,KRAKOW,POL,UK,United Kingdom,www.somersetcountygazette.co.uk
+2026-11-09T07:00:00Z,2026-11-09T07:00:00Z,190,4,-10.0,130,13,BRITISH,GBR,GUNMAN,,PL,"Ostrowiec Swietokrzyski, Swietokrzyskie, Poland",www.somersetcountygazette.co.uk
+2026-11-09T07:00:00Z,2026-11-09T07:00:00Z,193,4,-10.0,130,13,POLISH,POL,BRITISH,GBR,PL,"Ostrowiec Swietokrzyski, Swietokrzyskie, Poland",www.somersetcountygazette.co.uk
+2026-11-09T07:00:00Z,2026-11-09T07:00:00Z,182,4,-9.5,117,13,KRAKOW,POL,AUTHORITIES,,AU,Austria,www.somersetcountygazette.co.uk
+2026-11-09T07:00:00Z,2026-11-09T07:00:00Z,193,4,-10.0,65,13,KRAKOW,POL,PERPETRATOR,,UK,United Kingdom,www.somersetcountygazette.co.uk
+2026-11-09T10:00:00Z,2026-11-09T10:15:00Z,1821,4,-9.0,12,3,UNITED STATES,USA,,,US,"Hollywood, California, United States",www.halsteadgazette.co.uk
+2026-11-09T12:00:00Z,2026-11-09T12:30:00Z,180,4,-9.0,110,11,ACTOR,,,,,,www.wandsworthguardian.co.uk
+2026-11-09T16:00:00Z,2026-11-09T16:45:00Z,1832,4,-10.0,52,10,DISSIDENT,,IRELAND,IRL,EI,"Bundoran, Donegal, Ireland",www.wimbledonguardian.co.uk
+2026-11-09T16:00:00Z,2026-11-09T16:45:00Z,1832,4,-10.0,28,7,DISSIDENT,,UNITED KINGDOM,GBR,EI,"Bundoran, Donegal, Ireland",www.wimbledonguardian.co.uk
+2026-11-09T16:00:00Z,2026-11-09T16:45:00Z,1832,4,-10.0,14,7,DISSIDENT,,IRELAND,IRL,EI,"Bundoran, Donegal, Ireland",www.wimbledonguardian.co.uk
+2026-11-09T17:00:00Z,2026-11-09T17:30:00Z,190,4,-10.0,70,7,FOREIGN MINIST,,IRAN,IRN,FR,"Barrot, Auvergne, France",katv.com
+2026-11-09T17:00:00Z,2026-11-09T17:00:00Z,190,4,-10.0,24,6,UNITED STATES,USA,,,AF,Afghanistan,okcfox.com
+2026-11-09T17:00:00Z,2026-11-09T17:00:00Z,190,4,-10.0,6,3,GUNMAN,,,,AS,"Perth, Western Australia, Australia",www.camdencourier.com.au
+2026-11-09T18:00:00Z,2026-11-09T18:00:00Z,190,4,-10.0,48,7,UNITED KINGDOM,GBR,,,UK,"Inverkip, Inverclyde, United Kingdom",www.southwalesguardian.co.uk
+2026-11-09T18:00:00Z,2026-11-09T18:00:00Z,190,4,-10.0,20,5,UNITED KINGDOM,GBR,SCOTLAND,GBR,UK,"Inverkip, Inverclyde, United Kingdom",www.southwalesguardian.co.uk
+2026-11-09T19:00:00Z,2026-11-09T19:00:00Z,191,4,-9.5,30,3,LONDON,GBR,,,,,www.gazette-news.co.uk
+2026-11-09T20:00:00Z,2026-11-09T20:00:00Z,186,4,-10.0,48,8,LAWYER,,,,US,"Utah, United States",wwmt.com
+2026-11-09T20:00:00Z,2026-11-09T20:00:00Z,186,4,-10.0,32,8,LAWYER,,UNITED STATES,USA,US,"Utah, United States",wwmt.com
+2026-11-09T20:00:00Z,2026-11-09T20:00:00Z,186,4,-10.0,5,5,UTAH,USA,ACTIVIST,,US,"Utah, United States",wwmt.com
+2026-11-09T21:00:00Z,2026-11-09T21:30:00Z,190,4,-10.0,6,3,UNITED STATES,USA,,,US,"Plymouth County, Massachusetts, United States",www.dailycamera.com
+2026-11-09T21:00:00Z,2026-11-09T21:30:00Z,190,4,-10.0,6,3,UNITED STATES,USA,JUDGE,,US,"Plymouth County, Massachusetts, United States",www.dailycamera.com
+2026-11-10T00:00:00Z,2026-11-10T00:00:00Z,180,4,-9.0,60,6,CRIMINAL,,,,,,caledoniacourier.com
+2026-11-10T00:00:00Z,2026-11-10T00:00:00Z,180,4,-9.0,50,5,CRIMINAL,,,,CA,"Okanagan, British Columbia, Canada",sookenewsmirror.com
+2026-11-10T00:00:00Z,2026-11-10T00:00:00Z,192,4,-9.5,50,6,UNITED STATES,USA,,,US,"Big Bend, Texas, United States",www.hometownregister.com
+2026-11-10T00:00:00Z,2026-11-10T00:00:00Z,180,4,-9.0,32,5,CANADA,CAN,INDIGENOUS,,CA,"Okanagan, British Columbia, Canada",interior-news.com
+2026-11-10T00:00:00Z,2026-11-10T00:00:00Z,192,4,-9.5,30,3,THE US,USA,MEXICO,MEX,MX,Mexico,www.kztv10.com
+2026-11-10T03:00:00Z,2026-11-10T03:00:00Z,190,4,-10.0,48,6,,,AUSTRALIA,AUS,AS,"Brisbane, Queensland, Australia",www.camdencourier.com.au
+2026-11-10T03:00:00Z,2026-11-10T03:00:00Z,190,4,-10.0,18,6,POLICE,,,,AS,"Toowoomba, Queensland, Australia",www.camdencourier.com.au
+2026-11-10T07:00:00Z,2026-11-10T07:45:00Z,193,4,-10.0,50,5,POLAND,POL,,,PL,"Warsaw, (PL67), Poland",www.milwaukeesun.com
+2026-11-10T11:00:00Z,2026-11-10T11:30:00Z,190,4,-10.0,30,3,GUNMAN,,,,,,www.brisbanetimes.com.au
+2026-11-10T12:00:00Z,2026-11-10T12:00:00Z,185,4,-8.0,16,8,UNITED KINGDOM,GBR,PRESIDENT,,UK,"London, London, City of, United Kingdom",www.echo-news.co.uk
+2026-11-10T12:00:00Z,2026-11-10T12:00:00Z,185,4,-8.0,16,8,UNITED STATES,USA,PRESIDENT,,UK,"London, London, City of, United Kingdom",www.echo-news.co.uk
+2026-11-10T13:00:00Z,2026-11-10T13:15:00Z,1821,4,-9.0,18,3,GANG,,NEW YORK,USA,US,"New York, United States",se933.com
+2026-11-10T17:00:00Z,2026-11-10T17:15:00Z,192,4,-9.5,18,3,TENNESSEE,USA,,,US,"Michigan, United States",www.easy931miami.com
+2026-11-10T18:00:00Z,2026-11-10T18:15:00Z,190,4,-10.0,16,4,UNITED STATES,USA,UNITED STATES,USA,US,"Nevada, United States",foxbaltimore.com
+2026-11-10T18:00:00Z,2026-11-10T18:15:00Z,190,4,-10.0,8,4,UNITED STATES,USA,,,US,"Nevada, United States",foxbaltimore.com
+2026-11-10T19:00:00Z,2026-11-10T19:30:00Z,190,4,-10.0,30,3,HALLE,DEU,FIRE DEPARTMENT,,US,"California, United States",www.wcbe.org
+2026-11-10T19:00:00Z,2026-11-10T19:30:00Z,190,4,-10.0,30,3,FIRE DEPARTMENT,,HALLE,DEU,US,"California, United States",www.wcbe.org
+2026-11-10T20:00:00Z,2026-11-10T20:30:00Z,190,4,-10.0,18,3,BOSTON,USA,POLICE OFFICER,,US,"Boston, Massachusetts, United States",www.courant.com
+2026-11-10T20:00:00Z,2026-11-10T20:30:00Z,190,4,-10.0,12,3,PROSECUTOR,,UNITED STATES,USA,US,"Boston, Massachusetts, United States",www.courant.com
+2026-11-10T20:00:00Z,2026-11-10T20:30:00Z,190,4,-10.0,6,3,POLICE OFFICER,,UNITED STATES,USA,US,"Boston, Massachusetts, United States",www.courant.com
+2026-11-10T20:00:00Z,2026-11-10T20:30:00Z,190,4,-10.0,6,3,BOSTON,USA,UNITED STATES,USA,US,"Boston, Massachusetts, United States",www.courant.com
+2026-11-10T20:00:00Z,2026-11-10T20:30:00Z,190,4,-10.0,6,3,MASSACHUSETTS,USA,UNITED STATES,USA,US,"Massachusetts, United States",www.aol.com
+2026-11-10T21:00:00Z,2026-11-10T21:30:00Z,190,4,-10.0,80,4,CRIMINAL,,POLICE,,AS,"Sydney, New South Wales, Australia",www.gloucesteradvocate.com.au
+2026-11-10T21:00:00Z,2026-11-10T21:45:00Z,190,4,-10.0,9,3,,,UNITED STATES,USA,US,"Brooklyn, Illinois, United States",www.fox29.com
+2026-11-10T21:00:00Z,2026-11-10T21:45:00Z,190,4,-10.0,6,3,UNITED STATES,USA,,,US,"Illinois, United States",www.fox29.com
+2026-11-10T21:00:00Z,2026-11-10T21:45:00Z,190,4,-10.0,3,3,UNITED STATES,USA,,,US,"Brooklyn, Illinois, United States",www.fox29.com
+2026-11-10T22:00:00Z,2026-11-10T22:00:00Z,190,4,-10.0,30,5,AUSTRALIA,AUS,DEFENCE MINIST,,AS,"Pozieres, Queensland, Australia",www.mandurahmail.com.au
+2026-11-10T22:00:00Z,2026-11-10T22:00:00Z,190,4,-10.0,30,5,DEFENCE MINIST,,AUSTRALIA,AUS,AS,"Sydney, New South Wales, Australia",www.mandurahmail.com.au
+2026-11-10T22:00:00Z,2026-11-10T22:30:00Z,190,4,-10.0,30,3,IRAN,IRN,UNITED KINGDOM,GBR,IR,"Tehran, Tehran, Iran",www.easternriverinachronicle.com.au
+2026-11-10T22:00:00Z,2026-11-10T22:30:00Z,190,4,-10.0,12,3,IRAN,IRN,BRITAIN,GBR,UK,"Fairford, Gloucestershire, United Kingdom",www.easternriverinachronicle.com.au
+2026-11-10T22:00:00Z,2026-11-10T22:00:00Z,190,4,-10.0,10,5,AUSTRALIA,AUS,AUSTRALIA,AUS,AS,"Pozieres, Queensland, Australia",www.mandurahmail.com.au
+2026-11-11T00:00:00Z,2026-11-11T00:00:00Z,190,4,-10.0,70,7,,,SPAIN,ESP,SP,"Madrid, Madrid, Spain",www.theargus.co.uk
+2026-11-11T00:00:00Z,2026-11-11T00:00:00Z,190,4,-10.0,60,3,CRIMINAL,,POLICE,,AS,"Sydney, New South Wales, Australia",www.edenmagnet.com.au
+2026-11-11T00:00:00Z,2026-11-11T00:00:00Z,190,4,-10.0,50,5,POLICE,,SYDNEY,AUS,AS,"Sydney, New South Wales, Australia",www.areanews.com.au
+2026-11-11T00:00:00Z,2026-11-11T00:00:00Z,180,4,-9.0,36,9,UNITED KINGDOM,GBR,,,UK,"London, London, City of, United Kingdom",www.hertsad.co.uk
+2026-11-11T00:00:00Z,2026-11-11T00:00:00Z,190,4,-10.0,18,3,AUSTRALIA,AUS,DEFENCE MINIST,,AS,"Pozieres, Queensland, Australia",www.crookwellgazette.com.au
+2026-11-11T02:00:00Z,2026-11-11T02:30:00Z,190,4,-10.0,50,5,SCHOOL,,,,AS,"Melbourne, Victoria, Australia",www.mandurahmail.com.au
+2026-11-11T02:00:00Z,2026-11-11T02:15:00Z,192,4,-9.5,12,3,UNITED STATES,USA,CONGRESS,,IR,Iran,www.vtcng.com
+2026-11-11T04:00:00Z,2026-11-11T04:00:00Z,190,4,-10.0,24,4,AUSTRALIA,AUS,LIEUTENANT,,AS,"Pozieres, Queensland, Australia",www.moreechampion.com.au
+2026-11-11T04:00:00Z,2026-11-11T04:00:00Z,190,4,-10.0,24,4,LIEUTENANT,,AUSTRALIA,AUS,AS,"Pozieres, Queensland, Australia",www.moreechampion.com.au
+2026-11-11T04:00:00Z,2026-11-11T04:15:00Z,190,4,-10.0,18,3,,,ACTOR,,US,"Puerto Rico, United States",1065thebuzz.com
+2026-11-11T04:00:00Z,2026-11-11T04:15:00Z,190,4,-10.0,18,3,ACTOR,,,,US,"Puerto Rico, United States",1065thebuzz.com
+2026-11-11T04:00:00Z,2026-11-11T04:00:00Z,190,4,-10.0,9,3,,,JOURNALIST,,RS,"Kremlin, Moskva, Russia",www.upr.org
+2026-11-11T05:00:00Z,2026-11-11T05:30:00Z,190,4,-10.0,18,3,,,AUSTRALIA,AUS,AS,"Teralba, New South Wales, Australia",www.brisbanetimes.com.au
+2026-11-11T05:00:00Z,2026-11-11T05:30:00Z,193,4,-10.0,18,3,AUSTRALIA,AUS,,,AS,"Randwick, New South Wales, Australia",www.brisbanetimes.com.au
+2026-11-11T05:00:00Z,2026-11-11T05:30:00Z,190,4,-10.0,6,3,,,AUSTRALIA,AUS,AS,"Sydney, New South Wales, Australia",www.brisbanetimes.com.au
+2026-11-11T05:00:00Z,2026-11-11T05:30:00Z,193,4,-10.0,6,3,AUSTRALIA,AUS,,,AS,"Sydney, New South Wales, Australia",www.brisbanetimes.com.au
+2026-11-11T06:00:00Z,2026-11-11T06:45:00Z,193,4,-10.0,30,3,COMPANY,,,,AS,"Leonora, Western Australia, Australia",www.brisbanetimes.com.au
+2026-11-11T07:00:00Z,2026-11-11T07:15:00Z,181,4,-9.0,30,3,NASHVILLE,USA,,,,,www.1007thetiger.com
+2026-11-11T07:00:00Z,2026-11-11T07:45:00Z,190,4,-10.0,22,3,CONGO,COG,HEALTH MINIST,,CF,Congo,panow.com
+2026-11-11T12:00:00Z,2026-11-11T12:30:00Z,193,4,-10.0,15,3,UKRAINIAN,UKR,LENINGRAD,RUS,UP,"Vnukovo, Krym, Avtonomna Respublika, Ukraine",abcnews.com
+2026-11-11T12:00:00Z,2026-11-11T12:30:00Z,193,4,-10.0,9,3,UKRAINIAN,UKR,RUSSIA,RUS,RS,"Leningrad, Sankt-Peterburg, Russia",abcnews.com
+2026-11-11T12:00:00Z,2026-11-11T12:30:00Z,190,4,-10.0,6,3,UKRAINE,UKR,RUSSIA,RUS,UP,"Kyiv, Kyyiv, Misto, Ukraine",abcnews.com
+2026-11-11T13:00:00Z,2026-11-11T13:15:00Z,190,4,-10.0,120,11,POLISH,POL,SCOTTISH,,PL,Poland,www.aol.co.uk
+2026-11-11T13:00:00Z,2026-11-11T13:15:00Z,193,4,-10.0,100,10,SCOTTISH,,KRAKOW,POL,UK,United Kingdom,www.herefordtimes.com
+2026-11-11T14:00:00Z,2026-11-11T14:30:00Z,190,4,-10.0,140,14,POLISH,POL,BRITISH,GBR,PL,Poland,www.lancashiretelegraph.co.uk
+2026-11-11T14:00:00Z,2026-11-11T14:30:00Z,193,4,-10.0,140,14,SCOTTISH,,KRAKOW,POL,UK,"Prestwick, South Ayrshire, United Kingdom",www.lancashiretelegraph.co.uk
+2026-11-11T14:00:00Z,2026-11-11T14:30:00Z,193,4,-10.0,104,13,POLICE,,GUNMAN,,UK,"Prestwick, South Ayrshire, United Kingdom",www.lancashiretelegraph.co.uk
+2026-11-11T14:00:00Z,2026-11-11T14:30:00Z,193,4,-10.0,84,14,UNITED KINGDOM,GBR,POLISH,POL,PL,Poland,www.lancashiretelegraph.co.uk
+2026-11-11T14:00:00Z,2026-11-11T14:30:00Z,190,4,-10.0,84,14,UNITED KINGDOM,GBR,GUNMAN,,UK,"Prestwick, South Ayrshire, United Kingdom",www.lancashiretelegraph.co.uk
+2026-11-11T16:00:00Z,2026-11-11T16:00:00Z,190,4,-10.0,150,15,HOSPITAL,,POLICE,,US,"Los Angeles, California, United States",www.sthelensstar.co.uk
+2026-11-11T17:00:00Z,2026-11-11T17:30:00Z,190,4,-10.0,20,3,REBEL GROUP,,CONGO,COG,UG,Uganda,abcnews.com
+2026-11-11T17:00:00Z,2026-11-11T17:00:00Z,180,4,-9.0,18,3,WASHINGTON,USA,IRAN,IRN,IR,Iran,foxbaltimore.com
+2026-11-11T18:00:00Z,2026-11-11T18:00:00Z,190,4,-10.0,11,3,RUSSIA,RUS,,,RS,"Buryatia, Buryatiya, Russia",www.easternriverinachronicle.com.au
+2026-11-11T19:00:00Z,2026-11-11T19:30:00Z,195,4,-10.0,20,4,AIRCRAFT CARRIER,,,,UK,"London, London, City of, United Kingdom",www.theage.com.au
+2026-11-11T19:00:00Z,2026-11-11T19:30:00Z,195,4,-10.0,20,4,AIRCRAFT CARRIER,,NATO,WST,UK,"London, London, City of, United Kingdom",www.theage.com.au
+2026-11-11T19:00:00Z,2026-11-11T19:45:00Z,180,4,-9.0,15,3,HOSPITAL,,,,US,"South Carolina, United States",13wham.com
+2026-11-11T19:00:00Z,2026-11-11T19:30:00Z,193,4,-10.0,12,4,GHANAIAN,GHA,SCHOOL,,GH,Ghana,www.crossville-chronicle.com
+2026-11-11T19:00:00Z,2026-11-11T19:30:00Z,190,4,-10.0,12,4,MALE,MDV,,,US,"New York, United States",www.crossville-chronicle.com
+2026-11-11T20:00:00Z,2026-11-11T20:45:00Z,193,4,-10.0,42,7,GHANAIAN,GHA,SCHOOL,,US,"New York, United States",upnorthlive.com
+2026-11-11T20:00:00Z,2026-11-11T20:45:00Z,193,4,-10.0,42,7,NEW YORK,USA,GHANAIAN,GHA,GH,Ghana,upnorthlive.com
+2026-11-11T20:00:00Z,2026-11-11T20:45:00Z,193,4,-10.0,28,7,NEW YORK,USA,GHANA,GHA,GH,Ghana,upnorthlive.com
+2026-11-11T20:00:00Z,2026-11-11T20:45:00Z,193,4,-10.0,14,7,GHANAIAN,GHA,SCHOOL,,GH,Ghana,upnorthlive.com
+2026-11-11T21:00:00Z,2026-11-11T21:15:00Z,190,4,-10.0,15,3,DALLAS,USA,,,US,"Dallas County, Texas, United States",allhiphop.com
+2026-11-11T21:00:00Z,2026-11-11T21:15:00Z,190,4,-10.0,8,3,,,UNITED STATES,USA,US,"Dallas County, Texas, United States",allhiphop.com
+2026-11-11T21:00:00Z,2026-11-11T21:30:00Z,190,4,-10.0,3,3,IRAN,IRN,,,IR,"Tehran, Tehran, Iran",foxrochester.com
+2026-11-12T00:00:00Z,2026-11-12T00:00:00Z,180,4,-9.0,30,3,DALLAS,USA,GUNMAN,,US,"Dallas, Texas, United States",www.kwtx.com
+2026-11-12T00:00:00Z,2026-11-12T00:00:00Z,180,4,-9.0,12,3,UNITED STATES,USA,,,US,"Washington, District of Columbia, United States",www.wgauradio.com
+2026-11-12T00:00:00Z,2026-11-12T00:15:00Z,190,4,-10.0,10,4,BARCELONA,ESP,SPANISH,ESP,SP,"Barcelona, Comunidad Autonoma de Cataluna, Spain",www.odt.co.nz
+2026-11-12T00:00:00Z,2026-11-12T00:00:00Z,192,4,-9.5,9,3,SPAIN,ESP,,,SP,Spain,v1019.com
+2026-11-12T01:00:00Z,2026-11-12T01:30:00Z,190,4,-10.0,13,4,AUSTRALIA,AUS,,,AS,"Brisbane, Queensland, Australia",www.brisbanetimes.com.au
+2026-11-12T06:00:00Z,2026-11-12T06:15:00Z,190,4,-10.0,21,3,SYDNEY,AUS,MEDIA,,AS,"Sydney, New South Wales, Australia",www.camdencourier.com.au
+2026-11-12T07:00:00Z,2026-11-12T07:15:00Z,193,4,-10.0,16,3,UNITED STATES,USA,,,US,"Utah, United States",www.thescore1260.com
+2026-11-12T08:00:00Z,2026-11-12T08:45:00Z,186,4,-10.0,42,7,PRODUCER,,,,US,"New York, United States",www.islingtongazette.co.uk
+2026-11-12T08:00:00Z,2026-11-12T08:45:00Z,186,4,-10.0,24,6,PRODUCER,,,,EI,Ireland,www.islingtongazette.co.uk
+2026-11-12T08:00:00Z,2026-11-12T08:45:00Z,190,4,-10.0,24,3,MONGOLIA,MNG,MALAYSIA,MYS,AS,Australia,www.stardem.com
+2026-11-12T08:00:00Z,2026-11-12T08:45:00Z,193,4,-10.0,12,3,,,MALAYSIA,MYS,MY,"Kuala Lumpur, Kuala Lumpur, Malaysia",www.stardem.com
+2026-11-12T08:00:00Z,2026-11-12T08:45:00Z,190,4,-10.0,6,3,MONGOLIA,MNG,MALAYSIA,MYS,MY,"Kuala Lumpur, Kuala Lumpur, Malaysia",www.stardem.com
+2026-11-12T10:00:00Z,2026-11-12T10:30:00Z,193,4,-10.0,15,5,ATTORNEY,,,,US,"Mississippi, United States",www.wsiu.org
+2026-11-12T10:00:00Z,2026-11-12T10:30:00Z,193,4,-10.0,10,5,UNITED STATES,USA,,,US,"Mississippi, United States",www.wsiu.org
+2026-11-12T10:00:00Z,2026-11-12T10:30:00Z,193,4,-10.0,10,5,UNITED STATES,USA,,,US,"Mississippi, United States",www.wsiu.org
+2026-11-12T12:00:00Z,2026-11-12T12:00:00Z,186,4,-10.0,18,3,CHINESE,CHN,NVIDIA,USA,CH,"Huang Le, Jiangxi, China",www.goskagit.com
+2026-11-12T12:00:00Z,2026-11-12T12:00:00Z,186,4,-10.0,12,3,CHINESE,CHN,NVIDIA,USA,CH,"Huang Le, Jiangxi, China",www.goskagit.com
+2026-11-12T14:00:00Z,2026-11-12T14:15:00Z,193,4,-10.0,31,8,POLICE,,,,US,"Logan Circle, District of Columbia, United States",cbs4local.com
+2026-11-12T14:00:00Z,2026-11-12T14:15:00Z,193,4,-10.0,30,8,POLICE,,WASHINGTON,USA,US,"White House, District of Columbia, United States",cbs4local.com
+2026-11-12T14:00:00Z,2026-11-12T14:45:00Z,186,4,-10.0,24,4,CHINESE,CHN,NVIDIA,USA,CH,China,www.barryanddistrictnews.co.uk
+2026-11-12T14:00:00Z,2026-11-12T14:45:00Z,186,4,-10.0,10,5,CHINESE,CHN,UNITED STATES,USA,US,"Texas, United States",www.barryanddistrictnews.co.uk
+2026-11-12T14:00:00Z,2026-11-12T14:45:00Z,186,4,-10.0,8,4,CHINESE,CHN,NVIDIA,USA,CH,China,www.barryanddistrictnews.co.uk
+2026-11-12T15:00:00Z,2026-11-12T15:00:00Z,180,4,-9.0,20,5,PRESIDENT,,UNITED STATES,USA,US,"Logan Circle, District of Columbia, United States",www.bridgwatermercury.co.uk
+2026-11-12T16:00:00Z,2026-11-12T16:15:00Z,193,4,-10.0,15,3,WASHINGTON,USA,,,US,"Washington, United States",www.wcvb.com
+2026-11-12T16:00:00Z,2026-11-12T16:15:00Z,193,4,-10.0,12,3,WASHINGTON,USA,,,US,"Brooklyn, Washington, United States",www.wcvb.com
+2026-11-12T17:00:00Z,2026-11-12T17:15:00Z,193,4,-10.0,20,4,NEIGHBORHOOD,,THE WHITE HOUSE,USA,US,"Logan Circle, District of Columbia, United States",www.union-bulletin.com
+2026-11-12T17:00:00Z,2026-11-12T17:15:00Z,193,4,-10.0,16,4,NEIGHBORHOOD,,UNITED STATES,USA,US,"Logan Circle, District of Columbia, United States",www.union-bulletin.com
+2026-11-12T19:00:00Z,2026-11-12T19:00:00Z,190,4,-10.0,21,7,POLICE,,KING,,UK,"Southport, Sefton, United Kingdom",www.chesterstandard.co.uk
+2026-11-12T23:00:00Z,2026-11-12T23:45:00Z,190,4,-10.0,12,3,THIEVES,,AUSTRALIA,AUS,AS,"Byron Bay, New South Wales, Australia",www.theage.com.au
+2026-11-12T23:00:00Z,2026-11-12T23:45:00Z,190,4,-10.0,12,3,THIEVES,,AUSTRALIA,AUS,AS,"Sydney, New South Wales, Australia",www.theage.com.au
+2026-11-12T23:00:00Z,2026-11-12T23:45:00Z,190,4,-10.0,6,3,THIEVES,,,,AS,"Sydney, New South Wales, Australia",www.theage.com.au
+2026-11-13T00:00:00Z,2026-11-13T00:15:00Z,190,4,-10.0,16,3,,,POLICE,,US,"Washington, District of Columbia, United States",www.wxii12.com
+2026-11-13T01:00:00Z,2026-11-13T01:15:00Z,190,4,-10.0,18,3,CRIMINAL,,PRIME MINISTER,,GH,Ghana,www.brisbanetimes.com.au
+2026-11-13T01:00:00Z,2026-11-13T01:15:00Z,190,4,-10.0,6,3,AUSTRALIA,AUS,PRIME MINISTER,,GH,Ghana,www.brisbanetimes.com.au
+2026-11-13T01:00:00Z,2026-11-13T01:15:00Z,190,4,-10.0,3,3,AUSTRALIA,AUS,PRIME MINISTER,,AS,"Sydney, New South Wales, Australia",www.brisbanetimes.com.au
+2026-11-13T04:00:00Z,2026-11-13T04:00:00Z,190,4,-10.0,50,5,,,PROTESTER,,AS,Australia,www.moreechampion.com.au
+2026-11-13T04:00:00Z,2026-11-13T04:00:00Z,190,4,-10.0,30,5,PROTESTER,,,,AS,Australia,www.moreechampion.com.au
+2026-11-13T04:00:00Z,2026-11-13T04:45:00Z,190,4,-10.0,30,5,,,PREMIER,,AS,"Prahran, Victoria, Australia",www.illawarramercury.com.au
+2026-11-13T04:00:00Z,2026-11-13T04:45:00Z,190,4,-10.0,30,5,PREMIER,,,,AS,"Prahran, Victoria, Australia",www.illawarramercury.com.au
+2026-11-13T04:00:00Z,2026-11-13T04:45:00Z,190,4,-10.0,30,5,SUPREME COURT,,,,AS,"Sydney, New South Wales, Australia",www.illawarramercury.com.au
+2026-11-13T06:00:00Z,2026-11-13T06:30:00Z,180,4,-9.0,12,3,AUSTRALIA,AUS,,,AS,"Pittwater, New South Wales, Australia",www.brisbanetimes.com.au
+2026-11-13T07:00:00Z,2026-11-13T07:15:00Z,193,4,-10.0,12,3,POLICE,,AUSTRALIA,AUS,AS,"Sydney, New South Wales, Australia",www.goulburnpost.com.au
+2026-11-13T13:00:00Z,2026-11-13T13:15:00Z,190,4,-10.0,44,5,RUSSIA,RUS,UKRAINE,UKR,FR,"Barrot, Auvergne, France",www.philippinetimes.com
+2026-11-13T13:00:00Z,2026-11-13T13:15:00Z,190,4,-10.0,30,5,UKRAINE,UKR,,,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.bignewsnetwork.com
+2026-11-13T13:00:00Z,2026-11-13T13:15:00Z,190,4,-10.0,24,4,MOSCOW,RUS,UKRAINE,UKR,RS,"Moscow, Moskva, Russia",www.philippinetimes.com
+2026-11-13T13:00:00Z,2026-11-13T13:15:00Z,190,4,-10.0,8,4,RUSSIA,RUS,UKRAINE,UKR,RS,"Moscow, Moskva, Russia",www.philippinetimes.com
+2026-11-13T15:00:00Z,2026-11-13T15:15:00Z,190,4,-10.0,116,15,GERMANY,DEU,JEWISH,,GM,Germany,www.burnhamandhighbridgeweeklynews.co.uk
+2026-11-13T15:00:00Z,2026-11-13T15:15:00Z,190,4,-10.0,28,14,GERMANY,DEU,JEWISH,,GM,Germany,www.burnhamandhighbridgeweeklynews.co.uk
+2026-11-13T19:00:00Z,2026-11-13T19:30:00Z,190,4,-10.0,48,6,GUNMAN,,,,AS,"Rowena, New South Wales, Australia",www.hardenexpress.com.au
+2026-11-13T19:00:00Z,2026-11-13T19:30:00Z,193,4,-10.0,24,6,,,AUSTRALIA,AUS,AS,"Perth, Western Australia, Australia",www.hardenexpress.com.au
+2026-11-13T19:00:00Z,2026-11-13T19:30:00Z,190,4,-10.0,12,6,GUNMAN,,,,AS,"Perth, Western Australia, Australia",www.hardenexpress.com.au
+2026-11-13T20:00:00Z,2026-11-13T20:00:00Z,186,4,-10.0,6,3,SPAIN,ESP,UNITED STATES,USA,US,"Miami, Florida, United States",www.courant.com
+2026-11-13T20:00:00Z,2026-11-13T20:00:00Z,186,4,-10.0,6,3,SPAIN,ESP,UNITED STATES,USA,US,"Miami, Florida, United States",www.courant.com
+2026-11-13T21:00:00Z,2026-11-13T21:00:00Z,190,4,-10.0,48,6,SUPREME COURT,,PRESIDENT,,US,"Philadelphia, Pennsylvania, United States",abc6onyourside.com
+2026-11-13T21:00:00Z,2026-11-13T21:00:00Z,190,4,-10.0,12,6,SUPREME COURT,,UNITED STATES,USA,US,"Philadelphia, Pennsylvania, United States",abc6onyourside.com
+2026-11-14T00:00:00Z,2026-11-14T00:00:00Z,192,4,-9.5,40,4,STATE ATTORNEY GENERAL,,TEXAS,USA,US,"Washington, District of Columbia, United States",www.wsiu.org
+2026-11-14T05:00:00Z,2026-11-14T05:30:00Z,1821,4,-9.0,6,3,UNITED STATES,USA,COLLEGE,,US,"San Diego, California, United States",www.brisbanetimes.com.au
+2026-11-14T06:00:00Z,2026-11-14T06:00:00Z,190,4,-10.0,3,3,MISSISSIPPI,USA,CRUISER,,US,"Louisiana, United States",www.wafb.com
+2026-11-14T19:00:00Z,2026-11-14T19:45:00Z,192,4,-9.5,30,3,SECURITY FORCE,,,,SY,"Damascus, Dimashq, Syria",www.goskagit.com
+2026-11-14T20:00:00Z,2026-11-14T20:00:00Z,190,4,-10.0,30,5,TANKER,,MISSISSIPPI RIVER,USA,LI,"Monrovia, Montserrado, Liberia",www.hngnews.com
+2026-11-14T20:00:00Z,2026-11-14T20:00:00Z,190,4,-10.0,10,5,TANKER,,MISSISSIPPI RIVER,USA,CH,China,www.hngnews.com
+2026-11-14T20:00:00Z,2026-11-14T20:00:00Z,190,4,-10.0,10,5,TANKER,,MISSISSIPPI RIVER,USA,LI,"Monrovia, Montserrado, Liberia",www.hngnews.com
+2026-11-14T20:00:00Z,2026-11-14T20:30:00Z,190,4,-10.0,10,5,TANKER,,UNITED STATES,USA,RM,Marshall Islands,www.thisisoxfordshire.co.uk
+2026-11-15T00:00:00Z,2026-11-15T00:00:00Z,190,4,-10.0,152,7,TANKER,,NEW ORLEANS,USA,US,"Mississippi, United States",www.cotswoldjournal.co.uk
+2026-11-15T00:00:00Z,2026-11-15T00:00:00Z,190,4,-10.0,70,7,THE OPPOSITION,,CABINET,,AS,"Adelaide, South Australia, Australia",www.portnews.com.au
+2026-11-15T00:00:00Z,2026-11-15T00:00:00Z,192,4,-9.5,50,10,MEXICO,MEX,,,US,"Florida, United States",www.hppr.org
+2026-11-15T00:00:00Z,2026-11-15T00:00:00Z,190,4,-10.0,36,6,TANKER,,MISSISSIPPI,USA,LI,"Monrovia, Montserrado, Liberia",www.cotswoldjournal.co.uk
+2026-11-15T00:00:00Z,2026-11-15T00:00:00Z,190,4,-10.0,12,6,TANKER,,UNITED STATES,USA,RM,Marshall Islands,www.cotswoldjournal.co.uk
+2026-11-15T01:00:00Z,2026-11-15T01:00:00Z,190,4,-10.0,29,3,ISRAELI,ISR,PALESTINIAN,PSE,IS,"Gaza, Israel (general), Israel",www.hngnews.com
+2026-11-15T08:00:00Z,2026-11-15T08:00:00Z,193,4,-10.0,30,3,CAPTAIN,,AUSTRALIA,AUS,AS,Australia,www.brisbanetimes.com.au
+2026-11-15T11:00:00Z,2026-11-15T11:45:00Z,190,4,-10.0,60,3,DETECTIVE,,ACTIVIST,,,,www.smh.com.au
+2026-11-15T12:00:00Z,2026-11-15T12:00:00Z,190,4,-10.0,24,3,IRAN,IRN,A US,USA,SA,"Riyadh, Ar Riya?, Saudi Arabia",www.newcastleherald.com.au
+2026-11-15T12:00:00Z,2026-11-15T12:00:00Z,190,4,-10.0,12,3,IRAN,IRN,A US,USA,BA,Bahrain,www.newcastleherald.com.au
+2026-11-15T12:00:00Z,2026-11-15T12:00:00Z,190,4,-10.0,6,3,IRAN,IRN,A US,USA,YM,Yemen,www.newcastleherald.com.au
+2026-11-15T12:00:00Z,2026-11-15T12:00:00Z,190,4,-10.0,3,3,IRAN,IRN,A US,USA,IR,"Tehran, Tehran, Iran",www.newcastleherald.com.au
+2026-11-15T17:00:00Z,2026-11-15T17:00:00Z,190,4,-10.0,7,7,OPPOSITION LEADER,,AUSTRALIA,AUS,AS,Australia,www.theleader.com.au
+2026-11-15T18:00:00Z,2026-11-15T18:30:00Z,180,4,-9.0,30,3,WORKER,,,,AS,"Sydney, New South Wales, Australia",www.smh.com.au
+2026-11-15T20:00:00Z,2026-11-15T20:45:00Z,1821,4,-9.0,9,3,BRITISH,GBR,,,UK,United Kingdom,www.theage.com.au
+2026-11-15T20:00:00Z,2026-11-15T20:45:00Z,1821,4,-9.0,6,3,UNITED KINGDOM,GBR,UNITED KINGDOM,GBR,UK,United Kingdom,www.theage.com.au
+2026-11-16T00:00:00Z,2026-11-16T00:00:00Z,190,4,-10.0,60,4,TANKER,,NEW ORLEANS,USA,,,www.wbaltv.com
+2026-11-16T00:00:00Z,2026-11-16T00:00:00Z,190,4,-10.0,60,5,ISRAEL,ISR,IRAN,IRN,US,"Virginia, United States",13wham.com
+2026-11-16T00:00:00Z,2026-11-16T00:00:00Z,190,4,-10.0,40,5,UNITED STATES,USA,IRAN,IRN,US,"Virginia, United States",13wham.com
+2026-11-16T00:00:00Z,2026-11-16T00:00:00Z,190,4,-10.0,25,5,UNITED STATES,USA,IRAN,IRN,EG,Egypt,13wham.com
+2026-11-16T00:00:00Z,2026-11-16T00:00:00Z,190,4,-10.0,20,5,ISRAEL,ISR,IRAN,IRN,IR,"Tehran, Tehran, Iran",13wham.com
+2026-11-16T01:00:00Z,2026-11-16T01:30:00Z,190,4,-10.0,25,3,,,DEPUTIES,,,,nbc16.com
+2026-11-16T02:00:00Z,2026-11-16T02:15:00Z,190,4,-10.0,18,3,JAPAN,JPN,,,JA,"Kyoto, Kyoto, Japan",www.juneesoutherncross.com.au
+2026-11-16T02:00:00Z,2026-11-16T02:15:00Z,190,4,-10.0,16,4,JAPAN,JPN,SUPREME COURT,,JA,"Kyoto, Kyoto, Japan",www.juneesoutherncross.com.au
+2026-11-16T04:00:00Z,2026-11-16T04:30:00Z,190,4,-10.0,9,3,UNITED KINGDOM,GBR,FRANCE,FRA,FR,France,www.theage.com.au
+2026-11-16T04:00:00Z,2026-11-16T04:30:00Z,190,4,-10.0,3,3,UNITED KINGDOM,GBR,,,FR,France,www.theage.com.au
+2026-11-16T05:00:00Z,2026-11-16T05:30:00Z,193,4,-10.0,40,4,HAITI,HTI,PRESIDENT,,HA,"Port-Au-Prince, Ouest, Haiti",www.wral.com
+2026-11-16T07:00:00Z,2026-11-16T07:45:00Z,190,4,-10.0,30,3,BRISBANE,AUS,POLICE,,AS,"Brisbane, Queensland, Australia",www.brisbanetimes.com.au
+2026-11-16T12:00:00Z,2026-11-16T12:30:00Z,190,4,-10.0,30,3,CRIMINAL,,,,EI,"Dublin, Dublin, Ireland",www.aol.co.uk
+2026-11-16T15:00:00Z,2026-11-16T15:15:00Z,190,4,-10.0,12,3,JUDGE,,,,US,"Massachusetts, United States",www.wpbf.com
+2026-11-16T16:00:00Z,2026-11-16T16:30:00Z,190,4,-10.0,28,7,UNITED KINGDOM,GBR,,,UK,"Omagh, Omagh, United Kingdom",www.aol.co.uk
+2026-11-16T17:00:00Z,2026-11-16T17:45:00Z,190,4,-10.0,9,3,RUSSIA,RUS,UKRAINE,UKR,UP,"Lviv, L'vivs'ka Oblast', Ukraine",nbcmontana.com
+2026-11-16T17:00:00Z,2026-11-16T17:45:00Z,190,4,-10.0,3,3,RUSSIA,RUS,UKRAINE,UKR,RS,Russia,nbcmontana.com
+2026-11-16T17:00:00Z,2026-11-16T17:45:00Z,190,4,-10.0,3,3,RUSSIA,RUS,UKRAINE,UKR,UP,"Lviv, L'vivs'ka Oblast', Ukraine",nbcmontana.com
+2026-11-16T18:00:00Z,2026-11-16T18:30:00Z,183,4,-10.0,30,3,POLICE,,,,US,"Illinois, United States",www.wgauradio.com
+2026-11-16T21:00:00Z,2026-11-16T21:30:00Z,193,4,-10.0,126,3,UNITED STATES,USA,SECURITY OFFICER,,US,"Hutchinson River, New York, United States",www.pressdemocrat.com
+2026-11-16T21:00:00Z,2026-11-16T21:30:00Z,193,4,-10.0,42,3,UNITED STATES,USA,SECURITY OFFICER,,US,"New York, United States",www.pressdemocrat.com
+2026-11-16T21:00:00Z,2026-11-16T21:30:00Z,193,4,-10.0,42,3,NEW YORK,USA,SECURITY OFFICER,,US,"Hutchinson River, New York, United States",www.pressdemocrat.com
+2026-11-16T21:00:00Z,2026-11-16T21:30:00Z,190,4,-10.0,9,3,,,HOSPITAL,,US,"Hutchinson River, New York, United States",www.pressdemocrat.com
+2026-11-17T00:00:00Z,2026-11-17T00:00:00Z,190,4,-10.0,40,4,GREEK,GRC,,,GR,Greece,www.4029tv.com
+2026-11-17T00:00:00Z,2026-11-17T00:00:00Z,1821,4,-9.0,35,5,GANG,,UNIVERSITY,,GR,Greece,www.4029tv.com
+2026-11-17T00:00:00Z,2026-11-17T00:00:00Z,180,4,-9.0,32,4,GREEK,GRC,,,GR,Greece,www.4029tv.com
+2026-11-17T00:00:00Z,2026-11-17T00:00:00Z,190,4,-10.0,30,3,WORLD HEALTH ORGANIZATION,,THE US,USA,US,"Utah, United States",www.grandforksherald.com
+2026-11-17T00:00:00Z,2026-11-17T00:00:00Z,190,4,-10.0,30,3,THE US,USA,WORLD HEALTH ORGANIZATION,,US,"Utah, United States",www.grandforksherald.com
+2026-11-17T03:00:00Z,2026-11-17T03:45:00Z,190,4,-10.0,12,6,ISRAEL,ISR,ISRAEL,ISR,IS,Israel,www.bordermail.com.au
+2026-11-17T03:00:00Z,2026-11-17T03:45:00Z,190,4,-10.0,7,7,,,PALESTINIAN,PSE,IS,Israel,www.bordermail.com.au
+2026-11-17T10:00:00Z,2026-11-17T10:30:00Z,194,4,-10.0,120,15,MOSCOW,RUS,,,RS,"Petersburg, Sankt-Peterburg, Russia",www.sthelensstar.co.uk
+2026-11-17T10:00:00Z,2026-11-17T10:30:00Z,195,4,-10.0,30,15,RUSSIA,RUS,UKRAINE,UKR,RS,"Petersburg, Sankt-Peterburg, Russia",www.sthelensstar.co.uk
+2026-11-17T10:00:00Z,2026-11-17T10:00:00Z,195,4,-10.0,20,3,RUSSIAN,RUS,RUSSIA,RUS,RS,"Moscow, Moskva, Russia",www.dailygazette.com
+2026-11-17T10:00:00Z,2026-11-17T10:00:00Z,194,4,-10.0,10,4,MOSCOW,RUS,,,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.dailygazette.com
+2026-11-17T11:00:00Z,2026-11-17T11:30:00Z,190,4,-10.0,18,9,DISSIDENT,,UNITED KINGDOM,GBR,UK,"Omagh, Omagh, United Kingdom",www.clactonandfrintongazette.co.uk
+2026-11-17T11:00:00Z,2026-11-17T11:30:00Z,190,4,-10.0,9,9,DISSIDENT,,UNITED KINGDOM,GBR,EI,Ireland,www.clactonandfrintongazette.co.uk
+2026-11-17T11:00:00Z,2026-11-17T11:30:00Z,190,4,-10.0,9,9,DISSIDENT,,UNITED KINGDOM,GBR,EI,Ireland,www.clactonandfrintongazette.co.uk
+2026-11-17T12:00:00Z,2026-11-17T12:15:00Z,190,4,-10.0,6,3,IRAN,IRN,BAHRAIN,BHR,TH,"Bangkok, Krung Thep Mahanakhon, Thailand",www.therecord.com
+2026-11-17T14:00:00Z,2026-11-17T14:15:00Z,192,4,-9.5,30,3,MILITARY,,RUSSIAN,RUS,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.theadvocate.com.au
+2026-11-17T14:00:00Z,2026-11-17T14:45:00Z,190,4,-10.0,12,6,IRAN,IRN,BAHRAIN,BHR,UK,United Kingdom,www.dunmowbroadcast.co.uk
+2026-11-17T15:00:00Z,2026-11-17T15:30:00Z,190,4,-10.0,10,5,IRAN,IRN,BAHRAIN,BHR,MU,Oman,www.rhyljournal.co.uk
+2026-11-17T16:00:00Z,2026-11-17T16:00:00Z,193,4,-10.0,40,4,POLICE,,SAN ANTONIO,USA,US,"San Antonio, Texas, United States",news3lv.com
+2026-11-17T16:00:00Z,2026-11-17T16:45:00Z,192,4,-9.5,9,3,DEMONSTRATOR,,,,FR,"Paris, France (general), France",cnycentral.com
+2026-11-17T16:00:00Z,2026-11-17T16:45:00Z,192,4,-9.5,6,3,DEMONSTRATOR,,,,US,"New York, United States",cnycentral.com
+2026-11-17T19:00:00Z,2026-11-17T19:00:00Z,190,4,-10.0,12,4,CAIRO,EGY,BAHRAIN,BHR,IR,"Tehran, Tehran, Iran",www.kedm.org
+2026-11-17T19:00:00Z,2026-11-17T19:00:00Z,190,4,-10.0,4,4,EGYPT,EGY,BAHRAIN,BHR,IR,"Tehran, Tehran, Iran",www.kedm.org
+2026-11-17T21:00:00Z,2026-11-17T21:45:00Z,192,4,-9.5,13,3,INTELLIGENCE,,BUSINESS,,US,United States,www.chathamdailynews.ca
+2026-11-17T22:00:00Z,2026-11-17T22:45:00Z,190,4,-10.0,45,5,COMMUNITY,,,,AS,"Bondi Beach, New South Wales, Australia",www.crookwellgazette.com.au
+2026-11-17T22:00:00Z,2026-11-17T22:30:00Z,190,4,-10.0,12,3,,,UNITED STATES,USA,US,"Hennepin County, Minnesota, United States",www.wgauradio.com
+2026-11-17T22:00:00Z,2026-11-17T22:45:00Z,193,4,-10.0,10,5,AUSTRALIA,AUS,GUNMEN,,AS,"Bondi Beach, New South Wales, Australia",www.crookwellgazette.com.au
+2026-11-17T22:00:00Z,2026-11-17T22:45:00Z,193,4,-10.0,5,5,AUSTRALIA,AUS,GUNMEN,,AS,"Archer Park, New South Wales, Australia",www.crookwellgazette.com.au
+2026-11-17T22:00:00Z,2026-11-17T22:45:00Z,190,4,-10.0,5,5,COMMUNITY,,,,AS,"Archer Park, New South Wales, Australia",www.crookwellgazette.com.au
+2026-11-18T00:00:00Z,2026-11-18T00:15:00Z,190,4,-10.0,45,5,COMMUNITY,,,,AS,"Bondi Beach, New South Wales, Australia",www.sconeadvocate.com.au
+2026-11-18T00:00:00Z,2026-11-18T00:00:00Z,194,4,-10.0,32,4,MOSCOW,RUS,,,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.chesterstandard.co.uk
+2026-11-18T00:00:00Z,2026-11-18T00:00:00Z,190,4,-10.0,17,4,IRAN,IRN,,,IR,"Tehran, Tehran, Iran",www.wncw.org
+2026-11-18T00:00:00Z,2026-11-18T00:00:00Z,190,4,-10.0,6,3,CAIRO,EGY,BAHRAIN,BHR,IR,"Tehran, Tehran, Iran",www.wncw.org
+2026-11-18T00:00:00Z,2026-11-18T00:15:00Z,190,4,-10.0,5,5,COMMUNITY,,,,AS,"Archer Park, New South Wales, Australia",www.sconeadvocate.com.au
+2026-11-18T02:00:00Z,2026-11-18T02:30:00Z,1821,4,-9.0,48,4,SUPREME COURT,,,,AS,"Toowoomba, Queensland, Australia",www.singletonargus.com.au
+2026-11-18T02:00:00Z,2026-11-18T02:30:00Z,1821,4,-9.0,32,4,SUPREME COURT,,AUSTRALIA,AUS,AS,"Toowoomba, Queensland, Australia",www.singletonargus.com.au
+2026-11-18T02:00:00Z,2026-11-18T02:15:00Z,190,4,-10.0,24,3,IRAN,IRN,BAHRAIN,BHR,IS,Israel,www.iraqsun.com
+2026-11-18T07:00:00Z,2026-11-18T07:00:00Z,180,4,-9.0,30,3,WORKER,,,,AS,"Sydney, New South Wales, Australia",www.armidaleexpress.com.au
+2026-11-18T07:00:00Z,2026-11-18T07:00:00Z,180,4,-9.0,27,3,AUSTRALIA,AUS,,,AS,"Sydney, New South Wales, Australia",www.armidaleexpress.com.au
+2026-11-18T07:00:00Z,2026-11-18T07:00:00Z,180,4,-9.0,6,3,AUSTRALIA,AUS,,,AS,"Adelaide, South Australia, Australia",www.armidaleexpress.com.au
+2026-11-18T10:00:00Z,2026-11-18T10:30:00Z,190,4,-10.0,32,4,IRAN,IRN,A US,USA,IR,"Qeshm, Kordestan, Iran",www.wpbf.com
+2026-11-18T10:00:00Z,2026-11-18T10:00:00Z,192,4,-9.5,30,3,BUSINESS,,,,AE,"Dubai, Dubayy, United Arab Emirates",www.prnewswire.com
+2026-11-18T10:00:00Z,2026-11-18T10:30:00Z,190,4,-10.0,8,4,IRAN,IRN,A US,USA,IR,"Qeshm, Kordestan, Iran",www.wpbf.com
+2026-11-18T14:00:00Z,2026-11-18T14:30:00Z,190,4,-10.0,12,3,SAUDI ARABIA,SAU,YEMEN,YEM,YM,"Sanaa, Sana', Yemen",timesofindia.indiatimes.com
+2026-11-18T14:00:00Z,2026-11-18T14:45:00Z,186,4,-10.0,12,4,PAKISTANI,PAK,,,US,"New Jersey, United States",katv.com
+2026-11-18T14:00:00Z,2026-11-18T14:45:00Z,186,4,-10.0,12,4,PAKISTANI,PAK,POLITICIAN,,US,"New Jersey, United States",katv.com
+2026-11-18T14:00:00Z,2026-11-18T14:45:00Z,186,4,-10.0,8,4,PAKISTANI,PAK,POLITICIAN,,PK,Pakistan,katv.com
+2026-11-18T14:00:00Z,2026-11-18T14:45:00Z,186,4,-10.0,8,4,PAKISTANI,PAK,POLITICIAN,,PK,Pakistan,katv.com
+2026-11-18T17:00:00Z,2026-11-18T17:00:00Z,190,4,-10.0,12,3,HUNTER,,LEEDS,GBR,US,"Farmington, Maine, United States",q961.com
+2026-11-18T17:00:00Z,2026-11-18T17:30:00Z,190,4,-10.0,4,4,VENEZUELA,VEN,AMERICAN,USA,VE,"Caracas, Distrito Federal, Venezuela",www.bostonherald.com
+2026-11-18T17:00:00Z,2026-11-18T17:30:00Z,190,4,-10.0,4,4,VENEZUELA,VEN,AMERICAN,USA,VE,"Caracas, Distrito Federal, Venezuela",www.bostonherald.com
+2026-11-18T18:00:00Z,2026-11-18T18:15:00Z,180,4,-9.0,56,14,MAGISTRATE,,UNITED KINGDOM,GBR,UK,"Uxbridge, Hillingdon, United Kingdom",www.aol.co.uk
+2026-11-18T18:00:00Z,2026-11-18T18:15:00Z,180,4,-9.0,14,14,MAGISTRATE,,,,UK,"Uxbridge, Hillingdon, United Kingdom",www.aol.co.uk
+2026-11-18T22:00:00Z,2026-11-18T22:45:00Z,190,4,-10.0,16,3,MIAMI,USA,CHRISTIAN,,US,"Miami, Florida, United States",isp.netscape.com
+2026-11-18T22:00:00Z,2026-11-18T22:45:00Z,190,4,-10.0,8,3,UNITED STATES,USA,CHRISTIAN,,HA,Haiti,isp.netscape.com
+2026-11-19T00:00:00Z,2026-11-19T00:00:00Z,190,4,-10.0,32,4,MINNEAPOLIS,USA,SOMALI,SOM,SO,Somalia,katv.com
+2026-11-19T00:00:00Z,2026-11-19T00:00:00Z,186,4,-10.0,30,5,FLORIDA,USA,HAITIAN,HTI,HA,Haiti,www.clickorlando.com
+2026-11-19T00:00:00Z,2026-11-19T00:00:00Z,193,4,-10.0,25,3,DEPUTIES,,,,,,news3lv.com
+2026-11-19T00:00:00Z,2026-11-19T00:00:00Z,190,4,-10.0,20,5,MIAMI,USA,CHRISTIAN,,US,"Miami, Florida, United States",www.clickorlando.com
+2026-11-19T00:00:00Z,2026-11-19T00:00:00Z,186,4,-10.0,18,5,FLORIDA,USA,HAITIAN,HTI,HA,Haiti,www.clickorlando.com
+2026-11-19T02:00:00Z,2026-11-19T02:00:00Z,190,4,-10.0,12,3,NEW YORK,USA,ECUADOR,ECU,EC,"Quito, Pichincha, Ecuador",www.dailyadvance.com
+2026-11-19T06:00:00Z,2026-11-19T06:00:00Z,190,4,-10.0,24,3,POLICE OFFICER,,PROSECUTOR,,AS,"Sydney, New South Wales, Australia",www.smh.com.au
+2026-11-19T06:00:00Z,2026-11-19T06:00:00Z,190,4,-10.0,6,3,POLICE OFFICER,,AUSTRALIA,AUS,AS,"Sydney, New South Wales, Australia",www.smh.com.au
+2026-11-19T06:00:00Z,2026-11-19T06:45:00Z,193,4,-10.0,3,3,AUSTRALIA,AUS,,,AS,"Melbourne, Victoria, Australia",www.juneesoutherncross.com.au
+2026-11-19T12:00:00Z,2026-11-19T12:45:00Z,192,4,-9.5,24,3,UNITED STATES,USA,,,US,"National Hurricane Center, Florida, United States",927thedrive.net
+2026-11-19T12:00:00Z,2026-11-19T12:45:00Z,190,4,-10.0,12,4,HOSPITAL,,SCHOOL,,YM,Yemen,www.wboc.com
+2026-11-19T12:00:00Z,2026-11-19T12:45:00Z,190,4,-10.0,4,4,ISRAEL,ISR,,,YM,Yemen,www.wboc.com
+2026-11-19T12:00:00Z,2026-11-19T12:45:00Z,190,4,-10.0,4,4,ISRAEL,ISR,,,NO,"Oslo, Oslo, Norway",www.wboc.com
+2026-11-19T15:00:00Z,2026-11-19T15:15:00Z,193,4,-10.0,36,6,POLICE,,,,US,"Washington, District of Columbia, United States",kval.com
+2026-11-19T15:00:00Z,2026-11-19T15:15:00Z,190,4,-10.0,24,6,POLICE,,UNITED STATES,USA,US,"Washington, District of Columbia, United States",kval.com
+2026-11-19T17:00:00Z,2026-11-19T17:00:00Z,190,4,-10.0,40,5,PROSECUTOR,,CONSTABLE,,AS,"Sydney, New South Wales, Australia",www.narrominenewsonline.com.au
+2026-11-19T17:00:00Z,2026-11-19T17:30:00Z,180,4,-9.0,40,4,MYANMAR,MMR,,,US,United States,www.wcbe.org
+2026-11-19T17:00:00Z,2026-11-19T17:45:00Z,180,4,-9.0,40,4,ISRAEL,ISR,WEST BANK,PSE,IS,"Gaza, Israel (general), Israel",www.nepalnational.com
+2026-11-19T17:00:00Z,2026-11-19T17:00:00Z,190,4,-10.0,10,5,AUSTRALIA,AUS,CONSTABLE,,AS,"Sydney, New South Wales, Australia",www.narrominenewsonline.com.au
+2026-11-19T18:00:00Z,2026-11-19T18:45:00Z,190,4,-10.0,12,3,CANADA,CAN,POLICE,,CA,"Toronto, Ontario, Canada",www.niagarafallsreview.ca
+2026-11-19T20:00:00Z,2026-11-19T20:00:00Z,193,4,-10.0,70,6,PROSECUTOR,,WISCONSIN,USA,US,"Wisconsin, United States",www.wdtimes.com
+2026-11-19T20:00:00Z,2026-11-19T20:15:00Z,190,4,-10.0,42,7,WEBSITE,,,,US,"Ocala, Florida, United States",www.wimbledonguardian.co.uk
+2026-11-19T20:00:00Z,2026-11-19T20:15:00Z,190,4,-10.0,28,7,WEBSITE,,,,US,"Ohio, United States",www.wimbledonguardian.co.uk
+2026-11-19T20:00:00Z,2026-11-19T20:15:00Z,193,4,-10.0,16,4,UNITED STATES,USA,UNITED STATES,USA,US,"Illinois, United States",www.sandiegouniontribune.com
+2026-11-19T20:00:00Z,2026-11-19T20:15:00Z,193,4,-10.0,8,4,CHICAGO,USA,JUDGE,,US,"Illinois, United States",www.sandiegouniontribune.com
+2026-11-20T00:00:00Z,2026-11-20T00:15:00Z,193,4,-10.0,15,3,WORKER,,TURKEY,TUR,TU,Turkey,newsaegis.com
+2026-11-20T01:00:00Z,2026-11-20T01:00:00Z,193,4,-10.0,21,5,AUSTRALIA,AUS,,,AS,"Canberra, Australian Capital Territory, Australia",www.newcastleherald.com.au
+2026-11-20T03:00:00Z,2026-11-20T03:00:00Z,190,4,-10.0,70,5,BRISBANE,AUS,FRANCE,FRA,AS,"Brisbane, Queensland, Australia",www.northweststar.com.au
+2026-11-20T03:00:00Z,2026-11-20T03:00:00Z,190,4,-10.0,30,5,,,FRANCE,FRA,AS,"Brisbane, Queensland, Australia",www.northweststar.com.au
+2026-11-20T03:00:00Z,2026-11-20T03:00:00Z,190,4,-10.0,30,5,FRANCE,FRA,AUSTRALIA,AUS,AS,"Brisbane, Queensland, Australia",www.northweststar.com.au
+2026-11-20T03:00:00Z,2026-11-20T03:00:00Z,190,4,-10.0,10,5,,,AUSTRALIA,AUS,AS,"Brisbane, Queensland, Australia",www.northweststar.com.au
+2026-11-20T03:00:00Z,2026-11-20T03:30:00Z,190,4,-10.0,4,4,PRESIDENT,,UNITED STATES,USA,US,"White House, District of Columbia, United States",mymotherlode.com
+2026-11-20T04:00:00Z,2026-11-20T04:00:00Z,190,4,-10.0,32,4,POLICE,,SYDNEY,AUS,AS,"Wolli Creek, New South Wales, Australia",www.edenmagnet.com.au
+2026-11-20T04:00:00Z,2026-11-20T04:45:00Z,190,4,-10.0,32,4,AUSTRALIA,AUS,,,AS,"Ballarat, Victoria, Australia",www.bendigoadvertiser.com.au
+2026-11-20T04:00:00Z,2026-11-20T04:00:00Z,190,4,-10.0,8,4,POLICE,,SYDNEY,AUS,AS,"Canberra, Australian Capital Territory, Australia",www.edenmagnet.com.au
+2026-11-20T08:00:00Z,2026-11-20T08:30:00Z,186,4,-10.0,54,9,AUSTRALIA,AUS,VICTORIA,AUS,AS,"Williamstown, South Australia, Australia",www.goulburnpost.com.au
+2026-11-20T08:00:00Z,2026-11-20T08:30:00Z,186,4,-10.0,18,9,AUSTRALIA,AUS,VICTORIA,AUS,AS,"Springvale, New South Wales, Australia",www.goulburnpost.com.au
+2026-11-20T08:00:00Z,2026-11-20T08:45:00Z,180,4,-9.0,15,3,SCHOOL,,,,AS,"Brisbane, Queensland, Australia",www.theage.com.au
+2026-11-20T09:00:00Z,2026-11-20T09:15:00Z,190,4,-10.0,36,12,RUSSIAN,RUS,UKRAINE,UKR,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.thecomet.net
+2026-11-20T09:00:00Z,2026-11-20T09:15:00Z,194,4,-10.0,36,12,KYIV,UKR,AUTHORITIES,,UP,"Dnipro, Ukraine (general), Ukraine",www.thecomet.net
+2026-11-20T10:00:00Z,2026-11-20T10:15:00Z,195,4,-10.0,12,3,RUSSIA,RUS,MILITARY,,RS,Russia,www.newcastleherald.com.au
+2026-11-20T10:00:00Z,2026-11-20T10:15:00Z,190,4,-10.0,12,3,RUSSIA,RUS,POLAND,POL,RS,Russia,www.newcastleherald.com.au
+2026-11-20T10:00:00Z,2026-11-20T10:15:00Z,190,4,-10.0,9,3,MINIST,,,,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.newcastleherald.com.au
+2026-11-20T10:00:00Z,2026-11-20T10:15:00Z,195,4,-10.0,3,3,RUSSIA,RUS,MILITARY,,UP,"Lviv, L'vivs'ka Oblast', Ukraine",www.newcastleherald.com.au
+2026-11-20T10:00:00Z,2026-11-20T10:15:00Z,190,4,-10.0,3,3,RUSSIA,RUS,POLAND,POL,UP,"Lviv, L'vivs'ka Oblast', Ukraine",www.newcastleherald.com.au
+2026-11-20T15:00:00Z,2026-11-20T15:00:00Z,194,4,-10.0,6,3,UKRAINE,UKR,,,UP,Ukraine,www.ktvh.com
+2026-11-20T16:00:00Z,2026-11-20T16:15:00Z,190,4,-10.0,36,6,SCOTLAND,GBR,UNITED KINGDOM,GBR,UK,"Loch Leven, Highland, United Kingdom",www.thenorthernecho.co.uk
+2026-11-20T16:00:00Z,2026-11-20T16:00:00Z,194,4,-10.0,12,3,UKRAINIAN,UKR,POLISH,POL,RS,"Moscow, Moskva, Russia",www.theage.com.au
+2026-11-20T16:00:00Z,2026-11-20T16:00:00Z,194,4,-10.0,9,3,UKRAINIAN,UKR,,,RS,"Moscow, Moskva, Russia",www.theage.com.au
+2026-11-20T16:00:00Z,2026-11-20T16:00:00Z,194,4,-10.0,9,3,UKRAINIAN,UKR,POLISH,POL,RS,"Moscow, Moskva, Russia",www.theage.com.au
+2026-11-20T17:00:00Z,2026-11-20T17:30:00Z,190,4,-10.0,94,12,POLICE,,UNITED KINGDOM,GBR,UK,"Loch Leven, Highland, United Kingdom",www.oxfordmail.co.uk
+2026-11-20T17:00:00Z,2026-11-20T17:15:00Z,190,4,-10.0,35,7,,,POLICE,,UK,"Glasgow, Glasgow City, United Kingdom",www.wisbechstandard.co.uk
+2026-11-20T17:00:00Z,2026-11-20T17:15:00Z,193,4,-10.0,35,7,,,POLICE,,UK,"Glasgow, Glasgow City, United Kingdom",www.wisbechstandard.co.uk
+2026-11-20T17:00:00Z,2026-11-20T17:30:00Z,192,4,-9.5,20,4,STUDENT,,,,US,"Connecticut, United States",ktxs.com
+2026-11-20T18:00:00Z,2026-11-20T18:30:00Z,180,4,-9.0,21,3,AUSTRALIA,AUS,,,AS,"Lismore, Victoria, Australia",www.hardenexpress.com.au
+2026-11-20T18:00:00Z,2026-11-20T18:30:00Z,180,4,-9.0,15,3,,,DOCTOR,,AS,"Lismore, Victoria, Australia",www.hardenexpress.com.au
+2026-11-20T20:00:00Z,2026-11-20T20:30:00Z,190,4,-10.0,7,3,JUDGE,,FLORIDA,USA,US,"Florida, United States",www.wsbradio.com
+2026-11-20T20:00:00Z,2026-11-20T20:30:00Z,190,4,-10.0,3,3,UNITED STATES,USA,ATTORNEY,,US,"Florida, United States",www.dailyadvance.com
+2026-11-20T20:00:00Z,2026-11-20T20:30:00Z,190,4,-10.0,3,3,UNITED STATES,USA,UNITED STATES,USA,US,"Florida, United States",www.dailyadvance.com
+2026-11-20T20:00:00Z,2026-11-20T20:30:00Z,190,4,-10.0,3,3,UNITED STATES,USA,UNITED STATES,USA,US,"Florida, United States",www.dailyadvance.com
+2026-11-21T00:00:00Z,2026-11-21T00:00:00Z,190,4,-10.0,55,4,SOUTH CAROLINA,USA,,,US,"South Carolina, United States",www.wxii12.com
+2026-11-21T00:00:00Z,2026-11-21T00:00:00Z,190,4,-10.0,27,3,SOUTH CAROLINA,USA,UNITED STATES,USA,US,"South Carolina, United States",www.wxii12.com
+2026-11-21T00:00:00Z,2026-11-21T00:00:00Z,190,4,-10.0,17,3,TEXAS,USA,,,US,"Texas, United States",www.union-bulletin.com
+2026-11-21T02:00:00Z,2026-11-21T02:45:00Z,190,4,-10.0,24,4,NAVY,,IRAQ,IRQ,IZ,"Fallujah, Al Anbar, Iraq",www.clickorlando.com
+2026-11-21T02:00:00Z,2026-11-21T02:00:00Z,192,4,-9.5,12,4,PROSECUTOR,,CARTEL,,MX,Mexico,ktul.com
+2026-11-21T02:00:00Z,2026-11-21T02:00:00Z,192,4,-9.5,12,4,MILITARY,,MEXICO,MEX,MX,Mexico,ktul.com
+2026-11-21T02:00:00Z,2026-11-21T02:45:00Z,190,4,-10.0,8,4,UNITED STATES,USA,IRAQ,IRQ,IZ,"Fallujah, Al Anbar, Iraq",www.clickorlando.com
+2026-11-21T02:00:00Z,2026-11-21T02:45:00Z,190,4,-10.0,8,4,UNITED STATES,USA,IRAQ,IRQ,US,"Nevada, United States",www.clickorlando.com
+2026-11-21T11:00:00Z,2026-11-21T11:30:00Z,194,4,-10.0,24,3,UKRAINE,UKR,,,RS,"Bryansk, Bryanskaya Oblast', Russia",www.clickorlando.com
+2026-11-21T14:00:00Z,2026-11-21T14:15:00Z,190,4,-10.0,18,3,RUSSIAN,RUS,,,UP,"Kyiv, Kyyiv, Misto, Ukraine",wcti12.com
+2026-11-21T14:00:00Z,2026-11-21T14:15:00Z,194,4,-10.0,3,3,UKRAINE,UKR,,,RS,Russia,wcti12.com
+2026-11-21T18:00:00Z,2026-11-21T18:15:00Z,190,4,-10.0,32,8,,,UNITED KINGDOM,GBR,UK,"Northern Ireland, Craigavon, United Kingdom",www.thetottenhamindependent.co.uk
+2026-11-21T18:00:00Z,2026-11-21T18:00:00Z,190,4,-10.0,16,4,UNITED STATES,USA,,,US,"Washington, District of Columbia, United States",wsbt.com
+2026-11-21T23:00:00Z,2026-11-21T23:45:00Z,182,4,-9.5,12,4,NEW MEXICO,USA,GERMANY,DEU,GM,Germany,www.yasstribune.com.au
+2026-11-21T23:00:00Z,2026-11-21T23:45:00Z,182,4,-9.5,4,4,NEW MEXICO,USA,GERMANY,DEU,GM,Germany,www.yasstribune.com.au
+2026-11-22T03:00:00Z,2026-11-22T03:15:00Z,192,4,-9.5,24,3,AUSTRALIA,AUS,NILE,EGY,AS,"Greenwich, New South Wales, Australia",www.canberratimes.com.au
+2026-11-22T03:00:00Z,2026-11-22T03:15:00Z,192,4,-9.5,6,3,AUSTRALIA,AUS,UPPER HOUSE,,AS,"Sydney, New South Wales, Australia",www.canberratimes.com.au
+2026-11-22T04:00:00Z,2026-11-22T04:15:00Z,180,4,-9.0,6,3,UNITED STATES,USA,,,US,"Alaska, United States",www.examiner.com.au
+2026-11-22T10:00:00Z,2026-11-22T10:15:00Z,180,4,-9.0,20,5,ISRAELI,ISR,,,IS,Israel,www.wsls.com
+2026-11-22T18:00:00Z,2026-11-22T18:30:00Z,190,4,-10.0,27,9,RUSSIA,RUS,VILLAGE,,RS,"Kaliningrad, Kaliningradskaya Oblast', Russia",www.tivysideadvertiser.co.uk
+2026-11-22T18:00:00Z,2026-11-22T18:30:00Z,180,4,-9.0,18,9,KALININGRAD,RUS,RUSSIA,RUS,UP,"Crimean Peninsula, Krym, Avtonomna Respublika, Ukraine",www.tivysideadvertiser.co.uk
+2026-11-22T19:00:00Z,2026-11-22T19:00:00Z,190,4,-10.0,16,8,,,CANBERRA,AUS,AS,"Canberra, Australian Capital Territory, Australia",www.maitlandmercury.com.au
+2026-11-22T19:00:00Z,2026-11-22T19:00:00Z,190,4,-10.0,16,8,CANBERRA,AUS,,,AS,"Bendigo, Victoria, Australia",www.maitlandmercury.com.au
+2026-11-22T22:00:00Z,2026-11-22T22:30:00Z,190,4,-10.0,30,3,RUSSIAN,RUS,BENGHAZI,LBY,RS,Russia,www.naroomanewsonline.com.au
+2026-11-23T01:00:00Z,2026-11-23T01:00:00Z,193,4,-10.0,15,3,GANG,,,,TU,Turkey,fox11online.com
+2026-11-23T01:00:00Z,2026-11-23T01:00:00Z,193,4,-10.0,15,3,GANG,,DEPUTIES,,TU,Turkey,fox11online.com
+2026-11-23T01:00:00Z,2026-11-23T01:00:00Z,193,4,-10.0,15,3,HOSPITAL,,GANG,,TU,Turkey,fox11online.com
+2026-11-23T01:00:00Z,2026-11-23T01:00:00Z,193,4,-10.0,15,3,CALIF,USA,GANG,,TU,Turkey,fox11online.com
+2026-11-23T02:00:00Z,2026-11-23T02:15:00Z,180,4,-9.0,48,6,AUSTRALIA,AUS,,,AS,"Melbourne, Victoria, Australia",www.irrigator.com.au
+2026-11-23T02:00:00Z,2026-11-23T02:00:00Z,193,4,-10.0,12,3,AUSTRALIA,AUS,,,AS,Australia,www.standard.net.au
+2026-11-23T03:00:00Z,2026-11-23T03:45:00Z,190,4,-10.0,50,5,FIREFIGHTER,,INDONESIA,IDN,ID,"Banten, Sumatera Utara, Indonesia",wsbt.com
+2026-11-23T04:00:00Z,2026-11-23T04:00:00Z,193,4,-10.0,30,5,AUSTRALIA,AUS,,,AS,"Paddington, Western Australia, Australia",www.batemansbaypost.com.au
+2026-11-23T08:00:00Z,2026-11-23T08:45:00Z,190,4,-10.0,30,3,,,POLE,POL,AS,"Brisbane, Queensland, Australia",www.brisbanetimes.com.au
+2026-11-23T10:00:00Z,2026-11-23T10:45:00Z,180,4,-9.0,4,4,KYIV,UKR,NAVY,,RS,"Moscow, Moskva, Russia",www.wsiu.org
+2026-11-23T10:00:00Z,2026-11-23T10:45:00Z,180,4,-9.0,4,4,KYIV,UKR,NAVY,,OS,"Black Sea, Oceans (general), Oceans",www.wsiu.org
+2026-11-23T11:00:00Z,2026-11-23T11:45:00Z,190,4,-10.0,30,3,FIREFIGHTER,,,,TZ,"Nungwi, Zanzibar North, Tanzania",www.winnipegfreepress.com
+2026-11-23T11:00:00Z,2026-11-23T11:00:00Z,180,4,-9.0,20,7,UKRAINE,UKR,NAVY,,OS,"Black Sea, Oceans (general), Oceans",www.hurriyetdailynews.com
+2026-11-23T11:00:00Z,2026-11-23T11:00:00Z,180,4,-9.0,12,6,UKRAINE,UKR,,,RS,"Moscow, Moskva, Russia",www.wcbe.org
+2026-11-23T11:00:00Z,2026-11-23T11:00:00Z,190,4,-10.0,10,5,UKRAINE,UKR,MOSCOW,RUS,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.wcbe.org
+2026-11-23T11:00:00Z,2026-11-23T11:00:00Z,180,4,-9.0,6,6,KYIV,UKR,NAVY,,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.wcbe.org
+2026-11-23T12:00:00Z,2026-11-23T12:00:00Z,194,4,-10.0,22,3,POLAND,POL,RUSSIA,RUS,PL,Poland,www.coloradostar.com
+2026-11-23T12:00:00Z,2026-11-23T12:00:00Z,194,4,-10.0,18,3,POLAND,POL,EUROPE,EUR,PL,Poland,www.coloradostar.com
+2026-11-23T12:00:00Z,2026-11-23T12:15:00Z,190,4,-10.0,13,13,UKRAINE,UKR,MOSCOW,RUS,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.echo-news.co.uk
+2026-11-23T12:00:00Z,2026-11-23T12:00:00Z,180,4,-9.0,10,5,UNITED STATES,USA,,,US,"Cincinnati, Ohio, United States",krcgtv.com
+2026-11-23T12:00:00Z,2026-11-23T12:00:00Z,180,4,-9.0,10,5,UNITED STATES,USA,BUSINESS,,US,"Cincinnati, Ohio, United States",krcgtv.com
+2026-11-23T17:00:00Z,2026-11-23T17:30:00Z,192,4,-9.5,18,3,POLICE,,,,US,"California, United States",www.wlky.com
+2026-11-23T17:00:00Z,2026-11-23T17:30:00Z,192,4,-9.5,12,3,UNITED STATES,USA,POLICE,,US,"California, United States",www.wlky.com
+2026-11-23T20:00:00Z,2026-11-23T20:15:00Z,190,4,-10.0,24,12,CANADA,CAN,,,EI,Ireland,www.oxfordmail.co.uk
+2026-11-23T20:00:00Z,2026-11-23T20:15:00Z,190,4,-10.0,12,12,CANADIAN,CAN,CANADA,CAN,UK,"London, London, City of, United Kingdom",www.oxfordmail.co.uk
+2026-11-23T20:00:00Z,2026-11-23T20:45:00Z,190,4,-10.0,9,3,,,EMPLOYEE,,US,"New Jersey, United States",www.goskagit.com
+2026-11-23T20:00:00Z,2026-11-23T20:45:00Z,190,4,-10.0,6,3,,,HAITI,HTI,HA,"Gros Morne, Sud-Est, Haiti",www.goskagit.com
+2026-11-23T20:00:00Z,2026-11-23T20:45:00Z,190,4,-10.0,4,4,UNITED STATES,USA,EMPLOYEE,,US,"New York, United States",www.goskagit.com
+2026-11-23T23:00:00Z,2026-11-23T23:00:00Z,190,4,-10.0,50,5,WASHINGTON,USA,,,US,"New Jersey, United States",news3lv.com
+2026-11-23T23:00:00Z,2026-11-23T23:45:00Z,194,4,-10.0,24,4,NATO,WST,POLAND,POL,PL,Poland,www.spokanepublicradio.org
+2026-11-23T23:00:00Z,2026-11-23T23:45:00Z,194,4,-10.0,8,4,NATO,WST,POLAND,POL,RS,Russia,www.spokanepublicradio.org
+2026-11-24T00:00:00Z,2026-11-24T00:00:00Z,190,4,-10.0,16,8,CANADA,CAN,,,EI,Ireland,www.braintreeandwithamtimes.co.uk
+2026-11-24T00:00:00Z,2026-11-24T00:00:00Z,190,4,-10.0,8,8,CANADIAN,CAN,,,UK,"London, London, City of, United Kingdom",www.braintreeandwithamtimes.co.uk
+2026-11-24T00:00:00Z,2026-11-24T00:00:00Z,190,4,-10.0,8,8,CANADIAN,CAN,CANADA,CAN,UK,"London, London, City of, United Kingdom",www.braintreeandwithamtimes.co.uk
+2026-11-24T03:00:00Z,2026-11-24T03:15:00Z,194,4,-10.0,24,3,NATO,WST,POLAND,POL,GM,"Berlin, Berlin, Germany",www.wwno.org
+2026-11-24T03:00:00Z,2026-11-24T03:15:00Z,194,4,-10.0,18,3,POLAND,POL,UKRAINE,UKR,UP,Ukraine,www.wwno.org
+2026-11-24T03:00:00Z,2026-11-24T03:15:00Z,194,4,-10.0,6,3,POLAND,POL,UKRAINE,UKR,GM,"Berlin, Berlin, Germany",www.wwno.org
+2026-11-24T03:00:00Z,2026-11-24T03:15:00Z,194,4,-10.0,6,3,POLAND,POL,UKRAINE,UKR,RS,Russia,www.wwno.org
+2026-11-24T05:00:00Z,2026-11-24T05:15:00Z,190,4,-10.0,50,5,DETAINEE,,,,AS,"Footscray, Victoria, Australia",www.mandurahmail.com.au
+2026-11-24T06:00:00Z,2026-11-24T06:30:00Z,190,4,-10.0,25,5,POLICE,,AUSTRALIA,AUS,AS,"Wagga Wagga, New South Wales, Australia",www.hepburnadvocate.com.au
+2026-11-24T06:00:00Z,2026-11-24T06:30:00Z,190,4,-10.0,10,5,POLICE,,,,AS,"Wagga Wagga, New South Wales, Australia",www.hepburnadvocate.com.au
+2026-11-24T06:00:00Z,2026-11-24T06:30:00Z,190,4,-10.0,5,5,POLICE,,AUSTRALIA,AUS,AS,"Wagga Wagga, New South Wales, Australia",www.hepburnadvocate.com.au
+2026-11-24T10:00:00Z,2026-11-24T10:00:00Z,190,4,-10.0,30,3,POLICE,,SCHOOL,,RB,"Belgrade, Serbia (general),",www.wdtimes.com
+2026-11-24T10:00:00Z,2026-11-24T10:00:00Z,193,4,-10.0,30,3,POLICE,,SCHOOL,,RI,Serbia,www.wdtimes.com
+2026-11-24T10:00:00Z,2026-11-24T10:00:00Z,193,4,-10.0,12,3,SERBIA,SRB,STUDENT,,RI,Serbia,www.wdtimes.com
+2026-11-24T15:00:00Z,2026-11-24T15:00:00Z,190,4,-10.0,15,3,ISRAELI,ISR,PALESTINIAN,PSE,SA,"Riyadh, Ar Riya?, Saudi Arabia",www.newsday.com
+2026-11-24T17:00:00Z,2026-11-24T17:00:00Z,192,4,-9.5,30,3,FIREFIGHTER,,RETIRED,,US,"California, United States",www.mv-voice.com
+2026-11-24T17:00:00Z,2026-11-24T17:30:00Z,190,4,-10.0,4,4,LIBYAN,LBY,RUSSIAN,RUS,UP,Ukraine,www.stlouisstar.com
+2026-11-24T17:00:00Z,2026-11-24T17:30:00Z,190,4,-10.0,4,4,LIBYAN,LBY,RUSSIAN,RUS,LY,Libya,www.stlouisstar.com
+2026-11-24T18:00:00Z,2026-11-24T18:30:00Z,190,4,-10.0,40,5,STEPHENSON,LCA,,,AS,"Ballarat, Victoria, Australia",www.begadistrictnews.com.au
+2026-11-24T18:00:00Z,2026-11-24T18:30:00Z,190,4,-10.0,10,5,AUSTRALIA,AUS,,,AS,"Ballarat, Victoria, Australia",www.begadistrictnews.com.au
+2026-11-24T19:00:00Z,2026-11-24T19:15:00Z,195,4,-10.0,6,3,TURKISH,TUR,,,TU,"Malatya, Malatya, Turkey",www.wdtimes.com
+2026-11-24T22:00:00Z,2026-11-24T22:15:00Z,190,4,-10.0,40,8,POLICE,,,,AS,"Canada Bay, New South Wales, Australia",www.goulburnpost.com.au
+2026-11-25T00:00:00Z,2026-11-25T00:00:00Z,193,4,-10.0,34,5,UNITED STATES,USA,,,US,"Fort Hood, Texas, United States",www.wcvb.com
+2026-11-25T01:00:00Z,2026-11-25T01:00:00Z,1821,4,-9.0,16,4,FRANCE,FRA,,,FR,"Paris, France (general), France",www.goskagit.com
+2026-11-25T01:00:00Z,2026-11-25T01:30:00Z,190,4,-10.0,3,3,AUSTRALIA,AUS,,,AS,"Paddington, Western Australia, Australia",www.canberratimes.com.au
+2026-11-25T02:00:00Z,2026-11-25T02:15:00Z,190,4,-10.0,60,6,CONSTABLE,,,,AS,"Perth, Western Australia, Australia",www.oberonreview.com.au
+2026-11-25T02:00:00Z,2026-11-25T02:15:00Z,190,4,-10.0,36,6,CONSTABLE,,,,AS,"Paddington, Western Australia, Australia",www.oberonreview.com.au
+2026-11-25T02:00:00Z,2026-11-25T02:15:00Z,190,4,-10.0,24,6,CONSTABLE,,AUSTRALIA,AUS,AS,"Paddington, Western Australia, Australia",www.oberonreview.com.au
+2026-11-25T05:00:00Z,2026-11-25T05:45:00Z,193,4,-10.0,98,7,POLICE OFFICER,,,,AS,"Flinders Island, Queensland, Australia",www.greatlakesadvocate.com.au
+2026-11-25T05:00:00Z,2026-11-25T05:45:00Z,193,4,-10.0,84,7,POLICE OFFICER,,AUSTRALIA,AUS,AS,"Flinders Island, Queensland, Australia",www.greatlakesadvocate.com.au
+2026-11-25T05:00:00Z,2026-11-25T05:45:00Z,180,4,-9.0,70,7,POLICE OFFICER,,,,AS,"Flinders Island, Queensland, Australia",www.greatlakesadvocate.com.au
+2026-11-25T05:00:00Z,2026-11-25T05:45:00Z,193,4,-10.0,28,7,POLICE OFFICER,,HOSPITAL,,AS,"Flinders Island, Queensland, Australia",www.greatlakesadvocate.com.au
+2026-11-25T06:00:00Z,2026-11-25T06:15:00Z,180,4,-9.0,30,3,PRISON,,,,AS,Australia,www.cessnockadvertiser.com.au
+2026-11-25T09:00:00Z,2026-11-25T09:30:00Z,1821,4,-9.0,40,4,BRITAIN,GBR,,,AS,Australia,www.merimbulanewsweekly.com.au
+2026-11-25T12:00:00Z,2026-11-25T12:15:00Z,190,4,-10.0,9,3,BENGHAZI,LBY,NAVY,,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.queanbeyanage.com.au
+2026-11-25T12:00:00Z,2026-11-25T12:15:00Z,190,4,-10.0,6,3,BENGHAZI,LBY,NAVY,,LY,"Tripoli, Tarabulus, Libya",www.queanbeyanage.com.au
+2026-11-25T12:00:00Z,2026-11-25T12:15:00Z,190,4,-10.0,6,3,LIBYAN,LBY,RUSSIAN,RUS,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.queanbeyanage.com.au
+2026-11-25T12:00:00Z,2026-11-25T12:15:00Z,190,4,-10.0,3,3,LIBYAN,LBY,RUSSIAN,RUS,RS,"Moscow, Moskva, Russia",www.queanbeyanage.com.au
+2026-11-25T12:00:00Z,2026-11-25T12:15:00Z,190,4,-10.0,3,3,LIBYAN,LBY,RUSSIAN,RUS,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.queanbeyanage.com.au
+2026-11-25T13:00:00Z,2026-11-25T13:00:00Z,190,4,-10.0,100,10,PRIME MINISTER,,,,JM,Jamaica,www.peeblesshirenews.com
+2026-11-25T13:00:00Z,2026-11-25T13:15:00Z,190,4,-10.0,60,10,PRIME MINISTER,,,,UK,"London, London, City of, United Kingdom",www.milfordmercury.co.uk
+2026-11-25T13:00:00Z,2026-11-25T13:15:00Z,190,4,-10.0,20,10,JAMAICA,JAM,,,JM,Jamaica,www.milfordmercury.co.uk
+2026-11-25T13:00:00Z,2026-11-25T13:15:00Z,190,4,-10.0,20,10,JAMAICA,JAM,JAMAICA,JAM,JM,Jamaica,www.milfordmercury.co.uk
+2026-11-25T14:00:00Z,2026-11-25T14:15:00Z,190,4,-10.0,30,4,,,ACTOR,,US,United States,98kupd.com
+2026-11-25T14:00:00Z,2026-11-25T14:15:00Z,190,4,-10.0,30,4,ACTOR,,,,US,United States,98kupd.com
+2026-11-25T14:00:00Z,2026-11-25T14:00:00Z,181,4,-9.0,24,4,POLICE,,,,US,"Cayuga County, New York, United States",wwmt.com
+2026-11-25T14:00:00Z,2026-11-25T14:15:00Z,190,4,-10.0,20,4,ACTOR,,UNITED STATES,USA,US,United States,98kupd.com
+2026-11-25T14:00:00Z,2026-11-25T14:15:00Z,190,4,-10.0,20,4,UNITED STATES,USA,ACTOR,,US,United States,98kupd.com
+2026-11-25T16:00:00Z,2026-11-25T16:30:00Z,180,4,-9.0,48,12,UNITED KINGDOM,GBR,,,UK,"Hampshire, Hampshire, United Kingdom",www.burytimes.co.uk
+2026-11-25T16:00:00Z,2026-11-25T16:30:00Z,190,4,-10.0,12,3,WESTERN CAPE,ZAF,AFRICA,AFR,SF,South Africa,www.zimbabwestar.com
+2026-11-25T16:00:00Z,2026-11-25T16:30:00Z,190,4,-10.0,12,3,WESTERN CAPE,ZAF,SOUTH AFRICAN,ZAF,SF,South Africa,www.zimbabwestar.com
+2026-11-25T16:00:00Z,2026-11-25T16:30:00Z,190,4,-10.0,6,3,WESTERN CAPE,ZAF,SOUTH AFRICAN,ZAF,SF,South Africa,www.zimbabwestar.com
+2026-11-25T20:00:00Z,2026-11-25T20:30:00Z,182,4,-9.5,150,15,EGYPTIAN,EGY,MINISTRY,,EG,"Cairo, Al Qahirah, Egypt",www.hampshirechronicle.co.uk
+2026-11-25T20:00:00Z,2026-11-25T20:00:00Z,182,4,-9.5,50,5,EGYPTIAN,EGY,MINISTRY,,EG,"Cairo, Al Qahirah, Egypt",www.clickorlando.com
+2026-11-25T20:00:00Z,2026-11-25T20:00:00Z,190,4,-10.0,40,4,MINISTRY,,EGYPTIAN,EGY,EG,"Beni Suef, Bani Suwayf, Egypt",www.clickorlando.com
+2026-11-26T00:00:00Z,2026-11-26T00:00:00Z,193,4,-10.0,70,7,FLORIDA,USA,PROSECUTOR,,US,"Manatee County, Florida, United States",news4sanantonio.com
+2026-11-26T00:00:00Z,2026-11-26T00:30:00Z,190,4,-10.0,44,11,,,UNITED KINGDOM,GBR,UK,"Rotherham, Rotherham, United Kingdom",www.westerntelegraph.co.uk
+2026-11-26T00:00:00Z,2026-11-26T00:30:00Z,190,4,-10.0,33,11,MINIST,,UNITED KINGDOM,GBR,UK,"South Yorkshire, United Kingdom (general), United Kingdom",www.westerntelegraph.co.uk
+2026-11-26T00:00:00Z,2026-11-26T00:15:00Z,190,4,-10.0,30,3,,,IRAN,IRN,CA,Canada,www.parrysound.com
+2026-11-26T00:00:00Z,2026-11-26T00:00:00Z,190,4,-10.0,18,9,,,UNITED STATES,USA,US,"Washington, District of Columbia, United States",www.hellenicshippingnews.com
+2026-11-26T05:00:00Z,2026-11-26T05:15:00Z,190,4,-10.0,40,4,PRISON,,,,AS,"Monash, South Australia, Australia",www.standard.net.au
+2026-11-26T05:00:00Z,2026-11-26T05:15:00Z,190,4,-10.0,32,4,,,AUSTRALIA,AUS,AS,"Monash, South Australia, Australia",www.standard.net.au
+2026-11-26T07:00:00Z,2026-11-26T07:00:00Z,180,4,-9.0,80,8,BUSINESS,,,,AS,Australia,www.naroomanewsonline.com.au
+2026-11-26T08:00:00Z,2026-11-26T08:30:00Z,190,4,-10.0,18,3,ISRAEL,ISR,PALESTINIAN,PSE,IR,Iran,www.clickorlando.com
+2026-11-26T08:00:00Z,2026-11-26T08:30:00Z,190,4,-10.0,12,3,GAZA,PSE,ISRAELI,ISR,IR,Iran,www.clickorlando.com
+2026-11-26T08:00:00Z,2026-11-26T08:30:00Z,190,4,-10.0,6,3,MILITARY,,ISRAEL,ISR,IS,"Gaza, Israel (general), Israel",www.clickorlando.com
+2026-11-26T10:00:00Z,2026-11-26T10:00:00Z,190,4,-10.0,50,5,ARMY,,REBEL,,CF,Congo,www.london-now.co.uk
+2026-11-26T10:00:00Z,2026-11-26T10:00:00Z,190,4,-10.0,50,5,REBEL,,ARMY,,CF,Congo,www.london-now.co.uk
+2026-11-26T11:00:00Z,2026-11-26T11:15:00Z,195,4,-10.0,15,3,ISRAELI,ISR,GAZA,PSE,IS,"Gaza, Israel (general), Israel",www.illawarramercury.com.au
+2026-11-26T11:00:00Z,2026-11-26T11:15:00Z,195,4,-10.0,3,3,ISRAEL,ISR,ISRAEL,ISR,GZ,Gaza Strip,www.illawarramercury.com.au
+2026-11-26T12:00:00Z,2026-11-26T12:30:00Z,190,4,-10.0,52,13,UNITED KINGDOM,GBR,CLEVELAND,USA,UK,"County Durham, Durham, United Kingdom",www.burytimes.co.uk
+2026-11-26T12:00:00Z,2026-11-26T12:30:00Z,190,4,-10.0,52,13,CLEVELAND,USA,UNITED KINGDOM,GBR,UK,"County Durham, Durham, United Kingdom",www.burytimes.co.uk
+2026-11-26T13:00:00Z,2026-11-26T13:30:00Z,190,4,-10.0,52,13,UNITED KINGDOM,GBR,CLEVELAND,USA,UK,"London, London, City of, United Kingdom",www.irvinetimes.com
+2026-11-26T13:00:00Z,2026-11-26T13:30:00Z,190,4,-10.0,52,13,CLEVELAND,USA,UNITED KINGDOM,GBR,UK,"London, London, City of, United Kingdom",www.irvinetimes.com
+2026-11-26T14:00:00Z,2026-11-26T14:00:00Z,190,4,-10.0,40,10,UNITED KINGDOM,GBR,,,UK,"Ballymena, Ballymena, United Kingdom",www.thenorthernecho.co.uk
+2026-11-26T14:00:00Z,2026-11-26T14:00:00Z,190,4,-10.0,20,10,UNITED KINGDOM,GBR,,,UK,"Belfast, Belfast, United Kingdom",www.thenorthernecho.co.uk
+2026-11-26T15:00:00Z,2026-11-26T15:15:00Z,190,4,-10.0,60,15,UNITED KINGDOM,GBR,STAFF MEMBER,,UK,"Cambridge, Cambridgeshire, United Kingdom",www.warringtonguardian.co.uk
+2026-11-26T15:00:00Z,2026-11-26T15:15:00Z,190,4,-10.0,30,15,UNITED KINGDOM,GBR,UNITED KINGDOM,GBR,UK,"Cambridge, Cambridgeshire, United Kingdom",www.warringtonguardian.co.uk
+2026-11-26T15:00:00Z,2026-11-26T15:15:00Z,190,4,-10.0,30,15,STAFF MEMBER,,UNITED KINGDOM,GBR,UK,"Cambridge, Cambridgeshire, United Kingdom",www.warringtonguardian.co.uk
+2026-11-26T15:00:00Z,2026-11-26T15:00:00Z,1821,4,-9.0,24,4,FRENCH,FRA,,,UK,United Kingdom,wifc.com
+2026-11-26T15:00:00Z,2026-11-26T15:45:00Z,190,4,-10.0,20,10,,,UNITED KINGDOM,GBR,UK,"Burnham, Somerset, United Kingdom",www.surreycomet.co.uk
+2026-11-26T16:00:00Z,2026-11-26T16:00:00Z,182,4,-9.5,12,6,LONDON,GBR,,,UK,"Peterborough, Peterborough, United Kingdom",www.burytimes.co.uk
+2026-11-26T18:00:00Z,2026-11-26T18:30:00Z,190,4,-10.0,54,3,IRAN,IRN,KUWAIT,KWT,KU,Kuwait,www.bordermail.com.au
+2026-11-26T18:00:00Z,2026-11-26T18:30:00Z,190,4,-10.0,30,3,IRAN,IRN,KUWAIT,KWT,IR,"Qeshm, Kordestan, Iran",www.bordermail.com.au
+2026-11-26T18:00:00Z,2026-11-26T18:30:00Z,190,4,-10.0,6,3,IRAN,IRN,KUWAIT,KWT,KU,Kuwait,www.bordermail.com.au
+2026-11-26T20:00:00Z,2026-11-26T20:30:00Z,190,4,-10.0,19,3,POLICE,,TORONTO,CAN,CA,"Toronto, Ontario, Canada",www.winnipegfreepress.com
+2026-11-27T02:00:00Z,2026-11-27T02:00:00Z,193,4,-10.0,21,3,HANOI,VNM,REUTERS,USA,VM,"Hanoi, Ha N?i, Vietnam, Republic Of",wtvbam.com
+2026-11-27T02:00:00Z,2026-11-27T02:00:00Z,193,4,-10.0,13,3,HANOI,VNM,,,VM,"Hanoi, Ha N?i, Vietnam, Republic Of",wtvbam.com
+2026-11-27T04:00:00Z,2026-11-27T04:45:00Z,190,4,-10.0,16,4,AUSTRALIA,AUS,FRANCE,FRA,AS,"Brisbane, Queensland, Australia",www.illawarramercury.com.au
+2026-11-27T05:00:00Z,2026-11-27T05:45:00Z,190,4,-10.0,56,3,GUNMAN,,SYDNEY,AUS,AS,"Sydney, New South Wales, Australia",www.theage.com.au
+2026-11-27T05:00:00Z,2026-11-27T05:45:00Z,193,4,-10.0,56,3,GUNMAN,,SYDNEY,AUS,AS,"Sydney, New South Wales, Australia",www.theage.com.au
+2026-11-27T07:00:00Z,2026-11-27T07:15:00Z,1821,4,-9.0,65,11,PROSECUTOR,,,,,,www.rutland-times.co.uk
+2026-11-27T11:00:00Z,2026-11-27T11:45:00Z,192,4,-9.5,20,4,AIRLINE,,,,AE,"Dubai, Dubayy, United Arab Emirates",www.yourlocalguardian.co.uk
+2026-11-27T13:00:00Z,2026-11-27T13:15:00Z,195,4,-10.0,30,5,RUSSIA,RUS,KHARKIV,UKR,RS,"Moscow, Moskva, Russia",www.newsandstar.co.uk
+2026-11-27T13:00:00Z,2026-11-27T13:15:00Z,195,4,-10.0,5,5,RUSSIA,RUS,UKRAINE,UKR,UP,"Kharkiv, Kharkivs'ka Oblast', Ukraine",www.newsandstar.co.uk
+2026-11-27T13:00:00Z,2026-11-27T13:15:00Z,195,4,-10.0,5,5,RUSSIA,RUS,UKRAINE,UKR,UP,"Kharkiv, Kharkivs'ka Oblast', Ukraine",www.newsandstar.co.uk
+2026-11-27T16:00:00Z,2026-11-27T16:15:00Z,190,4,-10.0,60,12,EUROPEAN,EUR,,,UK,United Kingdom,www.messengernewspapers.co.uk
+2026-11-27T16:00:00Z,2026-11-27T16:15:00Z,190,4,-10.0,60,12,UNITED KINGDOM,GBR,FINLAND,FIN,FI,Finland,www.messengernewspapers.co.uk
+2026-11-27T16:00:00Z,2026-11-27T16:30:00Z,190,4,-10.0,52,13,UNITED KINGDOM,GBR,,,UK,"Buckinghamshire, Buckinghamshire, United Kingdom",www.hampshirechronicle.co.uk
+2026-11-27T16:00:00Z,2026-11-27T16:15:00Z,190,4,-10.0,48,12,UNITED KINGDOM,GBR,LITHUANIA,LTU,FI,Finland,www.messengernewspapers.co.uk
+2026-11-27T16:00:00Z,2026-11-27T16:15:00Z,190,4,-10.0,48,12,UNITED KINGDOM,GBR,THE NETHERLAND,NLD,FI,Finland,www.messengernewspapers.co.uk
+2026-11-27T17:00:00Z,2026-11-27T17:00:00Z,190,4,-10.0,14,14,UNITED KINGDOM,GBR,,,UK,"Dumfries, Dumfries and Galloway, United Kingdom",www.bournemouthecho.co.uk
+2026-11-28T00:00:00Z,2026-11-28T00:45:00Z,180,4,-9.0,40,4,VANCOUVER,CAN,,,,,hopestandard.com
+2026-11-28T00:00:00Z,2026-11-28T00:45:00Z,180,4,-9.0,23,3,LONDON,GBR,POLICE OFFICER,,UK,"London, London, City of, United Kingdom",globalnews.ca
+2026-11-28T00:00:00Z,2026-11-28T00:00:00Z,195,4,-10.0,3,3,ISRAEL,ISR,IRAN,IRN,IS,Israel,mymotherlode.com
+2026-11-28T02:00:00Z,2026-11-28T02:00:00Z,192,4,-9.5,18,3,POLITICIAN,,TAIWAN,TWN,AS,Australia,www.maitlandmercury.com.au
+2026-11-28T02:00:00Z,2026-11-28T02:00:00Z,192,4,-9.5,6,3,POLITICIAN,,TAIWAN,TWN,CH,"Chongqing, Chongqing, China",www.maitlandmercury.com.au
+2026-11-28T02:00:00Z,2026-11-28T02:00:00Z,192,4,-9.5,6,3,POLITICIAN,,TAIWAN,TWN,AS,Australia,www.maitlandmercury.com.au
+2026-11-28T06:00:00Z,2026-11-28T06:15:00Z,192,4,-9.5,12,3,MEXICO,MEX,UNITED STATES,USA,US,United States,www.winnipegfreepress.com
+2026-11-28T09:00:00Z,2026-11-28T09:00:00Z,195,4,-10.0,15,3,YEMEN,YEM,GAZA,PSE,IS,"Gaza City, Israel (general), Israel",www.clickondetroit.com
+2026-11-28T09:00:00Z,2026-11-28T09:00:00Z,195,4,-10.0,6,3,YEMEN,YEM,ISRAEL,ISR,IS,"Gaza City, Israel (general), Israel",www.clickondetroit.com
+2026-11-28T13:00:00Z,2026-11-28T13:30:00Z,190,4,-10.0,30,3,DORIS,GRC,JAPANESE,JPN,JA,Japan,www.spokanepublicradio.org
+2026-11-28T13:00:00Z,2026-11-28T13:30:00Z,195,4,-10.0,21,3,DORIS,GRC,JAPANESE,JPN,JA,Japan,www.spokanepublicradio.org
+2026-11-28T13:00:00Z,2026-11-28T13:30:00Z,190,4,-10.0,18,3,DORIS,GRC,TEXAS,USA,JA,Japan,www.spokanepublicradio.org
+2026-11-28T13:00:00Z,2026-11-28T13:30:00Z,190,4,-10.0,6,3,,,JAPANESE,JPN,JA,Japan,www.spokanepublicradio.org
+2026-11-28T13:00:00Z,2026-11-28T13:30:00Z,190,4,-10.0,6,3,JAPAN,JPN,TEXAS,USA,JA,Japan,www.spokanepublicradio.org
+2026-11-28T17:00:00Z,2026-11-28T17:00:00Z,193,4,-10.0,20,5,,,AUSTRALIA,AUS,AS,"Bondi Beach, New South Wales, Australia",www.centralwesterndaily.com.au
+2026-11-28T18:00:00Z,2026-11-28T18:15:00Z,182,4,-9.5,25,5,JOURNALIST,,HEALTH MINIST,,AL,"Tirana, Tirane, Albania",www.northsomersettimes.co.uk
+2026-11-28T20:00:00Z,2026-11-28T20:30:00Z,180,4,-9.0,16,4,POLICE,,MALE,MDV,AS,"Monash, South Australia, Australia",www.standard.net.au
+2026-11-28T21:00:00Z,2026-11-28T21:30:00Z,190,4,-10.0,18,3,IRAN,IRN,RIYADH,SAU,SA,"Hawiyah, Ash Sharqiyah, Saudi Arabia",www.northerndailyleader.com.au
+2026-11-28T21:00:00Z,2026-11-28T21:30:00Z,190,4,-10.0,12,3,IRAN,IRN,RIYADH,SAU,SA,"Hawiyah, Ash Sharqiyah, Saudi Arabia",www.northerndailyleader.com.au
+2026-11-29T09:00:00Z,2026-11-29T09:45:00Z,193,4,-10.0,48,6,RUSSIAN,RUS,UKRAINE,UKR,RS,"Moscow, Moskva, Russia",www.nwemail.co.uk
+2026-11-29T09:00:00Z,2026-11-29T09:00:00Z,190,4,-10.0,18,3,SYDNEY,AUS,,,IS,Israel,www.smh.com.au
+2026-11-29T09:00:00Z,2026-11-29T09:00:00Z,190,4,-10.0,12,3,SUPREME COURT,,,,AS,"Dover Heights, New South Wales, Australia",www.smh.com.au
+2026-11-29T09:00:00Z,2026-11-29T09:45:00Z,193,4,-10.0,12,6,RUSSIAN,RUS,,,UP,"Crimea, Krym, Avtonomna Respublika, Ukraine",www.nwemail.co.uk
+2026-11-29T09:00:00Z,2026-11-29T09:00:00Z,190,4,-10.0,9,3,SUPREME COURT,,AUSTRALIA,AUS,AS,"Sydney, New South Wales, Australia",www.smh.com.au
+2026-11-29T10:00:00Z,2026-11-29T10:30:00Z,193,4,-10.0,6,3,ISRAEL,ISR,MILITARY,,WE,"Nablus, West Bank (general), West Bank",krmg.com
+2026-11-29T10:00:00Z,2026-11-29T10:30:00Z,193,4,-10.0,6,3,ISRAEL,ISR,MILITARY,,IS,"Gaza, Israel (general), Israel",krmg.com
+2026-11-29T12:00:00Z,2026-11-29T12:30:00Z,190,4,-10.0,16,4,,,UNITED STATES,USA,US,"California, United States",www.kunr.org
+2026-11-29T12:00:00Z,2026-11-29T12:00:00Z,180,4,-9.0,15,3,LIBYAN,LBY,LIBYAN,LBY,RS,"Kremlin, Moskva, Russia",www.africaleader.com
+2026-11-29T12:00:00Z,2026-11-29T12:00:00Z,180,4,-9.0,9,3,LIBYAN,LBY,LIBYAN,LBY,LY,Libya,www.africaleader.com
+2026-11-29T12:00:00Z,2026-11-29T12:30:00Z,190,4,-10.0,8,4,UNITED STATES,USA,,,US,"California, United States",www.kunr.org
+2026-11-29T12:00:00Z,2026-11-29T12:30:00Z,190,4,-10.0,8,4,UNITED STATES,USA,,,US,"California, United States",www.kunr.org
+2026-11-29T14:00:00Z,2026-11-29T14:00:00Z,193,4,-10.0,6,6,RUSSIAN,RUS,,,RS,"Belgorod, Belgorodskaya Oblast', Russia",www.worcesternews.co.uk
+2026-11-29T15:00:00Z,2026-11-29T15:45:00Z,193,4,-10.0,12,12,RUSSIAN,RUS,,,RS,"Belgorod, Belgorodskaya Oblast', Russia",www.burytimes.co.uk
+2026-11-29T15:00:00Z,2026-11-29T15:45:00Z,190,4,-10.0,12,12,RUSSIAN,RUS,UKRAINE,UKR,UP,"Crimea, Krym, Avtonomna Respublika, Ukraine",www.burytimes.co.uk
+2026-11-29T16:00:00Z,2026-11-29T16:45:00Z,190,4,-10.0,56,12,,,RUSSIAN,RUS,UP,"Crimea, Krym, Avtonomna Respublika, Ukraine",www.cotswoldjournal.co.uk
+2026-11-29T17:00:00Z,2026-11-29T17:00:00Z,190,4,-10.0,24,3,ISRAEL,ISR,ZOMI,,IS,"Gaza, Israel (general), Israel",www.oberonreview.com.au
+2026-11-29T17:00:00Z,2026-11-29T17:00:00Z,190,4,-10.0,24,3,GAZA,PSE,ZOMI,,IS,"Gaza, Israel (general), Israel",www.oberonreview.com.au
+2026-11-29T17:00:00Z,2026-11-29T17:00:00Z,195,4,-10.0,6,3,ISRAELI,ISR,WORKER,,IS,"Gaza, Israel (general), Israel",www.oberonreview.com.au
+2026-11-30T05:00:00Z,2026-11-30T05:15:00Z,193,4,-10.0,26,4,DENVER,USA,,,US,"Houston, Texas, United States",www.heraldglobe.com
+2026-11-30T05:00:00Z,2026-11-30T05:15:00Z,193,4,-10.0,8,4,UNITED STATES,USA,,,US,"Houston, Texas, United States",www.953thescore.com
+2026-11-30T08:00:00Z,2026-11-30T08:30:00Z,193,4,-10.0,9,3,UNITED KINGDOM,GBR,,,UK,United Kingdom,www.southwalesargus.co.uk
+2026-11-30T10:00:00Z,2026-11-30T10:30:00Z,190,4,-10.0,72,10,TESCO,CAN,WORKER,,UK,"Northamptonshire, Northamptonshire, United Kingdom",www.hamhigh.co.uk
+2026-11-30T10:00:00Z,2026-11-30T10:30:00Z,190,4,-10.0,28,7,TESCO,CAN,WORKER,,UK,"Daventry, Northamptonshire, United Kingdom",www.hamhigh.co.uk
+2026-11-30T12:00:00Z,2026-11-30T12:30:00Z,192,4,-9.5,30,3,,,CONGRESS,,US,"Iowa, United States",www.gazettextra.com
+2026-11-30T12:00:00Z,2026-11-30T12:00:00Z,190,4,-10.0,18,3,LIBYAN,LBY,,,RS,"Moscow, Moskva, Russia",www.bignewsnetwork.com
+2026-11-30T12:00:00Z,2026-11-30T12:00:00Z,180,4,-9.0,9,9,IRELAND,IRL,,,EI,"Donegal, Donegal, Ireland",www.thewestmorlandgazette.co.uk
+2026-11-30T12:00:00Z,2026-11-30T12:00:00Z,180,4,-9.0,9,9,IRELAND,IRL,,,EI,"Donegal, Donegal, Ireland",www.thewestmorlandgazette.co.uk
+2026-11-30T12:00:00Z,2026-11-30T12:00:00Z,190,4,-10.0,6,3,LIBYAN,LBY,LIBYA,LBY,RS,"Moscow, Moskva, Russia",www.bignewsnetwork.com
+2026-11-30T13:00:00Z,2026-11-30T13:30:00Z,190,4,-10.0,12,12,UKRAINE,UKR,,,RS,"Yeysk, Krasnodarskiy Kray, Russia",www.hampshirechronicle.co.uk
+2026-11-30T13:00:00Z,2026-11-30T13:30:00Z,195,4,-10.0,11,11,RUSSIAN,RUS,UKRAINIAN,UKR,UP,"Kherson, Khersons'ka Oblast', Ukraine",www.hampshirechronicle.co.uk
+2026-11-30T16:00:00Z,2026-11-30T16:00:00Z,190,4,-10.0,40,5,UKRAINE,UKR,DEPUTY,,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.ledburyreporter.co.uk
+2026-11-30T16:00:00Z,2026-11-30T16:00:00Z,195,4,-10.0,7,7,RUSSIAN,RUS,UKRAINIAN,UKR,RS,"Yeysk, Krasnodarskiy Kray, Russia",www.ledburyreporter.co.uk
+2026-11-30T16:00:00Z,2026-11-30T16:00:00Z,180,4,-9.0,3,3,UNITED STATES,USA,BRITAIN,GBR,US,"Miami, Florida, United States",www.internazionale.it
+2026-11-30T18:00:00Z,2026-11-30T18:45:00Z,190,4,-10.0,35,4,ISRAELI,ISR,WORKER,,IS,"Gaza, Israel (general), Israel",www.bignewsnetwork.com
+2026-11-30T20:00:00Z,2026-11-30T20:00:00Z,190,4,-10.0,12,3,,,UNITED STATES,USA,US,"Washington, District of Columbia, United States",www.wthitv.com
+2026-11-30T21:00:00Z,2026-11-30T21:15:00Z,181,4,-9.0,40,4,LEBANESE,LBN,HASSAN,JOR,LE,"Beirut, Beyrouth, Lebanon",www.wyso.org
+2026-11-30T21:00:00Z,2026-11-30T21:15:00Z,190,4,-10.0,6,3,GOVERNMENT FORCES,,FIGHTER,,RW,"Kivu, Sud, Rwanda",www.stardem.com
+2026-11-30T21:00:00Z,2026-11-30T21:15:00Z,190,4,-10.0,6,3,FIGHTER,,GOVERNMENT FORCES,,RW,"Kivu, Sud, Rwanda",www.stardem.com
+2026-11-30T21:00:00Z,2026-11-30T21:15:00Z,192,4,-9.5,6,3,FIGHTER,,RWANDA,RWA,RW,"Kivu, Sud, Rwanda",www.stardem.com
+2026-11-30T21:00:00Z,2026-11-30T21:15:00Z,192,4,-9.5,3,3,FIGHTER,,GOVERNMENT FORCES,,RW,"Kivu, Sud, Rwanda",www.stardem.com
+2026-11-30T22:00:00Z,2026-11-30T22:45:00Z,190,4,-10.0,14,4,FEDERAL JUDGE,,UNITED STATES,USA,US,"Fort Hood, Texas, United States",nypost.com
+2026-11-30T22:00:00Z,2026-11-30T22:45:00Z,190,4,-10.0,12,3,FEDERAL JUDGE,,UNITED STATES,USA,US,"Washington, District of Columbia, United States",www.idahopress.com
+2026-11-30T22:00:00Z,2026-11-30T22:45:00Z,190,4,-10.0,12,3,KANSAS CITY,USA,FEDERAL JUDGE,,US,"Fort Hood, Texas, United States",www.idahopress.com
+2026-11-30T22:00:00Z,2026-11-30T22:45:00Z,190,4,-10.0,6,3,UNITED STATES,USA,FEDERAL JUDGE,,US,"Fort Hood, Texas, United States",www.idahopress.com
+2026-11-30T23:00:00Z,2026-11-30T23:15:00Z,190,4,-10.0,30,3,POLICE,,,,AS,"Lucyvale, Victoria, Australia",www.smh.com.au
+2026-11-30T23:00:00Z,2026-11-30T23:15:00Z,190,4,-10.0,16,4,,,OPPOSITION LEADER,,IS,"Gaza, Israel (general), Israel",foxbaltimore.com
+2026-11-30T23:00:00Z,2026-11-30T23:15:00Z,190,4,-10.0,8,4,,,ISRAEL,ISR,US,United States,foxbaltimore.com
+2026-11-30T23:00:00Z,2026-11-30T23:15:00Z,190,4,-10.0,8,4,,,OPPOSITION LEADER,,IR,Iran,foxbaltimore.com
+2026-11-30T23:00:00Z,2026-11-30T23:15:00Z,190,4,-10.0,8,4,OPPOSITION LEADER,,ISRAEL,ISR,IS,"Gaza, Israel (general), Israel",foxbaltimore.com
+2026-12-01T00:00:00Z,2026-12-01T00:00:00Z,181,4,-9.0,78,8,LEBANESE,LBN,HASSAN,JOR,LE,"Beirut, Beyrouth, Lebanon",www.kcbx.org
+2026-12-01T00:00:00Z,2026-12-01T00:00:00Z,190,4,-10.0,16,4,,,OPPOSITION LEADER,,IS,"Gaza, Israel (general), Israel",cbs2iowa.com
+2026-12-01T00:00:00Z,2026-12-01T00:00:00Z,190,4,-10.0,12,3,UNITED STATES,USA,,,US,"Fort Hood, Texas, United States",www.theboneonline.com
+2026-12-01T00:00:00Z,2026-12-01T00:00:00Z,190,4,-10.0,8,4,,,ISRAEL,ISR,US,United States,cbs2iowa.com
+2026-12-01T00:00:00Z,2026-12-01T00:00:00Z,190,4,-10.0,8,4,,,OPPOSITION LEADER,,IR,Iran,cbs2iowa.com
+2026-12-01T02:00:00Z,2026-12-01T02:15:00Z,186,4,-10.0,12,3,TEXAS,USA,JUDGE,,US,"Philadelphia, Pennsylvania, United States",www.rockymounttelegram.com
+2026-12-01T02:00:00Z,2026-12-01T02:15:00Z,186,4,-10.0,6,3,UNITED STATES,USA,JUDGE,,US,"Phoenix, Arizona, United States",www.rockymounttelegram.com
+2026-12-01T03:00:00Z,2026-12-01T03:15:00Z,190,4,-10.0,24,6,AUSTRALIA,AUS,,,AS,"Wangaratta, Victoria, Australia",www.newcastleherald.com.au
+2026-12-01T03:00:00Z,2026-12-01T03:15:00Z,190,4,-10.0,12,6,AUSTRALIA,AUS,,,AS,"Lucyvale, Victoria, Australia",www.newcastleherald.com.au
+2026-12-01T03:00:00Z,2026-12-01T03:15:00Z,190,4,-10.0,12,6,AUSTRALIA,AUS,,,AS,"Wangaratta, Victoria, Australia",www.newcastleherald.com.au
+2026-12-01T05:00:00Z,2026-12-01T05:30:00Z,190,4,-10.0,24,6,AUSTRALIA,AUS,,,AS,"Lucyvale, Victoria, Australia",www.crookwellgazette.com.au
+2026-12-01T05:00:00Z,2026-12-01T05:30:00Z,190,4,-10.0,24,6,AUSTRALIA,AUS,,,AS,"Wodonga, Victoria, Australia",www.crookwellgazette.com.au
+2026-12-01T07:00:00Z,2026-12-01T07:45:00Z,190,4,-10.0,3,3,UKRAINIAN,UKR,RUSSIA,RUS,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.newcastleherald.com.au
+2026-12-01T08:00:00Z,2026-12-01T08:15:00Z,192,4,-9.5,90,9,RUSSIA,RUS,ESTONIA,EST,EN,"Tallinn, Harjumaa, Estonia",www.royston-crow.co.uk
+2026-12-01T08:00:00Z,2026-12-01T08:30:00Z,190,4,-10.0,21,3,DHAKA,BGD,UNIVERSITY,,BG,"Dhaka, Dhaka, Bangladesh",www.bignewsnetwork.com
+2026-12-01T10:00:00Z,2026-12-01T10:00:00Z,194,4,-10.0,108,11,RUSSIA,RUS,UKRAINE,UKR,RS,"Moscow, Moskva, Russia",www.keighleynews.co.uk
+2026-12-01T11:00:00Z,2026-12-01T11:30:00Z,190,4,-10.0,40,5,NAVAL,,RUSSIAN,RUS,LY,Libya,www.chelmsfordcitynews.co.uk
+2026-12-01T11:00:00Z,2026-12-01T11:15:00Z,194,4,-10.0,26,13,RUSSIA,RUS,UKRAINE,UKR,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.burnhamandhighbridgeweeklynews.co.uk
+2026-12-01T11:00:00Z,2026-12-01T11:30:00Z,190,4,-10.0,5,5,NAVAL,,RUSSIAN,RUS,OS,"Black Sea, Oceans (general), Oceans",www.chelmsfordcitynews.co.uk
+2026-12-01T11:00:00Z,2026-12-01T11:30:00Z,190,4,-10.0,5,5,NAVAL,,RUSSIAN,RUS,OS,"Black Sea, Oceans (general), Oceans",www.chelmsfordcitynews.co.uk
+2026-12-01T13:00:00Z,2026-12-01T13:15:00Z,190,4,-10.0,74,19,RUSSIA,RUS,KYIV,UKR,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.dunmowbroadcast.co.uk
+2026-12-01T13:00:00Z,2026-12-01T13:30:00Z,194,4,-10.0,72,9,RUSSIA,RUS,KYIV,UKR,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.wisbechstandard.co.uk
+2026-12-01T13:00:00Z,2026-12-01T13:15:00Z,194,4,-10.0,36,18,RUSSIA,RUS,UKRAINE,UKR,RS,Russia,www.dunmowbroadcast.co.uk
+2026-12-01T15:00:00Z,2026-12-01T15:45:00Z,180,4,-9.0,12,3,WASHINGTON,USA,WEST BANK,PSE,WE,"Samaria, West Bank (general), West Bank",foxsanantonio.com
+2026-12-01T15:00:00Z,2026-12-01T15:45:00Z,180,4,-9.0,9,3,WASHINGTON,USA,WEST BANK,PSE,IS,"Jerusalem, Israel (general), Israel",foxsanantonio.com
+2026-12-01T15:00:00Z,2026-12-01T15:45:00Z,180,4,-9.0,9,3,WASHINGTON,USA,WEST BANK,PSE,US,"Washington, District of Columbia, United States",foxsanantonio.com
+2026-12-01T16:00:00Z,2026-12-01T16:00:00Z,190,4,-10.0,50,5,TOURIST,,HIPPO,DZA,SF,"Bhangazi, KwaZulu-Natal, South Africa",news4sanantonio.com
+2026-12-01T16:00:00Z,2026-12-01T16:00:00Z,190,4,-10.0,24,6,RUSSIA,RUS,KYIV,UKR,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.eppingforestguardian.co.uk
+2026-12-01T16:00:00Z,2026-12-01T16:00:00Z,190,4,-10.0,24,6,RUSSIA,RUS,KYIV,UKR,UK,"London, London, City of, United Kingdom",www.eppingforestguardian.co.uk
+2026-12-01T16:00:00Z,2026-12-01T16:00:00Z,190,4,-10.0,12,6,RUSSIA,RUS,KYIV,UKR,UK,"London, London, City of, United Kingdom",www.eppingforestguardian.co.uk
+2026-12-01T17:00:00Z,2026-12-01T17:00:00Z,182,4,-9.5,8,4,,,UNITED KINGDOM,GBR,UK,"London, London, City of, United Kingdom",www.lancashiretelegraph.co.uk
+2026-12-01T17:00:00Z,2026-12-01T17:00:00Z,190,4,-10.0,3,3,EUROPEAN UNION,EUR,AMERICAN,USA,LH,"Vilnius, Vilniaus Apskritis, Lithuania",www.leadertelegram.com
+2026-12-01T17:00:00Z,2026-12-01T17:00:00Z,190,4,-10.0,3,3,NATO,WST,AMERICAN,USA,LH,"Vilnius, Vilniaus Apskritis, Lithuania",www.leadertelegram.com
+2026-12-01T17:00:00Z,2026-12-01T17:00:00Z,190,4,-10.0,3,3,LITHUANIA,LTU,AMERICAN,USA,LH,"Vilnius, Vilniaus Apskritis, Lithuania",www.leadertelegram.com
+2026-12-01T20:00:00Z,2026-12-01T20:30:00Z,190,4,-10.0,20,5,AUSTRALIA,AUS,PEDOPHILE,,AS,Australia,www.theleader.com.au
+2026-12-01T21:00:00Z,2026-12-01T21:15:00Z,193,4,-10.0,64,8,POLICE,,AUSTRALIA,AUS,AS,"Sydney, New South Wales, Australia",www.katherinetimes.com.au
+2026-12-01T21:00:00Z,2026-12-01T21:15:00Z,193,4,-10.0,48,8,,,POLICE,,AS,"Villawood, New South Wales, Australia",www.katherinetimes.com.au
+2026-12-01T22:00:00Z,2026-12-01T22:15:00Z,190,4,-10.0,18,3,ISRAELI,ISR,MONASTERY,,IS,Israel,www.kccu.org
+2026-12-01T22:00:00Z,2026-12-01T22:15:00Z,190,4,-10.0,12,3,ISRAELI,ISR,MONASTERY,,IS,Israel,www.kccu.org
+2026-12-02T00:00:00Z,2026-12-02T00:00:00Z,190,4,-10.0,80,6,POLICE,,SYDNEY,AUS,AS,"Sydney, New South Wales, Australia",www.northweststar.com.au
+2026-12-02T00:00:00Z,2026-12-02T00:00:00Z,190,4,-10.0,48,4,POLICE,,,,AS,"Sydney, New South Wales, Australia",www.northweststar.com.au
+2026-12-02T00:00:00Z,2026-12-02T00:00:00Z,190,4,-10.0,40,4,,,ACTOR,,UK,"London, London, City of, United Kingdom",www.camdencourier.com.au
+2026-12-02T00:00:00Z,2026-12-02T00:00:00Z,190,4,-10.0,40,4,ACTOR,,,,UK,"London, London, City of, United Kingdom",www.camdencourier.com.au
+2026-12-02T00:00:00Z,2026-12-02T00:00:00Z,193,4,-10.0,32,4,POLICE,,AUSTRALIA,AUS,AS,"Sydney, New South Wales, Australia",www.northweststar.com.au
+2026-12-02T01:00:00Z,2026-12-02T01:00:00Z,190,4,-10.0,30,3,,,IRAN,IRN,CA,"Toronto, Ontario, Canada",www.niagarathisweek.com
+2026-12-02T01:00:00Z,2026-12-02T01:00:00Z,193,4,-10.0,20,4,POLICE,,AUSTRALIA,AUS,AS,"Wodonga, Victoria, Australia",www.perthnow.com.au
+2026-12-02T01:00:00Z,2026-12-02T01:15:00Z,190,4,-10.0,12,3,CHINESE,CHN,AUSTRALIA,AUS,CH,China,www.gloucesteradvocate.com.au
+2026-12-02T01:00:00Z,2026-12-02T01:15:00Z,190,4,-10.0,6,3,CHINA,CHN,AUSTRALIA,AUS,AS,"Sydney, New South Wales, Australia",www.gloucesteradvocate.com.au
+2026-12-02T01:00:00Z,2026-12-02T01:15:00Z,190,4,-10.0,6,3,CHINA,CHN,AUSTRALIA,AUS,AS,"Sydney, New South Wales, Australia",www.gloucesteradvocate.com.au
+2026-12-02T05:00:00Z,2026-12-02T05:30:00Z,180,4,-9.0,48,8,CONSTABLE,,MELBOURNE,AUS,AS,"Melbourne, Victoria, Australia",www.batemansbaypost.com.au
+2026-12-02T05:00:00Z,2026-12-02T05:45:00Z,190,4,-10.0,30,3,SUPREME COURT,,,,AS,"Quambatook, Victoria, Australia",www.canberratimes.com.au
+2026-12-02T05:00:00Z,2026-12-02T05:30:00Z,180,4,-9.0,16,8,AUSTRALIA,AUS,AUSTRALIA,AUS,AS,"Melbourne, Victoria, Australia",www.batemansbaypost.com.au
+2026-12-02T05:00:00Z,2026-12-02T05:30:00Z,180,4,-9.0,16,8,CONSTABLE,,MELBOURNE,AUS,AS,"Melbourne, Victoria, Australia",www.batemansbaypost.com.au
+2026-12-02T05:00:00Z,2026-12-02T05:00:00Z,180,4,-9.0,15,3,ALBERT,MCO,BRISBANE,AUS,AS,"Brisbane, Queensland, Australia",www.maitlandmercury.com.au
+2026-12-02T07:00:00Z,2026-12-02T07:30:00Z,192,4,-9.5,30,5,MANUFACTURER,,,,CH,China,www.thepeterboroughexaminer.com
+2026-12-02T07:00:00Z,2026-12-02T07:45:00Z,193,4,-10.0,24,6,AUSTRALIA,AUS,GANGLAND,,AS,"Sydney, New South Wales, Australia",www.singletonargus.com.au
+2026-12-02T07:00:00Z,2026-12-02T07:30:00Z,192,4,-9.5,16,4,MANUFACTURER,,,,US,"Omaha, Nebraska, United States",www.thepeterboroughexaminer.com
+2026-12-02T10:00:00Z,2026-12-02T10:30:00Z,190,4,-10.0,80,8,SUPREME COURT,,,,UK,"Maids Moreton, Buckinghamshire, United Kingdom",www.thecomet.net
+2026-12-02T10:00:00Z,2026-12-02T10:30:00Z,190,4,-10.0,16,8,,,UNITED KINGDOM,GBR,UK,"Maids Moreton, Buckinghamshire, United Kingdom",www.thecomet.net
+2026-12-02T10:00:00Z,2026-12-02T10:30:00Z,190,4,-10.0,16,8,UNITED KINGDOM,GBR,,,UK,"Maids Moreton, Buckinghamshire, United Kingdom",www.thecomet.net
+2026-12-02T12:00:00Z,2026-12-02T12:00:00Z,180,4,-9.0,32,8,UNITED KINGDOM,GBR,,,UK,"Hawick, Scottish Borders, The, United Kingdom",www.edp24.co.uk
+2026-12-02T12:00:00Z,2026-12-02T12:00:00Z,190,4,-10.0,32,8,UNITED KINGDOM,GBR,SCOTTISH,,UK,"Hawick, Scottish Borders, The, United Kingdom",www.edp24.co.uk
+2026-12-02T13:00:00Z,2026-12-02T13:45:00Z,193,4,-10.0,24,3,AIR FORCE,,,,UP,"Kyiv, Kyyiv, Misto, Ukraine",wkjc.com
+2026-12-02T13:00:00Z,2026-12-02T13:45:00Z,193,4,-10.0,6,3,AIR FORCE,,,,RS,"Rostov-On-Don, Rostovskaya Oblast', Russia",wkjc.com
+2026-12-02T15:00:00Z,2026-12-02T15:00:00Z,186,4,-10.0,24,3,POLICE OFFICER,,,,US,"New Jersey, United States",www.times-standard.com
+2026-12-02T15:00:00Z,2026-12-02T15:00:00Z,193,4,-10.0,6,3,UNITED STATES,USA,,,US,"Barnegat, New Jersey, United States",www.times-standard.com
+2026-12-02T15:00:00Z,2026-12-02T15:00:00Z,193,4,-10.0,3,3,PROSECUTOR,,,,US,"Barnegat, New Jersey, United States",www.times-standard.com
+2026-12-02T16:00:00Z,2026-12-02T16:00:00Z,180,4,-9.0,28,7,RUSSIAN,RUS,UKRAINIAN,UKR,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.lancashiretelegraph.co.uk
+2026-12-02T16:00:00Z,2026-12-02T16:30:00Z,193,4,-10.0,28,4,NEW JERSEY,USA,POLICE,,US,"Southern Regional High School, New Jersey, United States",bakersfieldnow.com
+2026-12-02T16:00:00Z,2026-12-02T16:30:00Z,190,4,-10.0,12,4,POLICE,,NEW JERSEY,USA,US,"Southern Regional High School, New Jersey, United States",bakersfieldnow.com
+2026-12-02T16:00:00Z,2026-12-02T16:30:00Z,190,4,-10.0,8,4,POLICE,,UNITED STATES,USA,US,"New Jersey, United States",bakersfieldnow.com
+2026-12-02T16:00:00Z,2026-12-02T16:45:00Z,190,4,-10.0,6,3,RUSSIA,RUS,UKRAINE,UKR,UP,"Chernihiv, Chernihivs'ka Oblast', Ukraine",www.2news.com
+2026-12-02T17:00:00Z,2026-12-02T17:30:00Z,194,4,-10.0,84,12,UKRAINE,UKR,,,RS,"Tambov, Tambovskaya Oblast', Russia",www.asianimage.co.uk
+2026-12-02T17:00:00Z,2026-12-02T17:30:00Z,190,4,-10.0,84,12,KYIV,UKR,RUSSIA,RUS,UP,"Chernihiv, Chernihivs'ka Oblast', Ukraine",www.asianimage.co.uk
+2026-12-02T17:00:00Z,2026-12-02T17:15:00Z,193,4,-10.0,30,3,AUSTRALIA,AUS,GUNMEN,,IS,"Jerusalem, Israel (general), Israel",www.record-bee.com
+2026-12-02T17:00:00Z,2026-12-02T17:30:00Z,194,4,-10.0,12,12,UKRAINE,UKR,,,UP,"Chernihiv, Chernihivs'ka Oblast', Ukraine",www.asianimage.co.uk
+2026-12-02T17:00:00Z,2026-12-02T17:30:00Z,194,4,-10.0,12,12,UKRAINE,UKR,,,RS,"Moscow, Moskva, Russia",www.asianimage.co.uk
+2026-12-02T18:00:00Z,2026-12-02T18:45:00Z,192,4,-9.5,40,7,,,CONGRESS,,CH,China,www.goskagit.com
+2026-12-02T18:00:00Z,2026-12-02T18:45:00Z,192,4,-9.5,14,7,CHINA,CHN,CONGRESS,,US,"Washington, District of Columbia, United States",www.goskagit.com
+2026-12-02T18:00:00Z,2026-12-02T18:00:00Z,186,4,-10.0,9,3,SCHOOL,,HAMAS,PSE,GZ,"Unrwa, Gaza Strip (general), Gaza Strip",foxbaltimore.com
+2026-12-02T18:00:00Z,2026-12-02T18:00:00Z,190,4,-10.0,9,3,LIBYAN,LBY,RUSSIAN,RUS,UP,Ukraine,www.sconeadvocate.com.au
+2026-12-02T18:00:00Z,2026-12-02T18:00:00Z,186,4,-10.0,6,3,SCHOOL,,IRAN,IRN,GZ,"Unrwa, Gaza Strip (general), Gaza Strip",foxbaltimore.com
+2026-12-02T19:00:00Z,2026-12-02T19:30:00Z,190,4,-10.0,30,3,,,ISRAEL,ISR,IS,"Gaza, Israel (general), Israel",www.thewestmorlandgazette.co.uk
+2026-12-02T19:00:00Z,2026-12-02T19:30:00Z,190,4,-10.0,24,3,ISRAEL,ISR,,,IS,"Gaza, Israel (general), Israel",www.thewestmorlandgazette.co.uk
+2026-12-02T19:00:00Z,2026-12-02T19:15:00Z,192,4,-9.5,18,3,MISSISSIPPI RIVER,USA,,,US,"Louisiana, United States",www.wnep.com
+2026-12-02T19:00:00Z,2026-12-02T19:15:00Z,192,4,-9.5,12,3,MISSISSIPPI RIVER,USA,,,US,"Louisiana, United States",www.wnep.com
+2026-12-02T19:00:00Z,2026-12-02T19:00:00Z,192,4,-9.5,6,3,CANADA,CAN,CONGRESS,,CA,"Ottawa, Ontario, Canada",www.wellandtribune.ca
+2026-12-02T20:00:00Z,2026-12-02T20:30:00Z,180,4,-9.0,40,4,BEIRUT,LBN,,,US,United States,www.newcastleherald.com.au
+2026-12-02T20:00:00Z,2026-12-02T20:30:00Z,192,4,-9.5,9,4,UNITED STATES,USA,CONGRESS,,US,"Washington, District of Columbia, United States",www.durangoherald.com
+2026-12-02T20:00:00Z,2026-12-02T20:30:00Z,180,4,-9.0,8,4,PRIME MINISTER,,LEBANON,LBN,LE,"Grand Serail, Beyrouth, Lebanon",www.newcastleherald.com.au
+2026-12-02T22:00:00Z,2026-12-02T22:30:00Z,181,4,-9.0,24,3,RESERVIST,,TORONTO,CAN,CA,"Toronto, Ontario, Canada",www.niagarafallsreview.ca
+2026-12-02T22:00:00Z,2026-12-02T22:45:00Z,194,4,-10.0,9,3,RUSSIAN,RUS,FINLAND,FIN,RS,"Moscow, Moskva, Russia",www.brainerddispatch.com
+2026-12-02T22:00:00Z,2026-12-02T22:45:00Z,194,4,-10.0,3,3,RUSSIAN,RUS,FINLAND,FIN,RS,"Moscow, Moskva, Russia",www.brainerddispatch.com
+2026-12-02T22:00:00Z,2026-12-02T22:45:00Z,194,4,-10.0,3,3,RUSSIAN,RUS,LIBYA,LBY,RS,"Moscow, Moskva, Russia",www.brainerddispatch.com
+2026-12-02T22:00:00Z,2026-12-02T22:45:00Z,194,4,-10.0,3,3,RUSSIA,RUS,LIBYA,LBY,UP,"Kharkiv, Kharkivs'ka Oblast', Ukraine",www.brainerddispatch.com
+2026-12-02T23:00:00Z,2026-12-02T23:15:00Z,194,4,-10.0,30,3,MILITARY,,THE US,USA,CU,Cuba,www.spokanepublicradio.org
+2026-12-03T00:00:00Z,2026-12-03T00:00:00Z,180,4,-9.0,46,3,SUPREME COURT,,,,US,"Washington, District of Columbia, United States",www.times-news.com
+2026-12-03T00:00:00Z,2026-12-03T00:00:00Z,193,4,-10.0,32,5,UNITED STATES,USA,,,US,"Fort Hood, Texas, United States",www.fox5dc.com
+2026-12-03T00:00:00Z,2026-12-03T00:00:00Z,192,4,-9.5,28,7,,,CONGRESS,,CH,China,www.thewestonmercury.co.uk
+2026-12-03T00:00:00Z,2026-12-03T00:00:00Z,192,4,-9.5,28,7,,,CONGRESS,,CH,China,www.thewestonmercury.co.uk
+2026-12-03T00:00:00Z,2026-12-03T00:00:00Z,193,4,-10.0,18,3,AMERICAN,USA,,,US,United States,www.abc15.com
+2026-12-03T05:00:00Z,2026-12-03T05:15:00Z,190,4,-10.0,12,3,,,AUSTRALIA,AUS,AS,"Melbourne, Victoria, Australia",www.cootamundraherald.com.au
+2026-12-03T06:00:00Z,2026-12-03T06:30:00Z,190,4,-10.0,140,14,CORPORATION,,SETTLEMENT,,UK,United Kingdom,www.nwemail.co.uk
+2026-12-03T06:00:00Z,2026-12-03T06:30:00Z,190,4,-10.0,140,14,SETTLEMENT,,CORPORATION,,UK,United Kingdom,www.nwemail.co.uk
+2026-12-03T06:00:00Z,2026-12-03T06:15:00Z,193,4,-10.0,18,3,THE US,USA,APPEALS COURT,,AS,Australia,www.edenmagnet.com.au
+2026-12-03T06:00:00Z,2026-12-03T06:15:00Z,193,4,-10.0,6,3,THE US,USA,UNITED STATES,USA,AS,Australia,www.edenmagnet.com.au
+2026-12-03T06:00:00Z,2026-12-03T06:15:00Z,193,4,-10.0,6,3,THE US,USA,UNITED STATES,USA,IS,Israel,www.edenmagnet.com.au
+2026-12-03T07:00:00Z,2026-12-03T07:15:00Z,180,4,-9.0,36,6,FRANCE,FRA,,,AS,"Brisbane, Queensland, Australia",www.dailyadvertiser.com.au
+2026-12-03T07:00:00Z,2026-12-03T07:15:00Z,180,4,-9.0,24,6,FRANCE,FRA,AUSTRALIA,AUS,AS,"Brisbane, Queensland, Australia",www.dailyadvertiser.com.au
+2026-12-03T10:00:00Z,2026-12-03T10:45:00Z,190,4,-10.0,16,8,UKRAINE,UKR,UNITED KINGDOM,GBR,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.stlouisstar.com
+2026-12-03T10:00:00Z,2026-12-03T10:45:00Z,194,4,-10.0,12,6,UKRAINE,UKR,UNITED KINGDOM,GBR,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.stlouisstar.com
+2026-12-03T15:00:00Z,2026-12-03T15:45:00Z,193,4,-10.0,30,3,COMPANIES,,PROSECUTOR,,US,"Texas, United States",abcnews.com
+2026-12-03T15:00:00Z,2026-12-03T15:30:00Z,190,4,-10.0,8,4,ARMY,,UNITED STATES,USA,US,"Texas, United States",wcti12.com
+2026-12-03T18:00:00Z,2026-12-03T18:00:00Z,180,4,-9.0,30,6,TEXAS,USA,,,US,"Kansas, United States",www.ksat.com
+2026-12-03T18:00:00Z,2026-12-03T18:00:00Z,190,4,-10.0,18,3,MILITARY SPOKESMAN,,SAUDI,SAU,SA,"Riyadh, Ar Riya?, Saudi Arabia",www.ksat.com
+2026-12-03T18:00:00Z,2026-12-03T18:00:00Z,190,4,-10.0,8,3,MILITARY SPOKESMAN,,SAUDI,SAU,EG,"Cairo, Al Qahirah, Egypt",lasvegassun.com
+2026-12-03T18:00:00Z,2026-12-03T18:00:00Z,190,4,-10.0,4,3,MILITARY SPOKESMAN,,SAUDI ARABIA,SAU,SA,"Riyadh, Ar Riya?, Saudi Arabia",www.ksat.com
+2026-12-03T20:00:00Z,2026-12-03T20:15:00Z,1821,4,-9.0,15,3,MILITARY,,,,US,"California, United States",www.mcall.com
+2026-12-03T21:00:00Z,2026-12-03T21:30:00Z,181,4,-9.0,10,5,,,UNITED STATES,USA,US,"Gaithersburg, Maryland, United States",cbs4local.com
+2026-12-04T00:00:00Z,2026-12-04T00:00:00Z,190,4,-10.0,36,6,,,SCHOOL,,US,"Maine, United States",wysu.org
+2026-12-04T00:00:00Z,2026-12-04T00:00:00Z,190,4,-10.0,36,6,SCHOOL,,,,US,"Maine, United States",wysu.org
+2026-12-04T00:00:00Z,2026-12-04T00:00:00Z,193,4,-10.0,30,3,POLICE,,,,,,www.wvtm13.com
+2026-12-04T00:00:00Z,2026-12-04T00:00:00Z,180,4,-9.0,24,4,AUSTRALIA,AUS,BUSINESS,,AS,"Monash, South Australia, Australia",www.cessnockadvertiser.com.au
+2026-12-04T00:00:00Z,2026-12-04T00:00:00Z,190,4,-10.0,24,6,SCHOOL,,UNITED STATES,USA,US,"Tripp Middle School, Maine, United States",wysu.org
+2026-12-04T03:00:00Z,2026-12-04T03:15:00Z,190,4,-10.0,18,3,,,GANG,,TU,"Ankara, Ankara, Turkey",www.sconeadvocate.com.au
+2026-12-04T03:00:00Z,2026-12-04T03:15:00Z,190,4,-10.0,12,3,GANG,,TURKEY,TUR,TU,"Ankara, Ankara, Turkey",www.sconeadvocate.com.au
+2026-12-04T04:00:00Z,2026-12-04T04:15:00Z,180,4,-9.0,30,6,,,DETAINEE,,AS,Australia,www.hepburnadvocate.com.au
+2026-12-04T11:00:00Z,2026-12-04T11:15:00Z,190,4,-10.0,64,16,COMPANY,,VENEZUELA,VEN,VE,"Valencia, Carabobo, Venezuela",www.wiltshiretimes.co.uk
+2026-12-04T11:00:00Z,2026-12-04T11:15:00Z,190,4,-10.0,48,16,COMPANY,,LIVERPOOL,GBR,VE,"Valencia, Carabobo, Venezuela",www.wiltshiretimes.co.uk
+2026-12-04T11:00:00Z,2026-12-04T11:15:00Z,190,4,-10.0,48,16,COMPANY,,LIVERPOOL,GBR,VE,"Valencia, Carabobo, Venezuela",www.wiltshiretimes.co.uk
+2026-12-04T13:00:00Z,2026-12-04T13:00:00Z,1823,4,-10.0,80,8,SEX WORKER,,STUDENT,,RO,Romania,www.maldonandburnhamstandard.co.uk
+2026-12-04T13:00:00Z,2026-12-04T13:00:00Z,190,4,-10.0,80,8,SEX WORKER,,STUDENT,,RO,Romania,www.maldonandburnhamstandard.co.uk
+2026-12-04T13:00:00Z,2026-12-04T13:00:00Z,190,4,-10.0,32,8,ROMANIA,,POLICE,,RO,Romania,www.maldonandburnhamstandard.co.uk
+2026-12-04T15:00:00Z,2026-12-04T15:45:00Z,190,4,-10.0,72,15,UNITED KINGDOM,GBR,,,UK,"Rotherham, Rotherham, United Kingdom",www.wiltshiretimes.co.uk
+2026-12-04T15:00:00Z,2026-12-04T15:30:00Z,190,4,-10.0,16,4,,,UNITED STATES,USA,US,"Campbell County, Virginia, United States",fox23.com
+2026-12-04T15:00:00Z,2026-12-04T15:45:00Z,190,4,-10.0,10,5,UNITED KINGDOM,GBR,,,UK,"Rotherham, Rotherham, United Kingdom",www.peeblesshirenews.com
+2026-12-04T15:00:00Z,2026-12-04T15:30:00Z,190,4,-10.0,8,4,,,UNITED STATES,USA,US,"Campbell County, Virginia, United States",fox23.com
+2026-12-04T15:00:00Z,2026-12-04T15:30:00Z,190,4,-10.0,8,4,,,UNITED STATES,USA,US,"Altavista Police Department, Virginia, United States",fox23.com
+2026-12-04T16:00:00Z,2026-12-04T16:30:00Z,190,4,-10.0,30,3,,,PENNSYLVANIA,USA,US,"Pennsylvania, United States",wtov9.com
+2026-12-04T16:00:00Z,2026-12-04T16:30:00Z,190,4,-10.0,12,3,,,UNITED STATES,USA,US,"Lebanon County, Pennsylvania, United States",wtov9.com
+2026-12-04T16:00:00Z,2026-12-04T16:30:00Z,190,4,-10.0,12,3,UNITED STATES,USA,LEBANON,LBN,US,"Pennsylvania, United States",wtov9.com
+2026-12-04T16:00:00Z,2026-12-04T16:00:00Z,193,4,-10.0,8,3,FRANCE,FRA,RIVIERA,ITA,FR,"Antibes, Provence-Alpes-Côd'Azur, France",www.dailypress.com
+2026-12-04T16:00:00Z,2026-12-04T16:30:00Z,190,4,-10.0,6,3,PENNSYLVANIA,USA,LEBANON,LBN,US,"Lebanon County, Pennsylvania, United States",wtov9.com
+2026-12-04T17:00:00Z,2026-12-04T17:30:00Z,190,4,-10.0,6,3,,,UNITED STATES,USA,US,"Minneapolis, Minnesota, United States",103wjod.com
+2026-12-04T17:00:00Z,2026-12-04T17:30:00Z,193,4,-10.0,6,3,MINNEAPOLIS,USA,LAW ENFORCEMENT OFFICER,,US,"Minnesota, United States",103wjod.com
+2026-12-04T18:00:00Z,2026-12-04T18:00:00Z,190,4,-10.0,90,3,MINNEAPOLIS,USA,POLICE CHIEF,,US,"Minneapolis, Minnesota, United States",www.wjcl.com
+2026-12-04T18:00:00Z,2026-12-04T18:00:00Z,193,4,-10.0,36,3,POLICE CHIEF,,MINNEAPOLIS,USA,US,"Minneapolis, Minnesota, United States",www.wjcl.com
+2026-12-04T18:00:00Z,2026-12-04T18:00:00Z,193,4,-10.0,30,3,MINNEAPOLIS,USA,POLICE CHIEF,,US,"Minneapolis, Minnesota, United States",www.wjcl.com
+2026-12-04T18:00:00Z,2026-12-04T18:00:00Z,193,4,-10.0,24,3,POLICE CHIEF,,MINNEAPOLIS,USA,US,"Minneapolis, Minnesota, United States",www.wjcl.com
+2026-12-04T18:00:00Z,2026-12-04T18:30:00Z,193,4,-10.0,8,4,UNITED STATES,USA,DEPUTIES,,US,"Montgomery County, Texas, United States",myfox28columbus.com
+2026-12-04T19:00:00Z,2026-12-04T19:45:00Z,186,4,-10.0,22,5,TEXAS,USA,SUPREME COURT,,US,"Fort Hood, Texas, United States",www.wbay.com
+2026-12-04T19:00:00Z,2026-12-04T19:45:00Z,190,4,-10.0,20,5,SUPREME COURT,,UNITED STATES,USA,US,"Fort Hood, Texas, United States",www.wbay.com
+2026-12-04T19:00:00Z,2026-12-04T19:45:00Z,186,4,-10.0,18,5,TEXAS,USA,SUPREME COURT,,US,"Washington, District of Columbia, United States",www.wbay.com
+2026-12-04T19:00:00Z,2026-12-04T19:00:00Z,193,4,-10.0,14,3,UNITED STATES,USA,MINNEAPOLIS,USA,US,"Elko New Market, Minnesota, United States",www.fox9.com
+2026-12-04T19:00:00Z,2026-12-04T19:00:00Z,190,4,-10.0,12,3,,,UNITED STATES,USA,US,"Montgomery County, Texas, United States",wpde.com
+2026-12-04T20:00:00Z,2026-12-04T20:00:00Z,1823,4,-10.0,40,4,FRESNO,USA,POLICE,,,,kfdm.com
+2026-12-04T20:00:00Z,2026-12-04T20:00:00Z,186,4,-10.0,36,6,TEXAS,USA,SUPREME COURT,,US,"Fort Hood, Texas, United States",www.cbs19.tv
+2026-12-04T20:00:00Z,2026-12-04T20:00:00Z,186,4,-10.0,30,5,TEXAS,USA,SUPREME COURT,,US,"Fort Hood, Texas, United States",www.cbs19.tv
+2026-12-04T20:00:00Z,2026-12-04T20:45:00Z,190,4,-10.0,30,3,TELEVISION,,STUDENT,,RO,Romania,bakersfieldnow.com
+2026-12-04T20:00:00Z,2026-12-04T20:00:00Z,190,4,-10.0,24,6,SUPREME COURT,,UNITED STATES,USA,US,"Fort Hood, Texas, United States",www.cbs19.tv
+2026-12-04T21:00:00Z,2026-12-04T21:30:00Z,190,4,-10.0,42,3,,,CHEROKEE,,US,"Genesee County, Michigan, United States",wlos.com
+2026-12-04T21:00:00Z,2026-12-04T21:30:00Z,190,4,-10.0,18,3,,,CHEROKEE,,US,"Grand Blanc, Michigan, United States",wlos.com
+2026-12-04T21:00:00Z,2026-12-04T21:00:00Z,190,4,-10.0,12,3,KYIV,UKR,MOSCOW,RUS,GM,"Berlin, Berlin, Germany",www.japanherald.com
+2026-12-04T21:00:00Z,2026-12-04T21:15:00Z,193,4,-10.0,12,4,DEPUTIES,,,,US,"Montgomery County, Texas, United States",kdhnews.com
+2026-12-04T21:00:00Z,2026-12-04T21:15:00Z,182,4,-9.5,8,4,TEXAS,USA,DEPUTIES,,US,"Montgomery County, Texas, United States",kdhnews.com
+2026-12-04T22:00:00Z,2026-12-04T22:30:00Z,193,4,-10.0,6,3,UNITED STATES,USA,DEPUTIES,,US,"Texas, United States",www.wpbf.com
+2026-12-04T23:00:00Z,2026-12-04T23:30:00Z,181,4,-9.0,42,3,MILITANT,,PAKISTAN,PAK,PK,"Reko Diq, Balochistan, Pakistan",www.bordermail.com.au
+2026-12-05T00:00:00Z,2026-12-05T00:00:00Z,193,4,-10.0,120,4,AUSTRALIAN,AUS,,,AS,"Canberra, Australian Capital Territory, Australia",www.northweststar.com.au
+2026-12-05T00:00:00Z,2026-12-05T00:00:00Z,193,4,-10.0,48,4,SAN ANTONIO,USA,,,US,"San Antonio, Texas, United States",13wham.com
+2026-12-05T00:00:00Z,2026-12-05T00:00:00Z,1821,4,-9.0,40,4,PRISON,,,,UK,"Southwark, Southwark, United Kingdom",fox23maine.com
+2026-12-05T00:00:00Z,2026-12-05T00:00:00Z,193,4,-10.0,33,5,SAN ANTONIO,USA,,,US,"San Antonio, Texas, United States",www.wvtm13.com
+2026-12-05T00:00:00Z,2026-12-05T00:00:00Z,193,4,-10.0,32,4,HOSPITAL,,SAN ANTONIO,USA,US,"San Antonio, Texas, United States",13wham.com
+2026-12-05T02:00:00Z,2026-12-05T02:30:00Z,186,4,-10.0,24,4,TEXAS,USA,MILITARY,,US,"Texas, United States",www.theadvocate.com.au
+2026-12-05T02:00:00Z,2026-12-05T02:45:00Z,190,4,-10.0,24,4,FEDERAL JUDGE,,ADMINISTRATION,,US,"Massachusetts, United States",www.wzzm13.com
+2026-12-05T02:00:00Z,2026-12-05T02:45:00Z,190,4,-10.0,16,4,FEDERAL JUDGE,,ADMINISTRATION,,US,"Boston, Massachusetts, United States",www.wzzm13.com
+2026-12-05T04:00:00Z,2026-12-05T04:15:00Z,190,4,-10.0,12,3,AUSTRALIA,AUS,UPPER HOUSE,,AS,"Central Coast, New South Wales, Australia",www.theage.com.au
+2026-12-05T04:00:00Z,2026-12-05T04:15:00Z,190,4,-10.0,12,3,UPPER HOUSE,,AUSTRALIA,AUS,AS,"Central Coast, New South Wales, Australia",www.theage.com.au
+2026-12-05T06:00:00Z,2026-12-05T06:00:00Z,190,4,-10.0,40,4,SEPARATIST MILITANT,,AUSTRALIAN,AUS,PK,"Balochistan, Balochistan, Pakistan",www.brisbanetimes.com.au
+2026-12-05T06:00:00Z,2026-12-05T06:00:00Z,181,4,-9.0,32,4,AUSTRALIAN,AUS,PAKISTANI,PAK,AS,"Sydney, New South Wales, Australia",www.brisbanetimes.com.au
+2026-12-05T06:00:00Z,2026-12-05T06:00:00Z,181,4,-9.0,32,4,AUSTRALIAN,AUS,PAKISTANI,PAK,PK,"Balochistan, Balochistan, Pakistan",www.brisbanetimes.com.au
+2026-12-05T06:00:00Z,2026-12-05T06:00:00Z,190,4,-10.0,20,4,MILITANT,,PAKISTAN,PAK,PK,"Reko Diq, Balochistan, Pakistan",www.brisbanetimes.com.au
+2026-12-05T06:00:00Z,2026-12-05T06:00:00Z,190,4,-10.0,8,4,MILITANT,,CHIEF MINISTER,,PK,"Reko Diq, Balochistan, Pakistan",www.brisbanetimes.com.au
+2026-12-05T07:00:00Z,2026-12-05T07:15:00Z,181,4,-9.0,40,5,AUSTRALIAN,AUS,PAKISTAN,PAK,PK,"Balochistan, Balochistan, Pakistan",www.theleader.com.au
+2026-12-05T07:00:00Z,2026-12-05T07:15:00Z,190,4,-10.0,30,3,QUEENSLAND,AUS,NATIONALS,,AS,"Rockhampton, Queensland, Australia",www.merimbulanewsweekly.com.au
+2026-12-05T07:00:00Z,2026-12-05T07:15:00Z,181,4,-9.0,30,5,AUSTRALIAN,AUS,SEPARATIST MILITANT,,AS,Australia,www.theleader.com.au
+2026-12-05T07:00:00Z,2026-12-05T07:15:00Z,190,4,-10.0,30,3,NATIONALS,,QUEENSLAND,AUS,AS,"Rockhampton, Queensland, Australia",www.merimbulanewsweekly.com.au
+2026-12-05T07:00:00Z,2026-12-05T07:15:00Z,181,4,-9.0,24,3,MILITANT,,PAKISTAN,PAK,PK,"Reko Diq, Balochistan, Pakistan",www.bendigoadvertiser.com.au
+2026-12-05T09:00:00Z,2026-12-05T09:00:00Z,190,4,-10.0,32,4,PAKISTAN,PAK,GUNMEN,,PK,"Balochistan, Balochistan, Pakistan",www.dailyliberal.com.au
+2026-12-05T09:00:00Z,2026-12-05T09:00:00Z,181,4,-9.0,15,3,FOREIGN NATIONAL,,,,AS,Australia,www.dailyliberal.com.au
+2026-12-05T09:00:00Z,2026-12-05T09:00:00Z,190,4,-10.0,8,4,PAKISTAN,PAK,GUNMEN,,PK,"Islamabad, Islamabad, Pakistan",www.dailyliberal.com.au
+2026-12-05T10:00:00Z,2026-12-05T10:00:00Z,190,4,-10.0,13,13,,,TEXAS,USA,US,"Fort Hood, Texas, United States",www.countypress.co.uk
+2026-12-05T11:00:00Z,2026-12-05T11:30:00Z,190,4,-10.0,32,4,AMERICAN,USA,,,US,"Pearl Harbor, Hawaii, United States",www.goskagit.com
+2026-12-05T11:00:00Z,2026-12-05T11:30:00Z,190,4,-10.0,24,4,UNITED STATES,USA,ARMY,,US,"Hawaii, United States",www.goskagit.com
+2026-12-05T11:00:00Z,2026-12-05T11:30:00Z,190,4,-10.0,21,3,UKRAINE,UKR,RUSSIAN,RUS,RS,"Volyn, Tul'skaya Oblast', Russia",www.hngnews.com
+2026-12-05T11:00:00Z,2026-12-05T11:30:00Z,190,4,-10.0,8,4,ARMY,,,,US,"Hawaii, United States",www.goskagit.com
+2026-12-05T12:00:00Z,2026-12-05T12:30:00Z,190,4,-10.0,27,3,SAUDI,SAU,,,SA,"Farasan, Jizan, Saudi Arabia",www.winnipegfreepress.com
+2026-12-05T14:00:00Z,2026-12-05T14:30:00Z,193,4,-10.0,12,3,UNITED STATES,USA,KILLERS,,US,"Fort Hood, Texas, United States",kfdm.com
+2026-12-05T14:00:00Z,2026-12-05T14:30:00Z,193,4,-10.0,12,3,UNITED STATES,USA,KILLERS,,US,"Kansas, United States",kfdm.com
+2026-12-05T14:00:00Z,2026-12-05T14:30:00Z,190,4,-10.0,8,4,UNITED STATES,USA,ARMY,,AF,Afghanistan,foxbaltimore.com
+2026-12-05T16:00:00Z,2026-12-05T16:30:00Z,190,4,-10.0,33,3,GAZA,PSE,WRITER,,IS,Israel,www.times-series.co.uk
+2026-12-05T16:00:00Z,2026-12-05T16:30:00Z,195,4,-10.0,12,3,ISRAELI,ISR,PALESTINIAN,PSE,IS,Israel,www.times-series.co.uk
+2026-12-05T16:00:00Z,2026-12-05T16:30:00Z,190,4,-10.0,9,3,UKRAINE,UKR,RUSSIAN,RUS,RS,"Zelenskiy, Astrakhanskaya Oblast', Russia",www.dailyadvertiser.com.au
+2026-12-05T16:00:00Z,2026-12-05T16:15:00Z,193,4,-10.0,8,4,UNITED STATES,USA,AFGHANISTAN,AFG,AF,Afghanistan,www.14news.com
+2026-12-05T16:00:00Z,2026-12-05T16:30:00Z,190,4,-10.0,6,3,UKRAINE,UKR,RUSSIA,RUS,RS,"Zelenskiy, Astrakhanskaya Oblast', Russia",www.dailyadvertiser.com.au
+2026-12-05T17:00:00Z,2026-12-05T17:30:00Z,193,4,-10.0,4,4,ARMY,,UNITED STATES,USA,US,"Fort Hood, Texas, United States",www.newswest9.com
+2026-12-05T20:00:00Z,2026-12-05T20:30:00Z,193,4,-10.0,120,12,MILITARY BASE,,ARMY,,US,United States,www.glasgowtimes.co.uk
+2026-12-05T20:00:00Z,2026-12-05T20:15:00Z,190,4,-10.0,30,4,,,HONDURAS,HND,US,"Dallas, Texas, United States",www.niagarafallsreview.ca
+2026-12-05T20:00:00Z,2026-12-05T20:30:00Z,193,4,-10.0,24,12,ARMY,,UNITED STATES,USA,AF,Afghanistan,www.glasgowtimes.co.uk
+2026-12-05T20:00:00Z,2026-12-05T20:30:00Z,193,4,-10.0,24,12,ARMY,,UNITED STATES,USA,US,United States,www.glasgowtimes.co.uk
+2026-12-05T23:00:00Z,2026-12-05T23:45:00Z,190,4,-10.0,30,3,NEW SOUTH WALES,AUS,,,,,www.theage.com.au
+2026-12-06T00:00:00Z,2026-12-06T00:00:00Z,193,4,-10.0,56,7,MILITARY BASE,,UNITED STATES,USA,US,United States,www.watfordobserver.co.uk
+2026-12-06T00:00:00Z,2026-12-06T00:00:00Z,193,4,-10.0,42,7,ARMY,,,,AF,Afghanistan,www.watfordobserver.co.uk
+2026-12-06T00:00:00Z,2026-12-06T00:00:00Z,193,4,-10.0,42,7,MILITARY BASE,,,,US,United States,www.watfordobserver.co.uk
+2026-12-06T00:00:00Z,2026-12-06T00:00:00Z,190,4,-10.0,24,3,UNITED STATES,USA,TERRORIST,,US,"Washington, District of Columbia, United States",www.pilotonline.com
+2026-12-06T00:00:00Z,2026-12-06T00:00:00Z,190,4,-10.0,21,3,PAKISTAN,PAK,AUSTRALIAN,AUS,PK,"Reko Diq, Balochistan, Pakistan",www.northweststar.com.au
+2026-12-06T01:00:00Z,2026-12-06T01:30:00Z,190,4,-10.0,16,4,UNITED STATES,USA,,,US,"Boise, Idaho, United States",www.wsls.com
+2026-12-06T01:00:00Z,2026-12-06T01:45:00Z,182,4,-9.5,12,4,GOVERNMENT,,,,US,"Washington, District of Columbia, United States",www.examiner.com.au
+2026-12-06T01:00:00Z,2026-12-06T01:30:00Z,190,4,-10.0,8,4,UNITED STATES,USA,,,US,"Texas, United States",www.wsls.com
+2026-12-06T01:00:00Z,2026-12-06T01:45:00Z,182,4,-9.5,8,4,GOVERNMENT,,,,VE,"Guanare, Portuguesa, Venezuela",www.examiner.com.au
+2026-12-06T01:00:00Z,2026-12-06T01:30:00Z,190,4,-10.0,4,4,TEXAS,USA,,,US,"Boise, Idaho, United States",www.wsls.com
+2026-12-06T05:00:00Z,2026-12-06T05:00:00Z,193,4,-10.0,12,3,UNITED STATES,USA,,,US,"Philadelphia, Pennsylvania, United States",www.clickondetroit.com
+2026-12-06T06:00:00Z,2026-12-06T06:00:00Z,190,4,-10.0,15,3,SEPARATIST,,PAKISTANI,PAK,PK,"Reko Diq, Balochistan, Pakistan",www.newcastleherald.com.au
+2026-12-06T08:00:00Z,2026-12-06T08:45:00Z,190,4,-10.0,15,3,ISRAEL,ISR,HAMAS,PSE,IS,"Shifa, Ha?afon, Israel",www.wiltshiretimes.co.uk
+2026-12-06T12:00:00Z,2026-12-06T12:30:00Z,195,4,-10.0,30,5,GAZA,PSE,MILITARY,,IS,"Gaza, Israel (general), Israel",www.nvdaily.com
+2026-12-06T12:00:00Z,2026-12-06T12:30:00Z,195,4,-10.0,20,5,ISRAEL,ISR,MILITARY,,IS,"Gaza, Israel (general), Israel",www.nvdaily.com
+2026-12-06T14:00:00Z,2026-12-06T14:00:00Z,190,4,-10.0,12,4,GOVERNMENT,,,,NI,"Gindi Akwati, Nigeria (general), Nigeria",www.illawarramercury.com.au
+2026-12-06T14:00:00Z,2026-12-06T14:00:00Z,190,4,-10.0,4,4,NIGERIA,NGA,GOVERNMENT,,NI,"Gashish, Nigeria (general), Nigeria",www.illawarramercury.com.au
+2026-12-06T16:00:00Z,2026-12-06T16:00:00Z,195,4,-10.0,30,3,SEPARATIST MILITANT,,PAKISTANI,PAK,PK,"Balochistan, Balochistan, Pakistan",www.examiner.com.au
+2026-12-06T16:00:00Z,2026-12-06T16:30:00Z,190,4,-10.0,30,3,REBEL,,KINGDOM,,YM,"Sanaa, Sana', Yemen",www.gulfcoastnewsnow.com
+2026-12-06T21:00:00Z,2026-12-06T21:30:00Z,190,4,-10.0,50,5,FIGHTER JET,,IRAN,IRN,IR,"Gulf Of Oman, Iran (general), Iran",wtop.com
+2026-12-06T21:00:00Z,2026-12-06T21:30:00Z,190,4,-10.0,10,5,IRAN,IRN,,,IR,"Gulf Of Oman, Iran (general), Iran",wtop.com
+2026-12-07T00:00:00Z,2026-12-07T00:00:00Z,193,4,-10.0,70,7,NAVY,,NAVY,,KU,Kuwait,www.latimes.com
+2026-12-07T00:00:00Z,2026-12-07T00:00:00Z,195,4,-10.0,48,6,PRESIDENT,,IRAN,IRN,IR,Iran,www.10news.com
+2026-12-07T00:00:00Z,2026-12-07T00:00:00Z,194,4,-10.0,39,5,KUWAITI,KWT,FIGHTER JET,,KU,Kuwait,www.latimes.com
+2026-12-07T00:00:00Z,2026-12-07T00:00:00Z,190,4,-10.0,21,3,,,RUSSIAN,RUS,RS,"Moscow, Moskva, Russia",www.bostonglobe.com
+2026-12-07T00:00:00Z,2026-12-07T00:00:00Z,195,4,-10.0,12,6,OMAN,OMN,IRAN,IRN,IR,Iran,www.10news.com
+2026-12-07T01:00:00Z,2026-12-07T01:00:00Z,180,4,-9.0,30,3,HOSPITAL,,POLICE,,AS,"Brisbane, Queensland, Australia",www.smh.com.au
+2026-12-07T01:00:00Z,2026-12-07T01:00:00Z,193,4,-10.0,6,3,NEW ZEALAND,NZL,,,NZ,"Auckland, Auckland, New Zealand",www.smh.com.au
+2026-12-07T02:00:00Z,2026-12-07T02:00:00Z,193,4,-10.0,18,3,FEDERAL COURT,,,,US,"Manhattan, New York, United States",nbcmontana.com
+2026-12-07T02:00:00Z,2026-12-07T02:00:00Z,193,4,-10.0,18,3,UNITED STATES,USA,,,US,"New York, United States",nbcmontana.com
+2026-12-07T03:00:00Z,2026-12-07T03:45:00Z,190,4,-10.0,32,4,,,AUSTRALIA,AUS,AS,"Handkerchief Beach, New South Wales, Australia",www.redlandcitybulletin.com.au
+2026-12-07T05:00:00Z,2026-12-07T05:30:00Z,190,4,-10.0,24,3,,,NAVAJO,,JA,"Iwo Jima, Japan (general), Japan",www.wdsu.com
+2026-12-07T05:00:00Z,2026-12-07T05:30:00Z,190,4,-10.0,24,3,NAVAJO,,,,JA,"Iwo Jima, Japan (general), Japan",www.wdsu.com
+2026-12-07T05:00:00Z,2026-12-07T05:30:00Z,190,4,-10.0,6,3,,,NAVAJO,,US,"Albuquerque, New Mexico, United States",www.wdsu.com
+2026-12-07T05:00:00Z,2026-12-07T05:30:00Z,190,4,-10.0,6,3,NAVAJO,,,,US,"Albuquerque, New Mexico, United States",www.wdsu.com
+2026-12-07T05:00:00Z,2026-12-07T05:45:00Z,190,4,-10.0,6,3,,,NAVAJO,,JA,"Iwo Jima, Japan (general), Japan",www.wokv.com
+2026-12-07T06:00:00Z,2026-12-07T06:15:00Z,190,4,-10.0,48,4,MELBOURNE,AUS,,,AS,"Melbourne, Victoria, Australia",www.muswellbrookchronicle.com.au
+2026-12-07T06:00:00Z,2026-12-07T06:15:00Z,190,4,-10.0,16,4,MELBOURNE,AUS,AUSTRALIA,AUS,AS,"Melbourne, Victoria, Australia",www.muswellbrookchronicle.com.au
+2026-12-07T06:00:00Z,2026-12-07T06:45:00Z,180,4,-9.0,12,3,,,AUSTRALIA,AUS,AS,"Noosa, Queensland, Australia",www.merimbulanewsweekly.com.au
+2026-12-07T07:00:00Z,2026-12-07T07:00:00Z,190,4,-10.0,30,3,,,POLICE OFFICER,,AS,"Flinders Island, Queensland, Australia",www.irrigator.com.au
+2026-12-07T07:00:00Z,2026-12-07T07:00:00Z,190,4,-10.0,24,3,,,TASMANIA,AUS,AS,"Flinders Island, Queensland, Australia",www.irrigator.com.au
+2026-12-07T07:00:00Z,2026-12-07T07:00:00Z,190,4,-10.0,6,3,TASMANIA,AUS,AUSTRALIA,AUS,AS,"Flinders Island, Queensland, Australia",www.irrigator.com.au
+2026-12-07T08:00:00Z,2026-12-07T08:15:00Z,190,4,-10.0,24,6,,,UNITED KINGDOM,GBR,UK,"Eton, Wandsworth, United Kingdom",www.eveningnews24.co.uk
+2026-12-07T09:00:00Z,2026-12-07T09:15:00Z,190,4,-10.0,20,5,PAKISTAN,PAK,AUSTRALIA,AUS,AS,Australia,www.centralwesterndaily.com.au
+2026-12-07T10:00:00Z,2026-12-07T10:00:00Z,190,4,-10.0,30,3,STATE MEDIA,,CHINESE,CHN,CH,China,www.enfieldindependent.co.uk
+2026-12-07T11:00:00Z,2026-12-07T11:30:00Z,190,4,-10.0,30,6,JAPANESE,JPN,THE US,USA,US,"Washington, District of Columbia, United States",www.wisbechstandard.co.uk
+2026-12-07T11:00:00Z,2026-12-07T11:30:00Z,190,4,-10.0,12,6,BATTLESHIP,,UNITED STATES,USA,US,"Honolulu, Hawaii, United States",www.wisbechstandard.co.uk
+2026-12-07T12:00:00Z,2026-12-07T12:15:00Z,190,4,-10.0,50,5,,,CONGO,COG,CF,Congo,www.kmbc.com
+2026-12-07T12:00:00Z,2026-12-07T12:15:00Z,190,4,-10.0,50,5,CONGO,COG,,,CF,Congo,www.kmbc.com
+2026-12-07T12:00:00Z,2026-12-07T12:15:00Z,193,4,-10.0,18,3,SAN ANTONIO,USA,MAYOR,,US,"Texas, United States",upnorthlive.com
+2026-12-07T12:00:00Z,2026-12-07T12:15:00Z,193,4,-10.0,6,3,SAN ANTONIO,USA,MAYOR,,US,"San Antonio, Texas, United States",upnorthlive.com
+2026-12-07T17:00:00Z,2026-12-07T17:30:00Z,194,4,-10.0,40,10,UNITED KINGDOM,GBR,,,UK,"Northern Ireland, Craigavon, United Kingdom",www.thenorthernecho.co.uk
+2026-12-07T17:00:00Z,2026-12-07T17:30:00Z,194,4,-10.0,40,10,IRELAND,IRL,,,UK,"Northern Ireland, Craigavon, United Kingdom",www.thenorthernecho.co.uk
+2026-12-07T17:00:00Z,2026-12-07T17:30:00Z,194,4,-10.0,20,10,IRELAND,IRL,UNITED KINGDOM,GBR,UK,"Northern Ireland, Craigavon, United Kingdom",www.thenorthernecho.co.uk
+2026-12-07T17:00:00Z,2026-12-07T17:30:00Z,183,4,-10.0,18,9,BRITISH,GBR,,,UK,"Upper Bann, Craigavon, United Kingdom",www.thenorthernecho.co.uk
+2026-12-07T17:00:00Z,2026-12-07T17:00:00Z,192,4,-9.5,15,3,GOVERNMENT,,PRISON,,AS,Australia,www.westernadvocate.com.au
+2026-12-07T20:00:00Z,2026-12-07T20:45:00Z,190,4,-10.0,50,5,CHINESE,CHN,PROSECUTOR,,CH,"Beijing, Beijing, China",www.wltx.com
+2026-12-07T20:00:00Z,2026-12-07T20:45:00Z,190,4,-10.0,50,5,PROSECUTOR,,CHINESE,CHN,CH,"Beijing, Beijing, China",www.wltx.com
+2026-12-07T20:00:00Z,2026-12-07T20:45:00Z,190,4,-10.0,9,3,UNITED STATES,USA,,,US,"New York, United States",wach.com
+2026-12-07T20:00:00Z,2026-12-07T20:00:00Z,190,4,-10.0,3,3,CHINA,CHN,UNITED STATES,USA,US,"New York, United States",www.wlwt.com
+2026-12-07T20:00:00Z,2026-12-07T20:00:00Z,190,4,-10.0,3,3,UNITED STATES,USA,CHINA,CHN,US,"New York, United States",www.wlwt.com
+2026-12-07T21:00:00Z,2026-12-07T21:45:00Z,190,4,-10.0,18,3,PROSECUTOR,,WASHINGTON,USA,US,"Washington, United States",www.idahostatejournal.com
+2026-12-07T21:00:00Z,2026-12-07T21:45:00Z,190,4,-10.0,6,3,PROSECUTOR,,,,US,"Washington, United States",www.idahostatejournal.com
+2026-12-08T00:00:00Z,2026-12-08T00:00:00Z,193,4,-10.0,50,7,CONSTABLE,,,,,,grandforksgazette.ca
+2026-12-08T00:00:00Z,2026-12-08T00:00:00Z,193,4,-10.0,40,4,JUDGE,,,,US,"California, United States",kelownacapnews.com
+2026-12-08T00:00:00Z,2026-12-08T00:00:00Z,190,4,-10.0,12,3,,,UNITED STATES,USA,US,"Pigeon Forge, Tennessee, United States",popcrush.com
+2026-12-08T00:00:00Z,2026-12-08T00:00:00Z,190,4,-10.0,12,3,UNITED STATES,USA,,,US,"Pigeon Forge, Tennessee, United States",popcrush.com
+2026-12-08T00:00:00Z,2026-12-08T00:00:00Z,190,4,-10.0,9,3,BATTLESHIP,,AMERICAN,USA,US,"Pearl Harbor, Hawaii, United States",wkoa.com
+2026-12-08T01:00:00Z,2026-12-08T01:00:00Z,190,4,-10.0,18,3,PROSECUTOR,,WASHINGTON,USA,US,"Washington, United States",www.wokv.com
+2026-12-08T01:00:00Z,2026-12-08T01:00:00Z,190,4,-10.0,6,3,PROSECUTOR,,,,US,"Washington, United States",www.wokv.com
+2026-12-08T02:00:00Z,2026-12-08T02:30:00Z,192,4,-9.5,30,3,WORKER,,,,CA,"Prince George, British Columbia, Canada",saobserver.net
+2026-12-08T03:00:00Z,2026-12-08T03:30:00Z,190,4,-10.0,18,3,AUSTRALIA,AUS,THAILAND,THA,TH,"Pattaya, Chon Buri, Thailand",www.camdencourier.com.au
+2026-12-08T03:00:00Z,2026-12-08T03:30:00Z,190,4,-10.0,6,3,PERTH,AUS,BANGKOK,THA,TH,"Pattaya, Chon Buri, Thailand",www.camdencourier.com.au
+2026-12-08T04:00:00Z,2026-12-08T04:00:00Z,190,4,-10.0,54,9,VICTORIA,AUS,MALI,MLI,ML,Mali,www.bunburymail.com.au
+2026-12-08T04:00:00Z,2026-12-08T04:15:00Z,180,4,-9.0,36,3,POLICE,,,,US,"Texas, United States",www.thv11.com
+2026-12-08T04:00:00Z,2026-12-08T04:15:00Z,180,4,-9.0,24,3,POLICE,,UNITED STATES,USA,US,"Texas, United States",www.thv11.com
+2026-12-08T04:00:00Z,2026-12-08T04:00:00Z,190,4,-10.0,18,9,VICTORIA,AUS,MALI,MLI,ML,Mali,www.bunburymail.com.au
+2026-12-08T04:00:00Z,2026-12-08T04:15:00Z,180,4,-9.0,18,3,POLICE,,,,US,"Dallas, Texas, United States",www.thv11.com
+2026-12-08T05:00:00Z,2026-12-08T05:15:00Z,190,4,-10.0,7,7,THAILAND,THA,AUSTRALIAN,AUS,TH,"Pattaya, Chon Buri, Thailand",www.newcastleherald.com.au
+2026-12-08T05:00:00Z,2026-12-08T05:15:00Z,190,4,-10.0,7,7,THAILAND,THA,AUSTRALIAN,AUS,TH,"Pattaya, Chon Buri, Thailand",www.newcastleherald.com.au
+2026-12-08T06:00:00Z,2026-12-08T06:30:00Z,190,4,-10.0,24,4,PAKISTAN,PAK,ARMY,,CA,Canada,www.manningrivertimes.com.au
+2026-12-08T06:00:00Z,2026-12-08T06:30:00Z,190,4,-10.0,8,4,PAKISTAN,PAK,CANADA,CAN,CA,Canada,www.manningrivertimes.com.au
+2026-12-08T06:00:00Z,2026-12-08T06:30:00Z,190,4,-10.0,4,4,PAKISTAN,PAK,CANADA,CAN,CA,Canada,www.manningrivertimes.com.au
+2026-12-08T06:00:00Z,2026-12-08T06:30:00Z,190,4,-10.0,4,4,PAKISTAN,PAK,CANADA,CAN,PK,"Balochistan, Balochistan, Pakistan",www.manningrivertimes.com.au
+2026-12-08T06:00:00Z,2026-12-08T06:30:00Z,190,4,-10.0,4,4,PAKISTAN,PAK,CANADA,CAN,CA,Canada,www.manningrivertimes.com.au
+2026-12-08T07:00:00Z,2026-12-08T07:00:00Z,190,4,-10.0,15,3,LAW ENFORCEMENT OFFICER,,,,BR,"Brasilia, Distrito Federal, Brazil",www.texasguardian.com
+2026-12-08T07:00:00Z,2026-12-08T07:00:00Z,190,4,-10.0,15,3,LAW ENFORCEMENT OFFICER,,CRIMINAL,,BR,"Brasilia, Distrito Federal, Brazil",www.texasguardian.com
+2026-12-08T11:00:00Z,2026-12-08T11:45:00Z,190,4,-10.0,18,3,,,HASSAN,JOR,KE,"Nairobi, Nairobi Area, Kenya",www.goskagit.com
+2026-12-08T11:00:00Z,2026-12-08T11:45:00Z,192,4,-9.5,18,3,SOMALIA,SOM,,,SO,"Baidoa, Bay, Somalia",www.goskagit.com
+2026-12-08T11:00:00Z,2026-12-08T11:45:00Z,190,4,-10.0,6,3,SOMALIA,SOM,HASSAN,JOR,SO,"Baidoa, Bay, Somalia",www.goskagit.com
+2026-12-08T12:00:00Z,2026-12-08T12:00:00Z,190,4,-10.0,6,3,ISRAELI,ISR,UNITED STATES,USA,IS,"Jerusalem, Israel (general), Israel",www.rockymounttelegram.com
+2026-12-08T12:00:00Z,2026-12-08T12:00:00Z,190,4,-10.0,6,3,ISRAEL,ISR,ISRAEL,ISR,IS,"Jerusalem, Israel (general), Israel",www.rockymounttelegram.com
+2026-12-08T12:00:00Z,2026-12-08T12:00:00Z,190,4,-10.0,3,3,ISRAELI,ISR,PALESTINIAN,PSE,IS,"Jerusalem, Israel (general), Israel",www.rockymounttelegram.com
+2026-12-08T13:00:00Z,2026-12-08T13:45:00Z,190,4,-10.0,18,3,AFGHAN,AFG,SECURITY PERSONNEL,,AF,"Nimroz, Nimruz, Afghanistan",www.bignewsnetwork.com
+2026-12-08T13:00:00Z,2026-12-08T13:45:00Z,195,4,-10.0,18,3,ISLAMABAD,PAK,MILITANT,,RS,Russia,www.bignewsnetwork.com
+2026-12-08T13:00:00Z,2026-12-08T13:45:00Z,195,4,-10.0,3,3,ISLAMABAD,PAK,MILITANT,,RS,Russia,www.bignewsnetwork.com
+2026-12-08T13:00:00Z,2026-12-08T13:45:00Z,195,4,-10.0,3,3,ISLAMABAD,PAK,MILITANT,,PK,"Islamabad, Islamabad, Pakistan",www.bignewsnetwork.com
+2026-12-08T14:00:00Z,2026-12-08T14:30:00Z,190,4,-10.0,24,12,UNITED KINGDOM,GBR,,,UK,"Ballymena, Ballymena, United Kingdom",www.gazette-news.co.uk
+2026-12-08T17:00:00Z,2026-12-08T17:00:00Z,190,4,-10.0,3,3,PERTH,AUS,THAILAND,THA,AS,"Perth, Western Australia, Australia",www.theadvocate.com.au
+2026-12-08T18:00:00Z,2026-12-08T18:00:00Z,190,4,-10.0,30,3,ARMED GROUP,,NIGERIA,NGA,NI,"Lagos, Lagos, Nigeria",www.winnipegfreepress.com
+2026-12-08T19:00:00Z,2026-12-08T19:15:00Z,190,4,-10.0,45,9,,,PARIS,FRA,US,"Washington, District of Columbia, United States",www.andoveradvertiser.co.uk
+2026-12-08T19:00:00Z,2026-12-08T19:00:00Z,193,4,-10.0,22,3,POLICE,,,,AF,Afghanistan,www.clickorlando.com
+2026-12-08T19:00:00Z,2026-12-08T19:30:00Z,190,4,-10.0,20,5,,,QUEENSLAND,AUS,JA,"Tokyo, Tokyo, Japan",www.bordermail.com.au
+2026-12-08T19:00:00Z,2026-12-08T19:30:00Z,190,4,-10.0,20,5,QUEENSLAND,AUS,,,JA,"Tokyo, Tokyo, Japan",www.bordermail.com.au
+2026-12-08T19:00:00Z,2026-12-08T19:45:00Z,193,4,-10.0,4,3,TEXAS,USA,,,US,"Minnesota, United States",www.sandiegouniontribune.com
+2026-12-08T20:00:00Z,2026-12-08T20:15:00Z,192,4,-9.5,40,4,,,GANG,,US,"Miami, Florida, United States",www.wbaa.org
+2026-12-08T20:00:00Z,2026-12-08T20:15:00Z,190,4,-10.0,21,3,COLLEGE,,LOUISIANA,USA,US,"Louisiana, United States",965kvki.com
+2026-12-08T20:00:00Z,2026-12-08T20:15:00Z,190,4,-10.0,12,3,AUTHORITIES,,UNITED STATES,USA,US,"Ouachita Parish, Louisiana, United States",965kvki.com
+2026-12-08T20:00:00Z,2026-12-08T20:15:00Z,190,4,-10.0,9,3,UNITED STATES,USA,COLLEGE,,US,"Louisiana, United States",965kvki.com
+2026-12-08T20:00:00Z,2026-12-08T20:15:00Z,190,4,-10.0,6,3,AUTHORITIES,,,,US,"Louisiana State Penitentiary, Louisiana, United States",965kvki.com
+2026-12-08T21:00:00Z,2026-12-08T21:30:00Z,193,4,-10.0,25,5,COLUMBUS,USA,SCHOOL,,US,"Columbus, Ohio, United States",kfoxtv.com
+2026-12-08T21:00:00Z,2026-12-08T21:00:00Z,190,4,-10.0,12,3,SOCIAL WORKER,,,,US,"New York, United States",wtov9.com
+2026-12-08T21:00:00Z,2026-12-08T21:30:00Z,193,4,-10.0,8,4,UNITED STATES,USA,,,AF,Afghanistan,www.wjcl.com
+2026-12-08T21:00:00Z,2026-12-08T21:00:00Z,190,4,-10.0,6,3,SOCIAL WORKER,,,,US,"New York, United States",wtov9.com
+2026-12-08T21:00:00Z,2026-12-08T21:00:00Z,190,4,-10.0,6,3,UNITED STATES,USA,SOCIAL WORKER,,US,"Brooklyn, New York, United States",wtov9.com
+2026-12-08T22:00:00Z,2026-12-08T22:00:00Z,190,4,-10.0,6,3,MALE,MDV,,,US,"New York, United States",www.winnipegfreepress.com
+2026-12-08T23:00:00Z,2026-12-08T23:00:00Z,193,4,-10.0,16,4,TIM HORTONS,CAN,CANADA,CAN,CA,"Campbell River, British Columbia, Canada",agassizharrisonobserver.com
+2026-12-09T00:00:00Z,2026-12-09T00:30:00Z,195,4,-10.0,40,4,NAVY,,,,US,"Florida, United States",www.hngnews.com
+2026-12-09T00:00:00Z,2026-12-09T00:15:00Z,192,4,-9.5,30,3,,,GANG,,US,"Miami, Florida, United States",www.southcarolinapublicradio.org
+2026-12-09T00:00:00Z,2026-12-09T00:00:00Z,190,4,-10.0,25,5,CLEVELAND,USA,HOSPITAL,,,,www.heraldseries.co.uk
+2026-12-09T01:00:00Z,2026-12-09T01:00:00Z,193,4,-10.0,60,3,PRESIDENT,,,,,,www.kxlf.com
+2026-12-09T01:00:00Z,2026-12-09T01:00:00Z,193,4,-10.0,30,3,PRESIDENT,,MEDIA,,,,www.kxlf.com
+2026-12-09T01:00:00Z,2026-12-09T01:00:00Z,193,4,-10.0,30,3,MILITARY,,,,,,www.kxlf.com
+2026-12-09T01:00:00Z,2026-12-09T01:30:00Z,193,4,-10.0,18,3,CANADIAN,CAN,,,CA,Canada,www.kunc.org
+2026-12-09T01:00:00Z,2026-12-09T01:30:00Z,193,4,-10.0,6,3,CANADIAN,CAN,CANADA,CAN,CA,Canada,www.kunc.org
+2026-12-09T03:00:00Z,2026-12-09T03:15:00Z,193,4,-10.0,104,13,TEXAS,USA,BRITON,GBR,UK,"London, London, City of, United Kingdom",www.impartialreporter.com
+2026-12-09T03:00:00Z,2026-12-09T03:15:00Z,190,4,-10.0,28,13,UNITED KINGDOM,GBR,UNITED STATES,USA,US,"Texas, United States",www.aol.co.uk
+2026-12-09T03:00:00Z,2026-12-09T03:15:00Z,190,4,-10.0,24,12,UNITED KINGDOM,GBR,UNITED STATES,USA,US,"Texas, United States",www.impartialreporter.com
+2026-12-09T07:00:00Z,2026-12-09T07:00:00Z,190,4,-10.0,60,5,,,AUSTRALIA,AUS,AS,"Bondi Beach, New South Wales, Australia",www.standard.net.au
+2026-12-09T07:00:00Z,2026-12-09T07:00:00Z,193,4,-10.0,20,5,,,AUSTRALIA,AUS,AS,"Bondi Beach, New South Wales, Australia",www.standard.net.au
+2026-12-09T08:00:00Z,2026-12-09T08:30:00Z,1822,4,-9.0,60,3,POLICE,,,,AS,"Sydney, New South Wales, Australia",www.theage.com.au
+2026-12-09T09:00:00Z,2026-12-09T09:45:00Z,190,4,-10.0,60,6,THAILAND,THA,,,TH,"Bangkok, Krung Thep Mahanakhon, Thailand",www.cessnockadvertiser.com.au
+2026-12-09T09:00:00Z,2026-12-09T09:45:00Z,190,4,-10.0,36,6,THAI,THA,,,AS,"Ballarat, Victoria, Australia",www.cessnockadvertiser.com.au
+2026-12-09T09:00:00Z,2026-12-09T09:00:00Z,191,4,-9.5,24,4,BEIRUT,LBN,,,EG,"Cairo, Al Qahirah, Egypt",www.thegazette.com
+2026-12-09T09:00:00Z,2026-12-09T09:45:00Z,191,4,-9.5,18,3,BEIRUT,LBN,,,TH,"Bangkok, Krung Thep Mahanakhon, Thailand",www.hngnews.com
+2026-12-09T09:00:00Z,2026-12-09T09:00:00Z,191,4,-9.5,16,4,BEIRUT,LBN,,,LE,"Beirut, Beyrouth, Lebanon",www.thegazette.com
+2026-12-09T11:00:00Z,2026-12-09T11:15:00Z,190,4,-10.0,90,9,UNITED KINGDOM,GBR,IRAN,IRN,UK,"London, London, City of, United Kingdom",www.penarthtimes.co.uk
+2026-12-09T12:00:00Z,2026-12-09T12:30:00Z,193,4,-10.0,12,3,CATHOLIC,,,,US,"Minnesota, United States",www.wctrib.com
+2026-12-09T12:00:00Z,2026-12-09T12:30:00Z,182,4,-9.5,3,3,CATHOLIC,,UNITED STATES,USA,US,"Minnesota, United States",www.wctrib.com
+2026-12-09T12:00:00Z,2026-12-09T12:30:00Z,190,4,-10.0,3,3,CATHOLIC,,UNITED STATES,USA,US,"Minnesota, United States",www.wctrib.com
+2026-12-09T12:00:00Z,2026-12-09T12:30:00Z,193,4,-10.0,3,3,CATHOLIC,,UNITED STATES,USA,US,"Minnesota, United States",www.wctrib.com
+2026-12-09T13:00:00Z,2026-12-09T13:15:00Z,193,4,-10.0,144,18,COMPANY,,,,UK,"London, London, City of, United Kingdom",www.newarkadvertiser.co.uk
+2026-12-09T13:00:00Z,2026-12-09T13:15:00Z,193,4,-10.0,36,18,COMPANY,,,,SW,Sweden,www.newarkadvertiser.co.uk
+2026-12-09T14:00:00Z,2026-12-09T14:00:00Z,190,4,-10.0,18,9,UNITED KINGDOM,GBR,,,UK,"Ballymena, Ballymena, United Kingdom",www.readingchronicle.co.uk
+2026-12-09T16:00:00Z,2026-12-09T16:15:00Z,193,4,-10.0,72,9,COMPANY,,,,US,"California, United States",www.leaderlive.co.uk
+2026-12-09T16:00:00Z,2026-12-09T16:00:00Z,191,4,-9.5,30,4,BEIRUT,LBN,,,IR,"Tehran, Tehran, Iran",www.advocate-news.com
+2026-12-09T16:00:00Z,2026-12-09T16:15:00Z,193,4,-10.0,18,9,COMPANY,,,,US,"California, United States",www.leaderlive.co.uk
+2026-12-09T16:00:00Z,2026-12-09T16:00:00Z,191,4,-9.5,10,4,BEIRUT,LBN,,,IZ,Iraq,www.mendocinobeacon.com
+2026-12-09T17:00:00Z,2026-12-09T17:45:00Z,190,4,-10.0,24,4,MEDIA,,,,US,"New York, United States",katu.com
+2026-12-09T18:00:00Z,2026-12-09T18:45:00Z,190,4,-10.0,40,4,HAITI,HTI,GANG,,ES,El Salvador,www.dailyadvance.com
+2026-12-09T18:00:00Z,2026-12-09T18:30:00Z,190,4,-10.0,12,4,UKRAINE,UKR,RUSSIA,RUS,UP,Ukraine,www.dailyliberal.com.au
+2026-12-09T19:00:00Z,2026-12-09T19:15:00Z,180,4,-9.0,30,3,WASHINGTON,USA,POLICE OFFICER,,US,"Washington, District of Columbia, United States",www.knopnews2.com
+2026-12-09T22:00:00Z,2026-12-09T22:45:00Z,190,4,-10.0,8,3,UNITED STATES,USA,UNITED STATES,USA,US,"Elko New Market, Minnesota, United States",www.courant.com
+2026-12-09T23:00:00Z,2026-12-09T23:45:00Z,190,4,-10.0,12,3,NEW YORK,USA,CHINESE,CHN,US,"Brooklyn, New York, United States",www.thedailystar.com
+2026-12-09T23:00:00Z,2026-12-09T23:45:00Z,190,4,-10.0,10,5,NEW YORK,USA,CHINA,CHN,US,"Brooklyn, New York, United States",www.thedailystar.com
+2026-12-09T23:00:00Z,2026-12-09T23:45:00Z,190,4,-10.0,6,3,UNITED STATES,USA,CHINA,CHN,US,"New York, United States",www.thedailystar.com
+2026-12-10T00:00:00Z,2026-12-10T00:30:00Z,190,4,-10.0,6,3,POLICE,,UNITED STATES,USA,US,"New York, United States",nbcmontana.com
+2026-12-10T03:00:00Z,2026-12-10T03:30:00Z,190,4,-10.0,24,3,PRISON,,THAI,THA,TH,"Pattaya, Chon Buri, Thailand",www.juneesoutherncross.com.au
+2026-12-10T03:00:00Z,2026-12-10T03:30:00Z,180,4,-9.0,18,3,THAILAND,THA,,,TH,"Bangkok, Krung Thep Mahanakhon, Thailand",www.juneesoutherncross.com.au
+2026-12-10T03:00:00Z,2026-12-10T03:30:00Z,190,4,-10.0,18,3,THAI,THA,THAI,THA,TH,"Bangkok, Krung Thep Mahanakhon, Thailand",www.juneesoutherncross.com.au
+2026-12-10T03:00:00Z,2026-12-10T03:30:00Z,180,4,-9.0,6,3,THAILAND,THA,,,TH,"Pattaya, Chon Buri, Thailand",www.juneesoutherncross.com.au
+2026-12-10T03:00:00Z,2026-12-10T03:30:00Z,190,4,-10.0,6,3,THAI,THA,,,AS,"Perth, Western Australia, Australia",www.juneesoutherncross.com.au
+2026-12-10T04:00:00Z,2026-12-10T04:00:00Z,190,4,-10.0,88,4,POLICE,,,,AS,"Melbourne, Victoria, Australia",www.batemansbaypost.com.au
+2026-12-10T04:00:00Z,2026-12-10T04:00:00Z,190,4,-10.0,48,4,POLICE,,AUSTRALIA,AUS,AS,"Melbourne, Victoria, Australia",www.batemansbaypost.com.au
+2026-12-10T04:00:00Z,2026-12-10T04:00:00Z,190,4,-10.0,40,4,BOSS,,,,AS,"Melbourne, Victoria, Australia",www.batemansbaypost.com.au
+2026-12-10T04:00:00Z,2026-12-10T04:00:00Z,190,4,-10.0,24,4,,,POLICE,,AS,"Melbourne, Victoria, Australia",www.batemansbaypost.com.au
+2026-12-10T06:00:00Z,2026-12-10T06:30:00Z,192,4,-9.5,30,3,MIGRANT,,MOROCCO,MAR,MO,Morocco,www.rockymounttelegram.com
+2026-12-10T06:00:00Z,2026-12-10T06:30:00Z,190,4,-10.0,15,3,,,FIREFIGHTER,,HR,Croatia,www.rockymounttelegram.com
+2026-12-10T06:00:00Z,2026-12-10T06:30:00Z,190,4,-10.0,15,3,RESIDENTS,,FIREFIGHTER,,HR,Croatia,www.rockymounttelegram.com
+2026-12-10T06:00:00Z,2026-12-10T06:30:00Z,190,4,-10.0,15,3,FIREFIGHTER,,,,HR,Croatia,www.rockymounttelegram.com
+2026-12-10T06:00:00Z,2026-12-10T06:30:00Z,190,4,-10.0,15,3,FIREFIGHTER,,RESIDENTS,,HR,Croatia,www.rockymounttelegram.com
+2026-12-10T09:00:00Z,2026-12-10T09:00:00Z,181,4,-9.0,20,4,,,COMPANY,,AS,"Monash, South Australia, Australia",www.northweststar.com.au
+2026-12-10T12:00:00Z,2026-12-10T12:30:00Z,193,4,-10.0,18,3,SAN ANTONIO,USA,HONDURAN,HND,US,"San Antonio, Texas, United States",fox17.com
+2026-12-10T12:00:00Z,2026-12-10T12:30:00Z,193,4,-10.0,18,3,UNIVERSITY,,HONDURAN,HND,US,"San Antonio, Texas, United States",fox17.com
+2026-12-10T12:00:00Z,2026-12-10T12:45:00Z,180,4,-9.0,18,3,,,POLICE,,US,"Utah, United States",cbs6albany.com
+2026-12-10T12:00:00Z,2026-12-10T12:30:00Z,193,4,-10.0,12,3,UNITED STATES,USA,HONDURAS,HND,US,"San Antonio, Texas, United States",fox17.com
+2026-12-10T12:00:00Z,2026-12-10T12:45:00Z,180,4,-9.0,12,3,UNITED STATES,USA,POLICE,,US,"Utah, United States",cbs6albany.com
+2026-12-10T14:00:00Z,2026-12-10T14:45:00Z,190,4,-10.0,24,6,UNITED KINGDOM,GBR,,,UK,"Ballymena, Ballymena, United Kingdom",www.timesandstar.co.uk
+2026-12-10T14:00:00Z,2026-12-10T14:45:00Z,190,4,-10.0,12,6,,,UNITED KINGDOM,GBR,UK,"Ballymena, Ballymena, United Kingdom",www.timesandstar.co.uk
+2026-12-10T14:00:00Z,2026-12-10T14:00:00Z,190,4,-10.0,8,4,THE WHITE HOUSE,USA,,,US,"Quantico, Virginia, United States",myfox28columbus.com
+2026-12-10T14:00:00Z,2026-12-10T14:00:00Z,190,4,-10.0,8,4,THE WHITE HOUSE,USA,,,US,"Quantico, Virginia, United States",myfox28columbus.com
+2026-12-10T15:00:00Z,2026-12-10T15:00:00Z,190,4,-10.0,30,3,SOUTH CAROLINA,USA,,,US,"South Carolina, United States",www.fox5atlanta.com
+2026-12-10T16:00:00Z,2026-12-10T16:00:00Z,190,4,-10.0,3,3,,,AUSTRIA,AUT,EI,Ireland,www.ketv.com
+2026-12-10T17:00:00Z,2026-12-10T17:45:00Z,190,4,-10.0,18,3,EMPEROR,,PARIS,FRA,FR,"Paris, France (general), France",www.rutlandherald.com
+2026-12-10T17:00:00Z,2026-12-10T17:45:00Z,190,4,-10.0,14,3,PARIS,FRA,EMPEROR,,FR,"Versailles, Îe-de-France, France",www.rutlandherald.com
+2026-12-10T18:00:00Z,2026-12-10T18:00:00Z,190,4,-10.0,4,4,UNITED STATES,USA,,,CH,China,wlos.com
+2026-12-10T20:00:00Z,2026-12-10T20:15:00Z,190,4,-10.0,16,4,RUSSIA,RUS,UKRAINE,UKR,UP,Ukraine,www.dailyadvertiser.com.au
+2026-12-10T21:00:00Z,2026-12-10T21:30:00Z,192,4,-9.5,24,4,THE OPPOSITION,,,,IS,"Gaza, Israel (general), Israel",www.floridastatesman.com
+2026-12-10T21:00:00Z,2026-12-10T21:30:00Z,192,4,-9.5,16,4,ISRAEL,ISR,THE OPPOSITION,,IS,"Gaza, Israel (general), Israel",www.floridastatesman.com
+2026-12-10T23:00:00Z,2026-12-10T23:30:00Z,190,4,-10.0,32,4,LAWMAKER,,IRANIAN,IRN,IR,Iran,www.ksmu.org
+2026-12-10T23:00:00Z,2026-12-10T23:15:00Z,191,4,-9.5,24,3,PRESIDENT,,WORKER,,US,"Washington, District of Columbia, United States",upnorthlive.com
+2026-12-10T23:00:00Z,2026-12-10T23:15:00Z,191,4,-9.5,6,3,UNITED STATES,USA,WORKER,,US,"Washington, District of Columbia, United States",upnorthlive.com
+2026-12-11T00:00:00Z,2026-12-11T00:00:00Z,194,4,-10.0,50,5,NORTH KOREA,PRK,JAPAN,JPN,KN,North Korea,www.massachusettssun.com
+2026-12-11T00:00:00Z,2026-12-11T00:00:00Z,194,4,-10.0,40,5,SOUTH KOREA,KOR,NORTH KOREA,PRK,KN,North Korea,www.massachusettssun.com
+2026-12-11T00:00:00Z,2026-12-11T00:00:00Z,1821,4,-9.0,30,3,LA PAZ,BOL,,,US,"California, United States",www.wtae.com
+2026-12-11T00:00:00Z,2026-12-11T00:15:00Z,186,4,-10.0,30,3,,,UNITED STATES,USA,US,"New York, United States",www.niagarafallsreview.ca
+2026-12-11T00:00:00Z,2026-12-11T00:00:00Z,192,4,-9.5,24,4,THE OPPOSITION,,,,IS,"Gaza, Israel (general), Israel",www.russiaherald.com
+2026-12-11T03:00:00Z,2026-12-11T03:45:00Z,193,4,-10.0,24,3,AUSTRALIA,AUS,GUNMEN,,AS,"Bondi Beach, New South Wales, Australia",www.bordermail.com.au
+2026-12-11T03:00:00Z,2026-12-11T03:30:00Z,180,4,-9.0,18,3,JUDGE,,,,AS,"Sydney, New South Wales, Australia",www.southernhighlandnews.com.au
+2026-12-11T03:00:00Z,2026-12-11T03:30:00Z,180,4,-9.0,12,3,JUDGE,,AUSTRALIA,AUS,AS,"Sydney, New South Wales, Australia",www.southernhighlandnews.com.au
+2026-12-11T06:00:00Z,2026-12-11T06:45:00Z,190,4,-10.0,48,6,AUSTRALIA,AUS,,,AS,"Hillcrest Primary School, South Australia, Australia",www.maitlandmercury.com.au
+2026-12-11T06:00:00Z,2026-12-11T06:45:00Z,190,4,-10.0,48,6,SCHOOL,,,,AS,"Hillcrest Primary School, South Australia, Australia",www.maitlandmercury.com.au
+2026-12-11T06:00:00Z,2026-12-11T06:45:00Z,190,4,-10.0,24,6,SCHOOL,,AUSTRALIA,AUS,AS,"Hillcrest Primary School, South Australia, Australia",www.maitlandmercury.com.au
+2026-12-11T10:00:00Z,2026-12-11T10:45:00Z,190,4,-10.0,9,3,JERUSALEM,ISR,PRIME MINISTER,,CA,"Ottawa, Ontario, Canada",www.leadertelegram.com
+2026-12-11T14:00:00Z,2026-12-11T14:30:00Z,1832,4,-10.0,88,11,KYIV,UKR,MILITARY,,RS,"Petersburg, Sankt-Peterburg, Russia",www.dunfermlinepress.com
+2026-12-11T14:00:00Z,2026-12-11T14:00:00Z,1832,4,-10.0,48,6,KYIV,UKR,MILITARY,,UP,"Kyiv, Kyyiv, Misto, Ukraine",www.bournemouthecho.co.uk
+2026-12-11T14:00:00Z,2026-12-11T14:30:00Z,1832,4,-10.0,22,11,KYIV,UKR,MILITARY,,RS,"Petersburg, Sankt-Peterburg, Russia",www.dunfermlinepress.com
+2026-12-11T14:00:00Z,2026-12-11T14:15:00Z,190,4,-10.0,12,3,ISRAEL,ISR,PRIME MINISTER,,AS,Australia,www.northerndailyleader.com.au
+2026-12-11T14:00:00Z,2026-12-11T14:15:00Z,190,4,-10.0,6,3,ISRAEL,ISR,PRIME MINISTER,,AS,Australia,www.northerndailyleader.com.au
+2026-12-11T15:00:00Z,2026-12-11T15:45:00Z,1832,4,-10.0,6,3,KYIV,UKR,MILITARY,,UP,"Dnipro, Ukraine (general), Ukraine",www.thetottenhamindependent.co.uk
+2026-12-11T16:00:00Z,2026-12-11T16:30:00Z,180,4,-9.0,63,9,GLASGOW,GBR,,,UK,"Glasgow, Glasgow City, United Kingdom",www.thetelegraphandargus.co.uk
+2026-12-11T16:00:00Z,2026-12-11T16:30:00Z,1821,4,-9.0,18,9,UNITED KINGDOM,GBR,,,UK,"Glasgow, Glasgow City, United Kingdom",www.thetelegraphandargus.co.uk
+2026-12-11T17:00:00Z,2026-12-11T17:45:00Z,183,4,-10.0,60,10,KYIV,UKR,UKRAINIAN,UKR,UP,"Zhytomyr, Zhytomyrs'ka Oblast', Ukraine",www.huntspost.co.uk
+2026-12-11T17:00:00Z,2026-12-11T17:45:00Z,1832,4,-10.0,40,10,TERRORIST,,UKRAINIAN,UKR,RS,"Petersburg, Sankt-Peterburg, Russia",www.huntspost.co.uk
+2026-12-11T17:00:00Z,2026-12-11T17:45:00Z,1832,4,-10.0,20,10,TERRORIST,,UKRAINIAN,UKR,UP,"Dnipro, Ukraine (general), Ukraine",www.huntspost.co.uk
+2026-12-11T17:00:00Z,2026-12-11T17:45:00Z,1832,4,-10.0,20,10,TERRORIST,,UKRAINIAN,UKR,RS,"Petersburg, Sankt-Peterburg, Russia",www.huntspost.co.uk
+2026-12-11T17:00:00Z,2026-12-11T17:45:00Z,1832,4,-10.0,20,10,TERRORIST,,UKRAINE,UKR,RS,"Petersburg, Sankt-Peterburg, Russia",www.huntspost.co.uk
+2026-12-11T18:00:00Z,2026-12-11T18:45:00Z,181,4,-9.0,56,7,AMIT,USA,HAMAS,PSE,US,"White House, District of Columbia, United States",katu.com
+2026-12-11T18:00:00Z,2026-12-11T18:45:00Z,190,4,-10.0,21,7,ISRAEL,ISR,ISRAELI,ISR,IS,"Gaza, Israel (general), Israel",katu.com
+2026-12-11T18:00:00Z,2026-12-11T18:45:00Z,190,4,-10.0,21,7,ISRAEL,ISR,AMIT,USA,IS,"Gaza, Israel (general), Israel",katu.com
+2026-12-11T18:00:00Z,2026-12-11T18:45:00Z,181,4,-9.0,14,7,ISRAEL,ISR,HAMAS,PSE,US,"White House, District of Columbia, United States",katu.com
+2026-12-11T18:00:00Z,2026-12-11T18:45:00Z,190,4,-10.0,7,7,ISRAEL,ISR,ISRAEL,ISR,IS,"Jerusalem, Israel (general), Israel",katu.com
+2026-12-11T20:00:00Z,2026-12-11T20:30:00Z,190,4,-10.0,60,6,GUNMEN,,,,AS,"Archer Park, New South Wales, Australia",www.armidaleexpress.com.au
+2026-12-11T20:00:00Z,2026-12-11T20:30:00Z,193,4,-10.0,60,6,GUNMEN,,,,AS,"Bondi Beach, New South Wales, Australia",www.armidaleexpress.com.au
+2026-12-11T20:00:00Z,2026-12-11T20:30:00Z,193,4,-10.0,60,6,GUNMEN,,,,AS,"Archer Park, New South Wales, Australia",www.armidaleexpress.com.au
+2026-12-11T20:00:00Z,2026-12-11T20:30:00Z,190,4,-10.0,36,6,GUNMEN,,,,AS,"Sydney, New South Wales, Australia",www.armidaleexpress.com.au
+2026-12-11T21:00:00Z,2026-12-11T21:00:00Z,193,4,-10.0,40,4,MILWAUKEE,USA,ISLAMIC,,,,abc6onyourside.com
+2026-12-11T21:00:00Z,2026-12-11T21:00:00Z,1832,4,-10.0,30,5,RUSSIA,RUS,UKRAINIAN,UKR,UP,"Zhytomyr, Zhytomyrs'ka Oblast', Ukraine",www.northwaleschronicle.co.uk
+2026-12-11T21:00:00Z,2026-12-11T21:00:00Z,1832,4,-10.0,20,5,RUSSIA,RUS,UKRAINIAN,UKR,UP,"Zhytomyr, Zhytomyrs'ka Oblast', Ukraine",www.northwaleschronicle.co.uk
+2026-12-11T21:00:00Z,2026-12-11T21:00:00Z,190,4,-10.0,6,3,IRAN,IRN,ISRAEL,ISR,IS,"Gaza, Israel (general), Israel",fox4beaumont.com
+2026-12-11T21:00:00Z,2026-12-11T21:00:00Z,190,4,-10.0,6,3,IRAN,IRN,ISRAEL,ISR,IR,Iran,fox4beaumont.com
+2026-12-11T22:00:00Z,2026-12-11T22:45:00Z,190,4,-10.0,32,4,DENVER,USA,,,US,"Denver, Colorado, United States",abc3340.com
+2026-12-11T22:00:00Z,2026-12-11T22:45:00Z,193,4,-10.0,24,4,UNITED STATES,USA,KING,,US,"Boulder, Colorado, United States",abc3340.com
+2026-12-11T22:00:00Z,2026-12-11T22:45:00Z,193,4,-10.0,8,4,KING,,,,US,"Boulder, Colorado, United States",abc3340.com
+2026-12-11T22:00:00Z,2026-12-11T22:45:00Z,193,4,-10.0,8,4,KING,,UNITED STATES,USA,US,"Boulder, Colorado, United States",abc3340.com
+2026-12-11T22:00:00Z,2026-12-11T22:45:00Z,190,4,-10.0,8,4,DENVER,USA,,,US,"Denver, Colorado, United States",abc3340.com
+2026-12-11T23:00:00Z,2026-12-11T23:45:00Z,193,4,-10.0,50,5,MILWAUKEE,USA,GUNMAN,,US,United States,www.ualrpublicradio.org
+2026-12-11T23:00:00Z,2026-12-11T23:00:00Z,190,4,-10.0,40,4,POLICE,,MUSLIM,,US,"Milwaukee, Wisconsin, United States",myfox28columbus.com
+2026-12-11T23:00:00Z,2026-12-11T23:45:00Z,193,4,-10.0,25,5,GUNMAN,,MILWAUKEE,USA,US,United States,www.ualrpublicradio.org
+2026-12-12T00:00:00Z,2026-12-12T00:00:00Z,193,4,-10.0,60,6,MILWAUKEE,USA,GUNMAN,,US,United States,www.kunr.org
+2026-12-12T00:00:00Z,2026-12-12T00:00:00Z,190,4,-10.0,48,6,DENVER,USA,,,US,"Denver, Colorado, United States",foxsanantonio.com
+2026-12-12T00:00:00Z,2026-12-12T00:00:00Z,193,4,-10.0,36,6,UNITED STATES,USA,KING,,US,"Boulder, Colorado, United States",foxsanantonio.com
+2026-12-12T00:00:00Z,2026-12-12T00:00:00Z,190,4,-10.0,30,3,GUNMEN,,,,AS,"Archer Park, New South Wales, Australia",www.singletonargus.com.au
+2026-12-12T00:00:00Z,2026-12-12T00:00:00Z,193,4,-10.0,30,3,GUNMEN,,,,AS,"Bondi Beach, New South Wales, Australia",www.singletonargus.com.au
+2026-12-12T01:00:00Z,2026-12-12T01:15:00Z,190,4,-10.0,30,3,MUSLIM,,MILWAUKEE,USA,,,www.joplinglobe.com
+2026-12-12T02:00:00Z,2026-12-12T02:15:00Z,190,4,-10.0,12,3,SCHOOL,,SCHOOL,,US,"Weinland Park Elementary School, Ohio, United States",www.newspressnow.com
+2026-12-12T02:00:00Z,2026-12-12T02:15:00Z,190,4,-10.0,12,3,UNITED STATES,USA,,,US,"New Hampshire, United States",www.winnipegfreepress.com
+2026-12-12T07:00:00Z,2026-12-12T07:00:00Z,193,4,-10.0,30,3,NEW YORK,USA,,,US,"Manhattan, New York, United States",whtc.com
+2026-12-12T08:00:00Z,2026-12-12T08:00:00Z,193,4,-10.0,24,3,PROSECUTOR,,CHIEF EXECUTIVE,,US,"Manhattan, New York, United States",www.newcastleherald.com.au
+2026-12-12T08:00:00Z,2026-12-12T08:00:00Z,193,4,-10.0,6,3,PROSECUTOR,,UNITED STATES,USA,US,"Manhattan, New York, United States",www.newcastleherald.com.au
+2026-12-12T10:00:00Z,2026-12-12T10:45:00Z,192,4,-9.5,30,3,CHIEF EXECUTIVE,,INTELLIGENCE,,IN,"Hyderabad, Andhra Pradesh, India",www.cambodiantimes.com
+2026-12-12T13:00:00Z,2026-12-12T13:45:00Z,190,4,-10.0,6,3,ISRAELI,ISR,DOCTOR,,IS,"Gaza, Israel (general), Israel",www.therecord.com
+2026-12-12T17:00:00Z,2026-12-12T17:00:00Z,190,4,-10.0,60,3,COMPANIES,,GOVERNMENT,,AS,"Monash, South Australia, Australia",www.macleayargus.com.au
+2026-12-12T17:00:00Z,2026-12-12T17:00:00Z,190,4,-10.0,30,3,GOVERNMENT,,,,AS,"Monash, South Australia, Australia",www.macleayargus.com.au
+2026-12-12T18:00:00Z,2026-12-12T18:45:00Z,190,4,-10.0,40,5,NEW YORK CITY,USA,CHINESE,CHN,CH,China,www.wclk.com
+2026-12-12T23:00:00Z,2026-12-12T23:00:00Z,190,4,-10.0,3,3,NEW YORK,USA,CHINA,CHN,US,"Connecticut, United States",www.juneesoutherncross.com.au
+2026-12-13T00:00:00Z,2026-12-13T00:15:00Z,190,4,-10.0,44,5,CHINESE,CHN,NEW YORK CITY,USA,CH,"Hua Wang, Henan, China",www.ketr.org
+2026-12-13T00:00:00Z,2026-12-13T00:15:00Z,190,4,-10.0,40,4,ISRAEL,ISR,HAMAS,PSE,IS,"Gaza, Israel (general), Israel",www.examiner.com.au
+2026-12-13T00:00:00Z,2026-12-13T00:15:00Z,190,4,-10.0,40,4,HAMAS,PSE,ISRAEL,ISR,IS,"Gaza, Israel (general), Israel",www.examiner.com.au
+2026-12-13T00:00:00Z,2026-12-13T00:00:00Z,190,4,-10.0,24,4,,,UNITED STATES,USA,US,"Milwaukee, Wisconsin, United States",www.kurv.com
+2026-12-13T00:00:00Z,2026-12-13T00:00:00Z,190,4,-10.0,24,6,,,UNITED STATES,USA,US,"New Jersey, United States",kcby.com
+2026-12-13T14:00:00Z,2026-12-13T14:45:00Z,180,4,-9.0,60,6,,,PRISONER,,SA,Saudi Arabia,www.albuquerqueexpress.com
+2026-12-13T14:00:00Z,2026-12-13T14:45:00Z,190,4,-10.0,60,6,,,PRISONER,,SA,Saudi Arabia,www.albuquerqueexpress.com
+2026-12-13T14:00:00Z,2026-12-13T14:45:00Z,190,4,-10.0,60,6,YEMEN,YEM,PRISONER,,YM,"Sanaa, Sana', Yemen",www.albuquerqueexpress.com
+2026-12-13T16:00:00Z,2026-12-13T16:30:00Z,190,4,-10.0,40,4,COLOMBIA,COL,,,CO,"Cucuta, Departamento de Norte de Santander, Colombia",www.goskagit.com
+2026-12-13T16:00:00Z,2026-12-13T16:30:00Z,190,4,-10.0,26,4,RESIDENTS,,INFANTRY,,CO,"Bogota, Cundinamarca, Colombia",www.goskagit.com
+2026-12-13T16:00:00Z,2026-12-13T16:30:00Z,190,4,-10.0,15,4,COLOMBIAN,COL,,,CO,"Bogota, Cundinamarca, Colombia",www.goskagit.com
+2026-12-13T16:00:00Z,2026-12-13T16:30:00Z,190,4,-10.0,14,4,RESIDENTS,,INFANTRY,,VE,Venezuela,www.goskagit.com
+2026-12-13T16:00:00Z,2026-12-13T16:30:00Z,190,4,-10.0,10,4,COLOMBIAN,COL,ARMY,,CO,"Bogota, Cundinamarca, Colombia",www.goskagit.com
+2026-12-14T01:00:00Z,2026-12-14T01:45:00Z,180,4,-9.0,10,5,AUSTRALIA,AUS,,,AS,Australia,www.manningrivertimes.com.au
+2026-12-14T10:00:00Z,2026-12-14T10:00:00Z,180,4,-9.0,36,9,SCOTLAND,GBR,FRANCE,FRA,UK,United Kingdom,www.dumbartonreporter.co.uk
+2026-12-14T15:00:00Z,2026-12-14T15:15:00Z,190,4,-10.0,6,3,CHINESE,CHN,RUSSIA,RUS,CH,China,weartv.com
+2026-12-14T17:00:00Z,2026-12-14T17:30:00Z,193,4,-10.0,40,4,FIREFIGHTER,,,,US,"Pottsgrove, Pennsylvania, United States",13wham.com
+2026-12-14T17:00:00Z,2026-12-14T17:30:00Z,190,4,-10.0,40,4,PHILADELPHIA,USA,PHILADELPHIA,USA,US,"Philadelphia, Pennsylvania, United States",13wham.com
+2026-12-14T20:00:00Z,2026-12-14T20:00:00Z,190,4,-10.0,25,5,INDUSTRY,,CANADA,CAN,CA,"Toronto, Ontario, Canada",nationalpost.com
+2026-12-14T20:00:00Z,2026-12-14T20:00:00Z,190,4,-10.0,25,5,REGULATOR,,CANADA,CAN,CA,"Toronto, Ontario, Canada",nationalpost.com
+2026-12-14T22:00:00Z,2026-12-14T22:45:00Z,190,4,-10.0,30,3,ITHACA,GRC,SCHOOL,,US,"Broome County, New York, United States",fox17.com
+2026-12-15T00:00:00Z,2026-12-15T00:00:00Z,190,4,-10.0,40,4,ITHACA,GRC,SCHOOL,,US,"Broome County, New York, United States",cbs2iowa.com
+2026-12-15T04:00:00Z,2026-12-15T04:00:00Z,190,4,-10.0,50,5,,,HUNTER,,AS,"Coffs Harbour, New South Wales, Australia",www.southcoastregister.com.au
+2026-12-15T04:00:00Z,2026-12-15T04:00:00Z,190,4,-10.0,20,5,AUSTRALIA,AUS,,,AS,"Coffs Harbour, New South Wales, Australia",www.southcoastregister.com.au
+2026-12-15T05:00:00Z,2026-12-15T05:30:00Z,190,4,-10.0,60,3,TASMANIA,AUS,NURSE,,AS,Australia,www.standard.net.au
+2026-12-15T05:00:00Z,2026-12-15T05:30:00Z,190,4,-10.0,60,3,NURSE,,TASMANIA,AUS,AS,Australia,www.standard.net.au
+2026-12-15T12:00:00Z,2026-12-15T12:00:00Z,190,4,-10.0,32,8,PORTUGAL,PRT,LIVERPOOL,GBR,PO,Portugal,www.ipswichstar.co.uk
+2026-12-15T16:00:00Z,2026-12-15T16:30:00Z,194,4,-10.0,13,13,JEWISH,,UKRAINIAN,UKR,RS,Russia,www.harwichandmanningtreestandard.co.uk
+2026-12-15T16:00:00Z,2026-12-15T16:30:00Z,194,4,-10.0,13,13,JEWISH,,UKRAINIAN,UKR,UP,Ukraine,www.harwichandmanningtreestandard.co.uk
+2026-12-15T17:00:00Z,2026-12-15T17:45:00Z,193,4,-10.0,48,4,UNITED STATES,USA,,,US,"North Dakota, United States",www.superiortelegram.com
+2026-12-15T17:00:00Z,2026-12-15T17:45:00Z,190,4,-10.0,40,4,FARMER,,,,US,"North Dakota, United States",www.superiortelegram.com
+2026-12-15T17:00:00Z,2026-12-15T17:45:00Z,193,4,-10.0,16,4,,,UNITED STATES,USA,US,"North Dakota, United States",www.superiortelegram.com
+2026-12-15T20:00:00Z,2026-12-15T20:00:00Z,190,4,-10.0,24,4,MINNEAPOLIS,USA,CITIZEN,,US,"Hennepin County, Minnesota, United States",www.winnipegfreepress.com
+2026-12-15T20:00:00Z,2026-12-15T20:15:00Z,190,4,-10.0,20,5,CRIMINAL,,UNITED STATES,USA,US,"Hennepin County, Minnesota, United States",www.winnipegfreepress.com
+2026-12-15T20:00:00Z,2026-12-15T20:00:00Z,190,4,-10.0,16,4,UNITED STATES,USA,CITIZEN,,US,"Hennepin County, Minnesota, United States",www.winnipegfreepress.com
+2026-12-15T20:00:00Z,2026-12-15T20:00:00Z,193,4,-10.0,16,4,MINNEAPOLIS,USA,CITIZEN,,US,"Minneapolis, Minnesota, United States",www.winnipegfreepress.com
+2026-12-15T20:00:00Z,2026-12-15T20:00:00Z,190,4,-10.0,8,4,CITIZEN,,UNITED STATES,USA,US,"Hennepin County, Minnesota, United States",www.winnipegfreepress.com
+2026-12-15T21:00:00Z,2026-12-15T21:15:00Z,193,4,-10.0,50,5,MINNEAPOLIS,USA,,,US,"Minneapolis, Minnesota, United States",www.capjournal.com
+2026-12-15T21:00:00Z,2026-12-15T21:15:00Z,193,4,-10.0,50,5,TEXAS,USA,,,US,"Minneapolis, Minnesota, United States",www.capjournal.com
+2026-12-15T21:00:00Z,2026-12-15T21:15:00Z,180,4,-9.0,40,5,TEXAS,USA,,,US,"Minneapolis, Minnesota, United States",www.capjournal.com
+2026-12-15T22:00:00Z,2026-12-15T22:15:00Z,180,4,-9.0,8,4,MILWAUKEE,USA,UNITED STATES,USA,US,United States,www.bozemandailychronicle.com
+2026-12-15T22:00:00Z,2026-12-15T22:15:00Z,190,4,-10.0,8,4,MILWAUKEE,USA,UNITED STATES,USA,US,United States,www.bozemandailychronicle.com
+2026-12-15T23:00:00Z,2026-12-15T23:00:00Z,193,4,-10.0,26,3,BORDER PATROL AGENT,,,,US,"Hennepin County, Minnesota, United States",www.theblaze.com
+2026-12-15T23:00:00Z,2026-12-15T23:15:00Z,193,4,-10.0,8,4,MINNEAPOLIS,USA,NURSE,,VE,Venezuela,www.wjcl.com
+2026-12-15T23:00:00Z,2026-12-15T23:30:00Z,193,4,-10.0,6,3,VENEZUELA,VEN,,,US,"Hennepin County, Minnesota, United States",www.fox2detroit.com
+2026-12-15T23:00:00Z,2026-12-15T23:30:00Z,193,4,-10.0,6,3,VENEZUELA,VEN,BORDER PATROL AGENT,,US,"Hennepin County, Minnesota, United States",www.fox2detroit.com
+2026-12-16T00:00:00Z,2026-12-16T00:00:00Z,193,4,-10.0,48,4,MILWAUKEE,USA,,,US,United States,www.courant.com
+2026-12-16T00:00:00Z,2026-12-16T00:00:00Z,190,4,-10.0,48,6,MINNEAPOLIS,USA,CITIZEN,,US,"Minneapolis, Minnesota, United States",weartv.com
+2026-12-16T00:00:00Z,2026-12-16T00:00:00Z,193,4,-10.0,36,6,MILITARY,,CUBAN,CUB,CU,Cuba,krcrtv.com
+2026-12-16T00:00:00Z,2026-12-16T00:00:00Z,190,4,-10.0,30,4,DEPUTIES,,,,,,www.independent.com
+2026-12-16T00:00:00Z,2026-12-16T00:00:00Z,193,4,-10.0,24,6,MILITARY,,CUBAN,CUB,CU,Cuba,krcrtv.com
+2026-12-16T02:00:00Z,2026-12-16T02:00:00Z,190,4,-10.0,21,3,NEW ZEALAND,NZL,AUSTRALIA,AUS,NZ,New Zealand,www.bordermail.com.au
+2026-12-16T02:00:00Z,2026-12-16T02:15:00Z,193,4,-10.0,15,3,HUNTER,,,,AS,"Bondi Beach, New South Wales, Australia",www.newcastleherald.com.au
+2026-12-16T02:00:00Z,2026-12-16T02:00:00Z,190,4,-10.0,9,3,NEW ZEALAND,NZL,AUSTRALIA,AUS,AS,"Pike River, South Australia, Australia",www.bordermail.com.au
+2026-12-16T02:00:00Z,2026-12-16T02:00:00Z,190,4,-10.0,6,3,NEW ZEALAND,NZL,AUSTRALIA,AUS,NZ,New Zealand,www.bordermail.com.au
+2026-12-16T02:00:00Z,2026-12-16T02:00:00Z,190,4,-10.0,6,3,NEW ZEALAND,NZL,AUSTRALIA,AUS,NZ,New Zealand,www.bordermail.com.au
+2026-12-16T06:00:00Z,2026-12-16T06:00:00Z,180,4,-9.0,32,4,AUSTRALIA,AUS,,,AS,"Sydney, New South Wales, Australia",www.armidaleexpress.com.au
+2026-12-16T11:00:00Z,2026-12-16T11:45:00Z,190,4,-10.0,15,3,PROTESTER,,TIBETAN,,CH,"Beijing, Beijing, China",www.bignewsnetwork.com
+2026-12-16T11:00:00Z,2026-12-16T11:45:00Z,190,4,-10.0,15,3,PROTESTER,,UYGHUR,,CH,"Beijing, Beijing, China",www.bignewsnetwork.com
+2026-12-16T11:00:00Z,2026-12-16T11:45:00Z,190,4,-10.0,3,3,PROTESTER,,CHINA,CHN,CH,"Beijing, Beijing, China",www.bignewsnetwork.com
+2026-12-16T11:00:00Z,2026-12-16T11:45:00Z,190,4,-10.0,3,3,PROTESTER,,CHINA,CHN,CH,"Beijing, Beijing, China",www.bignewsnetwork.com
+2026-12-16T14:00:00Z,2026-12-16T14:00:00Z,190,4,-10.0,12,3,UNITED STATES,USA,,,US,"Hennepin County, Minnesota, United States",nbc16.com
+2026-12-16T16:00:00Z,2026-12-16T16:45:00Z,193,4,-10.0,30,3,POLICE,,CALIFORNIA,USA,US,"California, United States",nbcmontana.com
+2026-12-16T16:00:00Z,2026-12-16T16:45:00Z,193,4,-10.0,21,3,AUTHORITIES,,CALIFORNIA,USA,US,"California, United States",nbcmontana.com
+2026-12-16T16:00:00Z,2026-12-16T16:45:00Z,193,4,-10.0,9,3,,,CALIFORNIA,USA,US,"California, United States",nbcmontana.com
+2026-12-16T17:00:00Z,2026-12-16T17:00:00Z,180,4,-9.0,30,5,SUPREME COURT,,,,US,"New York, United States",kfdm.com
+2026-12-16T17:00:00Z,2026-12-16T17:00:00Z,180,4,-9.0,10,5,SUPREME COURT,,UNITED STATES,USA,US,"Washington, District of Columbia, United States",kfdm.com
+2026-12-16T17:00:00Z,2026-12-16T17:00:00Z,180,4,-9.0,10,5,SUPREME COURT,,UNITED STATES,USA,US,"New York, United States",kfdm.com
+2026-12-16T17:00:00Z,2026-12-16T17:30:00Z,192,4,-9.5,3,3,INTELLIGENCE,,DELHI,IND,IN,"Dongri, Maharashtra, India",www.pakistantelegraph.com
+2026-12-16T18:00:00Z,2026-12-16T18:00:00Z,190,4,-10.0,15,3,ISLAMIC,,INSURGENCY,,UV,Burkina Faso,www.dailygazette.com
+2026-12-16T18:00:00Z,2026-12-16T18:00:00Z,190,4,-10.0,15,3,INSURGENCY,,ISLAMIC,,UV,Burkina Faso,www.dailygazette.com
+2026-12-16T18:00:00Z,2026-12-16T18:00:00Z,190,4,-10.0,7,3,AL QAIDA,,INSURGENCY,,UV,Burkina Faso,www.clickorlando.com
+2026-12-16T18:00:00Z,2026-12-16T18:00:00Z,190,4,-10.0,7,3,INSURGENCY,,AL QAIDA,,UV,Burkina Faso,www.clickorlando.com
+2026-12-16T18:00:00Z,2026-12-16T18:30:00Z,180,4,-9.0,6,3,VENEZUELAN,VEN,UNITED STATES,USA,US,"Texas, United States",www.rockymounttelegram.com
+2026-12-16T20:00:00Z,2026-12-16T20:00:00Z,183,4,-10.0,30,3,BRITISH,GBR,,,UK,United Kingdom,www.smh.com.au
+2026-12-16T22:00:00Z,2026-12-16T22:15:00Z,190,4,-10.0,30,3,GANG,,CALIFORNIA,USA,US,"New York, United States",okcfox.com
+2026-12-16T22:00:00Z,2026-12-16T22:15:00Z,190,4,-10.0,24,3,WASHINGTON,USA,PRISON,,US,"California, United States",okcfox.com
+2026-12-16T22:00:00Z,2026-12-16T22:45:00Z,192,4,-9.5,7,7,MEXICO,MEX,,,US,United States,krcgtv.com
+2026-12-16T22:00:00Z,2026-12-16T22:45:00Z,192,4,-9.5,7,7,MEXICO,MEX,UNITED STATES,USA,MX,Mexico,krcgtv.com
+2026-12-16T22:00:00Z,2026-12-16T22:45:00Z,192,4,-9.5,7,7,MEXICO,MEX,UNITED STATES,USA,US,United States,krcgtv.com
+2026-12-17T00:00:00Z,2026-12-17T00:00:00Z,190,4,-10.0,40,5,PROSECUTOR,,,,US,"New York, United States",www.citizensvoice.com
+2026-12-17T00:00:00Z,2026-12-17T00:00:00Z,186,4,-10.0,12,4,POLICE,,AL QAEDA,,UK,"London, London, City of, United Kingdom",www.therural.com.au
+2026-12-17T00:00:00Z,2026-12-17T00:00:00Z,190,4,-10.0,6,3,EL SALVADOR,SLV,,,ES,El Salvador,www.wboc.com
+2026-12-17T04:00:00Z,2026-12-17T04:45:00Z,190,4,-10.0,30,3,PERTH,AUS,BALI,IDN,ID,"Bali, Jawa Timur, Indonesia",www.brisbanetimes.com.au
+2026-12-17T04:00:00Z,2026-12-17T04:30:00Z,190,4,-10.0,16,4,,,AUSTRALIA,AUS,AS,"Glenroy, Victoria, Australia",www.inverelltimes.com.au
+2026-12-17T04:00:00Z,2026-12-17T04:30:00Z,193,4,-10.0,16,4,AUSTRALIA,AUS,,,AS,"Melbourne, Victoria, Australia",www.inverelltimes.com.au
+2026-12-17T05:00:00Z,2026-12-17T05:30:00Z,192,4,-9.5,3,3,LAWMAKER,,,,AU,"Vienna, Wien, Austria",panow.com
+2026-12-17T07:00:00Z,2026-12-17T07:00:00Z,193,4,-10.0,18,3,AUSTRALIA,AUS,,,AS,"Toowoomba, Queensland, Australia",www.brisbanetimes.com.au
+2026-12-17T07:00:00Z,2026-12-17T07:00:00Z,193,4,-10.0,6,3,POLICE,,,,AS,"Toowoomba, Queensland, Australia",www.brisbanetimes.com.au
+2026-12-17T13:00:00Z,2026-12-17T13:00:00Z,193,4,-10.0,12,3,FRENCH,FRA,,,NL,Netherlands,www.niagarafallsreview.ca
+2026-12-17T13:00:00Z,2026-12-17T13:15:00Z,181,4,-9.0,10,5,HELSINKI,FIN,FINNISH,FIN,RS,"Kaliningrad, Kaliningradskaya Oblast', Russia",www.gazettextra.com
+2026-12-17T13:00:00Z,2026-12-17T13:15:00Z,181,4,-9.0,9,5,HELSINKI,FIN,RUSSIA,RUS,RS,"Kaliningrad, Kaliningradskaya Oblast', Russia",www.gazettextra.com
+2026-12-17T13:00:00Z,2026-12-17T13:00:00Z,193,4,-10.0,6,3,FRENCH,FRA,,,NL,Netherlands,www.niagarafallsreview.ca
+2026-12-17T13:00:00Z,2026-12-17T13:00:00Z,193,4,-10.0,6,3,FRANCE,FRA,,,NL,Netherlands,www.niagarafallsreview.ca
+2026-12-17T16:00:00Z,2026-12-17T16:00:00Z,180,4,-9.0,52,13,ITALY,ITA,POLICE OFFICER,,IT,"Milan, Lombardia, Italy",www.dorsetecho.co.uk
+2026-12-17T18:00:00Z,2026-12-17T18:00:00Z,190,4,-10.0,8,4,NATO,WST,RUSSIA,RUS,RS,"Moscow, Moskva, Russia",www.winnipegfreepress.com
+2026-12-17T18:00:00Z,2026-12-17T18:15:00Z,190,4,-10.0,3,3,NEW YORK,USA,POLICE,,US,"New York, United States",www.koat.com
+2026-12-17T19:00:00Z,2026-12-17T19:30:00Z,192,4,-9.5,48,5,THE US,USA,,,SP,Spain,www.wellandtribune.ca
+2026-12-17T19:00:00Z,2026-12-17T19:30:00Z,191,4,-9.5,32,4,POPULATION,,SPANISH,ESP,SP,Spain,www.wellandtribune.ca
+2026-12-17T19:00:00Z,2026-12-17T19:30:00Z,191,4,-9.5,8,4,SPAIN,ESP,,,SP,Spain,www.wellandtribune.ca
+2026-12-17T20:00:00Z,2026-12-17T20:45:00Z,192,4,-9.5,18,3,POPULATION,,UNITED STATES,USA,SP,Spain,www.courant.com
+2026-12-17T20:00:00Z,2026-12-17T20:45:00Z,192,4,-9.5,12,3,POPULATION,,UNITED STATES,USA,US,"District of Columbia, United States",www.courant.com
+2026-12-17T21:00:00Z,2026-12-17T21:00:00Z,190,4,-10.0,30,5,OKLAHOMA,USA,OKLAHOMA,USA,US,"Oklahoma, United States",abc3340.com

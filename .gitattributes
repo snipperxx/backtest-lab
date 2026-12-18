@@ -1,0 +1,2 @@
+# Keep data files byte-for-byte (checksums, CSV)
+data/** -text
