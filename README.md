@@ -35,7 +35,7 @@ be checked against prices on which no honest strategy can make money.
 Short selling, leverage and margin; perpetual futures (funding payments,
 mark-price liquidation); several symbols at once; order books, queue
 position and latency; tick-level fills; taxes; walk-forward evaluation;
-importing exchange files (`data/binance` holds raw downloads only).
+importing exchange files.
 
 ## Quick start
 
@@ -65,13 +65,13 @@ Bar files are CSV: `time,open,high,low,close`, time = bar start in UTC
 | `src/rates.rs` | cash interest |
 | `src/metrics.rs` | summary numbers |
 | `tests/engine.rs` | end-to-end tests |
-| `tools/` | scripts that built the data folder |
-| `data/` | see `data/README.md` for sources and licences |
+| `tools/` | optional scripts that download recorded market data |
+| `docs/DATA.md` | sources, terms and format notes of the recorded data (not included) |
 
-## Licence
+## License
 
-Code: MIT (see `LICENSE`). The data folder has its own licences, listed in
-`data/README.md`, with a `LICENSE.md` in each data folder that shows the
-permission: Binance files are CC BY-NC-SA 4.0 (not covered by the MIT
-licence), GDELT data is free to use and redistribute with a citation, and
-the Treasury and BLS series are US public domain.
+MIT (see `LICENSE`). The repository contains code only and no recorded market
+data. `docs/DATA.md` lists the public sources the scripts in `tools/` can read,
+with the terms of each source.
+
+Repository: https://github.com/snipperxx/backtest-lab
